@@ -1,0 +1,60 @@
+{
+  "iteration": 12,
+  "note": "Post-experiment revision; user criterion all five reviewers >= 5.0/6 not met",
+  "gates": {
+    "writing_gate": {
+      "pass": true,
+      "readiness": "Borderline",
+      "writing_score": 4.0
+    },
+    "reviewer_satisfaction_gate": {
+      "pass": false,
+      "full_rerun": true,
+      "raw_reviews_saved": true,
+      "venue_scores": [3.0, 4.0, 4.0],
+      "writing_score": 4.0,
+      "meta_score": 4.2,
+      "all_scores": [3.0, 4.0, 4.0, 4.0, 4.2],
+      "floor": 3.0,
+      "all_at_least_5": false,
+      "user_threshold": "all 5 reviewers score >= 5.0/6"
+    },
+    "scientific_gate": {
+      "pass": true,
+      "open_blocking_methodology_issues": 1,
+      "deferred_for_5plus": ["speaker_held_out", "full_vsr_benchmark"]
+    },
+    "evidence_gate": {
+      "pass": true,
+      "orphan_claims": 0,
+      "new_artifacts": [
+        "supplement/evidence/review_experiments_summary.json",
+        "supplement/evidence/review_baselines_and_rerank.csv",
+        "supplement/evidence/review_cv5_fold.csv",
+        "supplement/evidence/review_prompt_model_ablation.csv",
+        "supplement/evidence/review_vsr_context.csv"
+      ]
+    },
+    "compile_gate": {
+      "pass": true,
+      "pdf": "PAPER/submission/slt2026_latex/build/main.pdf",
+      "pages": 7,
+      "content_pages_filled": 6
+    },
+    "format_audit_gate": {
+      "pass": true,
+      "report": "slt_audit_artifacts/iter_012/SLT_FORMAT_AUDIT.md",
+      "blockers": 0
+    },
+    "deferred_issue_gate": {
+      "pass": true,
+      "blocking_submission": false
+    },
+    "loop_control_gate": {
+      "pass": true,
+      "armed": true
+    },
+    "loop_pass": false
+  },
+  "next_action": "speaker_relink_or_accept_4_band; methodology_ceiling_on_pub500"
+}

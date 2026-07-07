@@ -1,0 +1,65 @@
+{
+  "split_protocol": {
+    "description": "Use data/train.txt fixed prefix examples 0..train_n-1 for optimization, next heldout_n examples for held-out evaluation, and P18 Harvard/IEEE smoke JSON for external transcript evaluation.",
+    "source_file": "data/train.txt",
+    "source_sha256": "022fcefb5129d3b6abdc454e62895e0a953a3b1b9254987ba75d51a0278693d4",
+    "external_file": "data/domain_generalization/harvard_sentences_smoke.json",
+    "external_sha256": "9dc859c7345fb36664ac57b94c21b3e3d0c3b43580adfd4cb1918aef6138e660",
+    "train_examples": 3,
+    "heldout_examples": 3,
+    "external_examples": 3,
+    "target_ks": [
+      12,
+      8
+    ],
+    "beam_width": 30,
+    "optimization_uses_splits": [
+      "train"
+    ],
+    "evaluation_only_splits": [
+      "heldout",
+      "external_harvard"
+    ]
+  },
+  "splits": {
+    "train": {
+      "n_examples": 3,
+      "uids": [
+        "train_0000",
+        "train_0001",
+        "train_0002"
+      ],
+      "texts": [
+        "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+        "rating drops below investment grade according to company filings",
+        "those instances where limits are granted to a business unit for a basket of"
+      ]
+    },
+    "heldout": {
+      "n_examples": 3,
+      "uids": [
+        "heldout_0000",
+        "heldout_0001",
+        "heldout_0002"
+      ],
+      "texts": [
+        "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+        "375 rene periard gatineau p quebec",
+        "variances detected in load schedule"
+      ]
+    },
+    "external_harvard": {
+      "n_examples": 3,
+      "uids": [
+        "harvard_0001",
+        "harvard_0002",
+        "harvard_0003"
+      ],
+      "texts": [
+        "The birch canoe slid on the smooth planks",
+        "Glue the sheet to the dark blue background",
+        "It is easy to tell the depth of a well"
+      ]
+    }
+  }
+}

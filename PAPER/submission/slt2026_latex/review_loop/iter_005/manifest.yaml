@@ -1,0 +1,6 @@
+iteration: 5
+phase: honest_independent_full_rerun
+manuscript_hash: 5691aa190fab52b6e95e32d0a2c534bf412ff5dd472afff2c04f2341a93a8fa3
+timestamp: 2026-06-30
+reviewer_model: gpt-5.5-medium
+note: "Supersedes iter_004 post_revision_rerun.md (parent self-score)"

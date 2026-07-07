@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "map_id": "random_balanced_k12_seed1002",
+    "family": "random_balanced",
+    "seed": 1002,
+    "n_tokens": 12,
+    "generation": "deterministic full random map"
+  },
+  "consonants": {
+    "random_balanced_01": [
+      "EY",
+      "G",
+      "HH",
+      "IH"
+    ],
+    "random_balanced_02": [
+      "AO",
+      "F",
+      "M",
+      "P"
+    ],
+    "random_balanced_03": [
+      "N",
+      "OW",
+      "TH",
+      "UW"
+    ],
+    "random_balanced_04": [
+      "AH",
+      "AY",
+      "B"
+    ],
+    "random_balanced_05": [
+      "AW",
+      "K",
+      "SH"
+    ],
+    "random_balanced_06": [
+      "JH",
+      "R",
+      "ZH"
+    ],
+    "random_balanced_07": [
+      "AA",
+      "L",
+      "W"
+    ],
+    "random_balanced_08": [
+      "OY",
+      "S",
+      "V"
+    ],
+    "random_balanced_09": [
+      "NG",
+      "T",
+      "UH"
+    ],
+    "random_balanced_10": [
+      "IY",
+      "Y",
+      "Z"
+    ],
+    "random_balanced_11": [
+      "CH",
+      "D",
+      "ER"
+    ],
+    "random_balanced_12": [
+      "AE",
+      "DH",
+      "EH"
+    ]
+  },
+  "vowels": {}
+}

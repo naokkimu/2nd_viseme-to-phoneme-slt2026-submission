@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "map_id": "stress_manner_preserved_place_collapsed",
+    "family": "phonology_stress_test",
+    "map_type": "manner_preserved",
+    "description": "Consonants collapse by broad manner of articulation; vowels remain distinct.",
+    "n_tokens": 21,
+    "generation": "deterministic phonological stress-test map"
+  },
+  "consonants": {
+    "manner_stop": [
+      "B",
+      "D",
+      "G",
+      "K",
+      "P",
+      "T"
+    ],
+    "manner_affricate": [
+      "CH",
+      "JH"
+    ],
+    "manner_fricative": [
+      "DH",
+      "F",
+      "HH",
+      "S",
+      "SH",
+      "TH",
+      "V",
+      "Z",
+      "ZH"
+    ],
+    "manner_nasal": [
+      "M",
+      "N",
+      "NG"
+    ],
+    "manner_liquid": [
+      "L",
+      "R"
+    ],
+    "manner_glide": [
+      "W",
+      "Y"
+    ]
+  },
+  "vowels": {
+    "AA": [
+      "AA"
+    ],
+    "AE": [
+      "AE"
+    ],
+    "AH": [
+      "AH"
+    ],
+    "AO": [
+      "AO"
+    ],
+    "AW": [
+      "AW"
+    ],
+    "AY": [
+      "AY"
+    ],
+    "EH": [
+      "EH"
+    ],
+    "ER": [
+      "ER"
+    ],
+    "EY": [
+      "EY"
+    ],
+    "IH": [
+      "IH"
+    ],
+    "IY": [
+      "IY"
+    ],
+    "OW": [
+      "OW"
+    ],
+    "OY": [
+      "OY"
+    ],
+    "UH": [
+      "UH"
+    ],
+    "UW": [
+      "UW"
+    ]
+  }
+}

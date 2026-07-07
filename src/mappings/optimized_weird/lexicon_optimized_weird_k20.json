@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "map_id": "lexicon_optimized_weird_k20",
+    "family": "lexicon_optimized_weird",
+    "target_k": 20,
+    "n_tokens": 20,
+    "objective": "frequency-weighted lexical collision plus signature entropy on smoke train subset",
+    "objective_value": 0.0,
+    "split": "train-smoke"
+  },
+  "consonants": {
+    "weird_01": [
+      "AA",
+      "AE",
+      "AH",
+      "AO",
+      "AW",
+      "CH",
+      "D",
+      "DH",
+      "EH",
+      "ER",
+      "EY",
+      "F",
+      "G",
+      "HH",
+      "IH",
+      "IY",
+      "JH",
+      "K",
+      "L"
+    ],
+    "weird_02": [
+      "AY",
+      "B"
+    ],
+    "weird_03": [
+      "M"
+    ],
+    "weird_04": [
+      "N"
+    ],
+    "weird_05": [
+      "NG"
+    ],
+    "weird_08": [
+      "P"
+    ],
+    "weird_09": [
+      "R"
+    ],
+    "weird_10": [
+      "S"
+    ],
+    "weird_11": [
+      "SH"
+    ],
+    "weird_12": [
+      "T"
+    ],
+    "weird_13": [
+      "TH"
+    ],
+    "weird_16": [
+      "V"
+    ],
+    "weird_17": [
+      "W"
+    ],
+    "weird_18": [
+      "Y"
+    ],
+    "weird_19": [
+      "Z"
+    ],
+    "weird_20": [
+      "ZH"
+    ]
+  },
+  "vowels": {
+    "weird_06": [
+      "OW"
+    ],
+    "weird_07": [
+      "OY"
+    ],
+    "weird_14": [
+      "UH"
+    ],
+    "weird_15": [
+      "UW"
+    ]
+  }
+}

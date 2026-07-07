@@ -1,0 +1,161 @@
+{
+  "baseline": {
+    "word_similarity": 70.77777777777779,
+    "char_similarity": 91.16747304982599,
+    "context_score": 0.6691976782350857
+  },
+  "hybrid": {
+    "0.3": {
+      "word_similarity": 90.08333333333334,
+      "char_similarity": 98.44736842105263,
+      "context_score": 0.6747994323212423
+    },
+    "0.5": {
+      "word_similarity": 98.0,
+      "char_similarity": 100.0,
+      "context_score": 0.6784686489071294
+    },
+    "0.7": {
+      "word_similarity": 98.33333333333334,
+      "char_similarity": 100.0,
+      "context_score": 0.690251632169981
+    }
+  },
+  "domain_specific": {
+    "business": {
+      "0.3": {
+        "word_similarity": 88.54166666666667
+      },
+      "0.5": {
+        "word_similarity": 100.0
+      },
+      "0.7": {
+        "word_similarity": 95.83333333333334
+      }
+    },
+    "technical": {
+      "0.3": {
+        "word_similarity": 100.0
+      },
+      "0.5": {
+        "word_similarity": 100.0
+      },
+      "0.7": {
+        "word_similarity": 100.0
+      }
+    },
+    "casual": {
+      "0.3": {
+        "word_similarity": 82.22222222222221
+      },
+      "0.5": {
+        "word_similarity": 93.33333333333333
+      },
+      "0.7": {
+        "word_similarity": 100.0
+      }
+    }
+  },
+  "test_sentences": [
+    "The meeting is scheduled for tomorrow",
+    "Please review this contract before signing",
+    "The market prices have increased significantly",
+    "I need to run a system update tonight",
+    "Let's have lunch next week",
+    "The data analysis shows promising results",
+    "I'm looking forward to the weekend",
+    "The server went down during the maintenance",
+    "Can you send me the files by email",
+    "I'll be out of office on holiday next week"
+  ],
+  "examples": [
+    {
+      "reference": "The meeting is scheduled for tomorrow",
+      "domain": "business",
+      "baseline_prediction": "The beating is scheduled for tomorrow",
+      "baseline_candidates": [
+        "The beating is scheduled for tomorrow",
+        "The meeting is scheduled for tomorrow",
+        "The meecing is scheduled for tomorrow"
+      ],
+      "hybrid_prediction": "The meeting is scheduled for tomorrow",
+      "hybrid_candidates": [
+        "The meeting is scheduled for tomorrow",
+        "The ceeting is scheduled for tomorrow",
+        "The greeting is scheduled for tomorrow"
+      ]
+    },
+    {
+      "reference": "Please review this contract before signing",
+      "domain": "business",
+      "baseline_prediction": "Please revise this contact bore signing",
+      "baseline_candidates": [
+        "Please revise this contact bore signing",
+        "Please preview this cuntract before sighing",
+        "Please review twis contract before singing"
+      ],
+      "hybrid_prediction": "Please review this contract before signing",
+      "hybrid_candidates": [
+        "Please review this contract before signing",
+        "Please review vhis contract before sighing",
+        "Please renew this contracts before signing"
+      ]
+    },
+    {
+      "reference": "The market prices have increased significantly",
+      "domain": "business",
+      "baseline_prediction": "The marked pricing have increases significantly",
+      "baseline_candidates": [
+        "The marked pricing have increases significantly",
+        "The market prices have increased significantly",
+        "The market prizes have increased signuficantly"
+      ],
+      "hybrid_prediction": "The market prices have increased significantly",
+      "hybrid_candidates": [
+        "The market prices have increased significantly",
+        "The market pricep have increased significantly",
+        "The marked prices have increased significantly"
+      ]
+    },
+    {
+      "reference": "I need to run a system update tonight",
+      "domain": "technical",
+      "baseline_prediction": "I need to ran a sister uptake tonight",
+      "baseline_candidates": [
+        "I need to ran a sister uptake tonight",
+        "I need to run a sister mandate tonight",
+        "I need to run a sister uptake tonight"
+      ],
+      "hybrid_prediction": "I need to run a system update tonight",
+      "hybrid_candidates": [
+        "I need to run a system update tonight",
+        "I need to run a system upload tonight",
+        "I need to run a sister update tonight"
+      ]
+    },
+    {
+      "reference": "Let's have lunch next week",
+      "domain": "casual",
+      "baseline_prediction": "Let'm have lunch next week",
+      "baseline_candidates": [
+        "Let'm have lunch next week",
+        "Let's have lunch next week",
+        "Let's have lunge text weak"
+      ],
+      "hybrid_prediction": "Let's hava lunch next week",
+      "hybrid_candidates": [
+        "Let's hava lunch next week",
+        "Lut's have launch next week",
+        "Let's have launch next weeks"
+      ]
+    }
+  ],
+  "config": {
+    "alpha_values": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "num_sentences": 10
+  }
+}

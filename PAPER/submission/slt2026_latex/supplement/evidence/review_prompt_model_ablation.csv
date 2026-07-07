@@ -1,0 +1,4 @@
+condition,model,prompt_mode,subset_n,n,seqacc_pct,delta_pt,degrade_pct,changed_pct
+full_gpt4o,gpt-4o,full,80,80,71.77,2.41,7.5,47.5
+phonotactic_gpt4o,gpt-4o,phonotactic,80,80,71.62,2.27,8.75,43.75
+full_gpt4o_mini,gpt-4o-mini,full,80,80,70.83,1.48,8.75,47.5

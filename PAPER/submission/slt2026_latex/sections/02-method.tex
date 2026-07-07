@@ -1,0 +1,73 @@
+\section{Method}
+\label{sec:method}
+
+We treat a fixed CTC-based V2P recognizer as a black box and add a three-stage reranking
+pipeline: (i)~candidate generation, (ii)~multi-source scoring and RRF fusion, and
+(iii)~optional length gating. No model component is retrained.
+
+\subsection{Candidate Beam Diversity}
+A width-30 CTC prefix beam \cite{Graves2006ConnectionistTemporalClassification} runs under
+three additive length penalties $\alpha\in\{-0.2,0.0,0.3\}$:
+$\tilde{s}_{\mathrm{beam}}(c;\alpha)=s_{\mathrm{ctc}}(c)+\alpha|c|$.
+Per-$\alpha$ N-best lists are merged, canonicalized, deduplicated, and truncated to Top-$K$
+by best beam score across penalties ($K\in\{20,30\}$ by condition).
+Canonicalization maps each ARPAbet string to a normalized token sequence under the active
+phoneme-token map; duplicates after map projection are collapsed before ranking truncation.
+This beam diversity is inexpensive relative to LLM reranking: stored-pool beam scoring is
+not timed separately because pools are pre-materialized, while live beam medians at
+\LiveBeamMs\,ms/utt dominate end-to-end latency (Table~\ref{tab:deploy}).
+
+\subsection{LLM Naturalness Scoring}
+A deterministic LLM (\texttt{gpt-4o}, temperature~0) assigns naturalness scores
+$p_{\mathrm{llm}}(c)\in(0,1)$ per candidate ARPAbet string. Scores are converted to logits
+and standardized within the clip:
+$z_{\mathrm{llm}}(c)=(\log[p/(1{-}p)]-\mu)/\max(\sigma,\epsilon)$,
+removing clip-level scale shifts. Only the induced rank is consumed by RRF.
+Responses are cached per ordered candidate list; full gated scoring consumed
+\LLMTokensTotal{} tokens over \LLMCallsGate{} calls ($\approx$86 tokens/call).
+Scoring operates on phoneme strings only; no video or audio is sent to the LLM API.
+The scoring prompt lists numbered ARPAbet candidates and asks for naturalness ratings on four
+criteria (grammaticality, phonotactic well-formedness, semantic coherence, real-world
+plausibility); the exact template is fixed across all experiments.
+
+\subsection{KenLM Phonotactic Prior}
+A pruned 5-gram ARPAbet LM (Kneser--Ney; pruning \texttt{0 0 1 1 2}) is trained on 500 Enron
+email sentences converted via \texttt{phonemizer} (v3.2.1; eSpeak backend). Per-candidate
+score: $s_{\mathrm{lm}}(c)=\frac{1}{|c|}\sum_{t}\log p(c_t|c_{t-4}^{t-1})$.
+LRS3 transcripts are held out from LM training entirely. The LM enforces broad phonotactic
+legality rather than domain vocabulary. Per-phoneme latency is under 0.1\,ms.
+KenLM scores are length-normalized log-probabilities.
+They correlate weakly with LLM naturalness ranks on short clips.
+KenLM contribution on pub500 is summarized in Table~\ref{tab:component_isolation}.
+RRF+KenLM includes LM ranks under one gate for $\lambda$ sweeps
+(Table~\ref{tab:ablation_sensitivity}).
+
+\subsection{Reciprocal Rank Fusion}
+Ranks from sources $s\in\{\mathrm{beam,llm,lm}\}$ are fused:
+\begin{equation}
+\mathrm{RRF}(c)=\sum_{s} w_s/(\kappa+r_s(c)),\quad \kappa\in\{60,90\},
+\label{eq:rrf}
+\end{equation}
+with $w_{\mathrm{beam}}{=}w_{\mathrm{llm}}{=}1$, $w_{\mathrm{lm}}{=}\lambda$.
+An optional length gate (beam-best $\leq 12$ tokens) restricts reranking to clips where
+local disambiguation is plausible, bounding flip rate on long or entity-heavy sequences.
+RRF avoids brittle cross-source score calibration by operating on ranks \cite{Cormack2009ReciprocalRankFusion}.
+We retain RRF+KenLM as the headline \emph{operating} setup (rationale in
+Section~\ref{sec:discussion}).
+
+\subsection{Calibrated Score Fusion Baseline}
+As an alternative to rank-only fusion, we also report a calibrated \emph{score-fusion} row
+that linearly combines standardized beam, LLM, and KenLM logits before argmax selection.
+Fusion weights were chosen from the same pre-run grid as RRF hyperparameters and are held
+fixed across all component rows in Table~\ref{tab:component_isolation}.
+Score fusion reaches similar SeqAcc to LLM-only but with lower flip rate
+(\DegradeFusion\% vs.\ \DegradeKenLM\%), illustrating that magnitude-aware combination can
+trade off flip rate without changing the recognizer or candidate pool.
+
+\subsection{Recovery Metrics}
+To characterize candidate lattice quality independently of reranker performance, we measure:
+(i) WER and SeqAcc on the selected candidate, (ii) Oracle-$B$ WER on the merged candidate
+pool truncated to budget $B$ as an upper bound on achievable recovery, and (iii) candidate
+count and budget as proxies for practical search pressure. These \emph{transcript-only}
+metrics operate on reference phoneme strings under a fixed map; they do not require a neural
+custom-token recognizer and do not reflect end-to-end visual decoding accuracy.

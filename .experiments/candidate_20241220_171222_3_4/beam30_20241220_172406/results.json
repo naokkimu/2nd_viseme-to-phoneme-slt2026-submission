@@ -1,0 +1,1090 @@
+{
+  "test_cases": [
+    {
+      "reference": "Can we schedule a meeting to discuss the details?",
+      "hypotheses": [
+        {
+          "text": "for he schedule are working to discuss the details?",
+          "score": -87.82447954467114,
+          "per": 0.2727272727272727,
+          "cer": 0.20833333333333334,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "for her schedule are working to discuss the details?",
+          "score": -88.27373345324632,
+          "per": 0.30303030303030304,
+          "cer": 0.22916666666666666,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "can be schedule are working to discuss the details?",
+          "score": -88.42327581795625,
+          "per": 0.18181818181818182,
+          "cer": 0.14583333333333334,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "said he schedule are working to discuss the details?",
+          "score": -88.63912337162537,
+          "per": 0.2727272727272727,
+          "cer": 0.20833333333333334,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "time he schedule are working to discuss the details?",
+          "score": -88.95327452891229,
+          "per": 0.2727272727272727,
+          "cer": 0.22916666666666666,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "for me schedule are working to discuss the details?",
+          "score": -89.09544745798028,
+          "per": 0.2727272727272727,
+          "cer": 0.20833333333333334,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "for we schedule are working to discuss the details?",
+          "score": -89.1075481764702,
+          "per": 0.24242424242424243,
+          "cer": 0.1875,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "for our schedule are working to discuss the details?",
+          "score": -89.17350552493289,
+          "per": 0.30303030303030304,
+          "cer": 0.25,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "for he schedule a working to discuss the details?",
+          "score": -89.18540800285791,
+          "per": 0.21212121212121213,
+          "cer": 0.16666666666666666,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "can he schedule are working to discuss the details?",
+          "score": -89.4255123155166,
+          "per": 0.18181818181818182,
+          "cer": 0.14583333333333334,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "for her schedule a working to discuss the details?",
+          "score": -89.63466191143308,
+          "per": 0.24242424242424243,
+          "cer": 0.1875,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "can be schedule a working to discuss the details?",
+          "score": -89.78420427614302,
+          "per": 0.12121212121212122,
+          "cer": 0.10416666666666667,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "time be schedule are working to discuss the details?",
+          "score": -89.88134694869055,
+          "per": 0.2727272727272727,
+          "cer": 0.22916666666666666,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "can we schedule are working to discuss the details?",
+          "score": -89.9403349580798,
+          "per": 0.15151515151515152,
+          "cer": 0.125,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "said he schedule a working to discuss the details?",
+          "score": -90.00005182981215,
+          "per": 0.21212121212121213,
+          "cer": 0.16666666666666666,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "for he schedule are putting to discuss the details?",
+          "score": -92.02321894010664,
+          "per": 0.24242424242424243,
+          "cer": 0.1875,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "for he schedule a meeting to discuss the details?",
+          "score": -92.19412759445336,
+          "per": 0.12121212121212122,
+          "cer": 0.08333333333333333,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "for he schedule are working to discuss she details?",
+          "score": -93.41985382646303,
+          "per": 0.3333333333333333,
+          "cer": 0.22916666666666666,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "for her schedule are working to discuss she details?",
+          "score": -93.86910773503823,
+          "per": 0.36363636363636365,
+          "cer": 0.25,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "can be schedule are working to discuss she details?",
+          "score": -94.01865009974816,
+          "per": 0.24242424242424243,
+          "cer": 0.16666666666666666,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "said he schedule are working to discuss she details?",
+          "score": -94.23449765341726,
+          "per": 0.3333333333333333,
+          "cer": 0.22916666666666666,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "time he schedule are working to discuss she details?",
+          "score": -94.54864881070418,
+          "per": 0.3333333333333333,
+          "cer": 0.25,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "for he schedule are working to doctors the details?",
+          "score": -94.65865489066613,
+          "per": 0.42424242424242425,
+          "cer": 0.3125,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "for me schedule are working to discuss she details?",
+          "score": -94.69082173977219,
+          "per": 0.3333333333333333,
+          "cer": 0.22916666666666666,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "for we schedule are working to discuss she details?",
+          "score": -94.70292245826211,
+          "per": 0.30303030303030304,
+          "cer": 0.20833333333333334,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "for our schedule are working to discuss she details?",
+          "score": -94.76887980672478,
+          "per": 0.36363636363636365,
+          "cer": 0.2708333333333333,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "for he schedule a working to discuss she details?",
+          "score": -94.78078228464983,
+          "per": 0.2727272727272727,
+          "cer": 0.1875,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "for he schedule are working to masters the details?",
+          "score": -94.81485537658608,
+          "per": 0.42424242424242425,
+          "cer": 0.3125,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "for he schedule are working to doctor's the details?",
+          "score": -95.0162328273023,
+          "per": 0.42424242424242425,
+          "cer": 0.3333333333333333,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": "can he schedule are working to discuss she details?",
+          "score": -95.0208865973085,
+          "per": 0.24242424242424243,
+          "cer": 0.16666666666666666,
+          "wer": 0.4444444444444444
+        }
+      ]
+    },
+    {
+      "reference": "I have reviewed it and added my comments.",
+      "hypotheses": [
+        {
+          "text": "i have reviewed it and one in comments.",
+          "score": -74.24751565535135,
+          "per": 0.17857142857142858,
+          "cer": 0.15,
+          "wer": 0.25
+        },
+        {
+          "text": "i have reviewed it and one or comments.",
+          "score": -75.14213962772817,
+          "per": 0.17857142857142858,
+          "cer": 0.15,
+          "wer": 0.25
+        },
+        {
+          "text": "i have reviewed it and one on comments.",
+          "score": -75.21430446226644,
+          "per": 0.17857142857142858,
+          "cer": 0.15,
+          "wer": 0.25
+        },
+        {
+          "text": "i have reviewed it and one who comments.",
+          "score": -75.64636805002458,
+          "per": 0.17857142857142858,
+          "cer": 0.175,
+          "wer": 0.25
+        },
+        {
+          "text": "i have reviewed it and one by comments.",
+          "score": -75.64805443907574,
+          "per": 0.14285714285714285,
+          "cer": 0.125,
+          "wer": 0.25
+        },
+        {
+          "text": "i which reviewed it and one in comments.",
+          "score": -75.98571683696562,
+          "per": 0.2857142857142857,
+          "cer": 0.25,
+          "wer": 0.375
+        },
+        {
+          "text": "i have reviewed it and one are comments.",
+          "score": -76.15590212685154,
+          "per": 0.17857142857142858,
+          "cer": 0.175,
+          "wer": 0.25
+        },
+        {
+          "text": "i have reviewed it and one an comments.",
+          "score": -76.47665433479472,
+          "per": 0.17857142857142858,
+          "cer": 0.15,
+          "wer": 0.25
+        },
+        {
+          "text": "i have reviewed it and one now comments.",
+          "score": -76.87927743214908,
+          "per": 0.17857142857142858,
+          "cer": 0.175,
+          "wer": 0.25
+        },
+        {
+          "text": "i which reviewed it and one or comments.",
+          "score": -76.88034080934244,
+          "per": 0.2857142857142857,
+          "cer": 0.25,
+          "wer": 0.375
+        },
+        {
+          "text": "i have governed it and one in comments.",
+          "score": -76.88080541212653,
+          "per": 0.32142857142857145,
+          "cer": 0.275,
+          "wer": 0.375
+        },
+        {
+          "text": "i have reviewed it and moved in comments.",
+          "score": -76.94577067570354,
+          "per": 0.17857142857142858,
+          "cer": 0.125,
+          "wer": 0.25
+        },
+        {
+          "text": "i which reviewed it and one on comments.",
+          "score": -76.95250564388073,
+          "per": 0.2857142857142857,
+          "cer": 0.25,
+          "wer": 0.375
+        },
+        {
+          "text": "i give reviewed it and one in comments.",
+          "score": -77.05283760099694,
+          "per": 0.25,
+          "cer": 0.2,
+          "wer": 0.375
+        },
+        {
+          "text": "i have reviewed it and one do comments.",
+          "score": -77.18323255589314,
+          "per": 0.17857142857142858,
+          "cer": 0.15,
+          "wer": 0.25
+        },
+        {
+          "text": "i which reviewed it and one who comments.",
+          "score": -77.38456923163886,
+          "per": 0.2857142857142857,
+          "cer": 0.275,
+          "wer": 0.375
+        },
+        {
+          "text": "i which reviewed it and one by comments.",
+          "score": -77.38625562069002,
+          "per": 0.25,
+          "cer": 0.225,
+          "wer": 0.375
+        },
+        {
+          "text": "i have governed is and one in comments.",
+          "score": -77.48595684141904,
+          "per": 0.35714285714285715,
+          "cer": 0.3,
+          "wer": 0.5
+        },
+        {
+          "text": "i have reviewed it and one knew comments.",
+          "score": -77.5673915489197,
+          "per": 0.17857142857142858,
+          "cer": 0.2,
+          "wer": 0.25
+        },
+        {
+          "text": "i have reviewed is and one in comments.",
+          "score": -77.58612743196751,
+          "per": 0.21428571428571427,
+          "cer": 0.175,
+          "wer": 0.375
+        },
+        {
+          "text": "i have governed it and one or comments.",
+          "score": -77.77542938450337,
+          "per": 0.32142857142857145,
+          "cer": 0.275,
+          "wer": 0.375
+        },
+        {
+          "text": "i have governed it and one on comments.",
+          "score": -77.84759421904164,
+          "per": 0.32142857142857145,
+          "cer": 0.275,
+          "wer": 0.375
+        },
+        {
+          "text": "i have governed out and one in comments.",
+          "score": -77.88158711924649,
+          "per": 0.35714285714285715,
+          "cer": 0.325,
+          "wer": 0.5
+        },
+        {
+          "text": "i have reviewed it and one high comments.",
+          "score": -77.88942993981307,
+          "per": 0.14285714285714285,
+          "cer": 0.2,
+          "wer": 0.25
+        },
+        {
+          "text": "i which reviewed it and one are comments.",
+          "score": -77.89410330846582,
+          "per": 0.2857142857142857,
+          "cer": 0.275,
+          "wer": 0.375
+        },
+        {
+          "text": "i have reviewed it and added in comments.",
+          "score": -77.90378508408213,
+          "per": 0.07142857142857142,
+          "cer": 0.05,
+          "wer": 0.125
+        },
+        {
+          "text": "i have reviewed it and moved on comments.",
+          "score": -77.92021947322017,
+          "per": 0.17857142857142858,
+          "cer": 0.125,
+          "wer": 0.25
+        },
+        {
+          "text": "i give reviewed it and one or comments.",
+          "score": -77.94746157337376,
+          "per": 0.25,
+          "cer": 0.2,
+          "wer": 0.375
+        },
+        {
+          "text": "i have reviewed out and one in comments.",
+          "score": -77.98175770979498,
+          "per": 0.21428571428571427,
+          "cer": 0.2,
+          "wer": 0.375
+        },
+        {
+          "text": "i give reviewed it and one on comments.",
+          "score": -78.01962640791201,
+          "per": 0.25,
+          "cer": 0.2,
+          "wer": 0.375
+        }
+      ]
+    },
+    {
+      "reference": "Let's review the test results before deployment.",
+      "hypotheses": [
+        {
+          "text": "just review the fact results before deployment.",
+          "score": -80.76680533024916,
+          "per": 0.19444444444444445,
+          "cer": 0.1702127659574468,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "last review the fact results before deployment.",
+          "score": -80.94502277375535,
+          "per": 0.16666666666666666,
+          "cer": 0.14893617021276595,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "left review the fact results before deployment.",
+          "score": -81.18470765425407,
+          "per": 0.1388888888888889,
+          "cer": 0.1276595744680851,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "just review the cost results before deployment.",
+          "score": -81.54511644033049,
+          "per": 0.16666666666666666,
+          "cer": 0.14893617021276595,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "last review the cost results before deployment.",
+          "score": -81.72333388383672,
+          "per": 0.1388888888888889,
+          "cer": 0.1276595744680851,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "just review the tax results before deployment.",
+          "score": -81.81536451063837,
+          "per": 0.19444444444444445,
+          "cer": 0.1702127659574468,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "that's review the fact results before deployment.",
+          "score": -81.84458189518722,
+          "per": 0.1388888888888889,
+          "cer": 0.1276595744680851,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "lost review the fact results before deployment.",
+          "score": -81.89905381083699,
+          "per": 0.16666666666666666,
+          "cer": 0.14893617021276595,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "left review the cost results before deployment.",
+          "score": -81.96301876433543,
+          "per": 0.1111111111111111,
+          "cer": 0.10638297872340426,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "just review the six results before deployment.",
+          "score": -81.99345050853412,
+          "per": 0.2222222222222222,
+          "cer": 0.19148936170212766,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "last review the tax results before deployment.",
+          "score": -81.99358195414459,
+          "per": 0.16666666666666666,
+          "cer": 0.14893617021276595,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "just review the fact results inside deployment.",
+          "score": -82.00200666049588,
+          "per": 0.3333333333333333,
+          "cer": 0.2765957446808511,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "list review the fact results before deployment.",
+          "score": -82.0831135372302,
+          "per": 0.16666666666666666,
+          "cer": 0.14893617021276595,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "last review the six results before deployment.",
+          "score": -82.17166795204034,
+          "per": 0.19444444444444445,
+          "cer": 0.1702127659574468,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "last review the fact results inside deployment.",
+          "score": -82.1802241040021,
+          "per": 0.3055555555555556,
+          "cer": 0.2553191489361702,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "just govern the fact results before deployment.",
+          "score": -82.22241440942503,
+          "per": 0.3055555555555556,
+          "cer": 0.2765957446808511,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "left review the tax results before deployment.",
+          "score": -82.2332668346433,
+          "per": 0.1388888888888889,
+          "cer": 0.1276595744680851,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "just review the fact results design deployment.",
+          "score": -82.29800645606988,
+          "per": 0.3055555555555556,
+          "cer": 0.2765957446808511,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "just review the test results before deployment.",
+          "score": -82.39023565526963,
+          "per": 0.1111111111111111,
+          "cer": 0.10638297872340426,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": "last govern the fact results before deployment.",
+          "score": -82.40063185293124,
+          "per": 0.2777777777777778,
+          "cer": 0.2553191489361702,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "left review the six results before deployment.",
+          "score": -82.41135283253905,
+          "per": 0.16666666666666666,
+          "cer": 0.14893617021276595,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "just review the costs results before deployment.",
+          "score": -82.41584195295434,
+          "per": 0.19444444444444445,
+          "cer": 0.1702127659574468,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "left review the fact results inside deployment.",
+          "score": -82.41990898450081,
+          "per": 0.2777777777777778,
+          "cer": 0.23404255319148937,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "last review the fact results design deployment.",
+          "score": -82.4762238995761,
+          "per": 0.2777777777777778,
+          "cer": 0.2553191489361702,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "just review the facts results before deployment.",
+          "score": -82.48262936214348,
+          "per": 0.2222222222222222,
+          "cer": 0.19148936170212766,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "let's review the fact results before deployment.",
+          "score": -82.54248337376734,
+          "per": 0.08333333333333333,
+          "cer": 0.06382978723404255,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": "just review the fact results beside deployment.",
+          "score": -82.56364919126332,
+          "per": 0.2777777777777778,
+          "cer": 0.23404255319148937,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": "last review the test results before deployment.",
+          "score": -82.56845309877585,
+          "per": 0.08333333333333333,
+          "cer": 0.0851063829787234,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": "last review the costs results before deployment.",
+          "score": -82.59405939646055,
+          "per": 0.16666666666666666,
+          "cer": 0.14893617021276595,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "laos review the fact results before deployment.",
+          "score": -82.59513976863366,
+          "per": 0.1388888888888889,
+          "cer": 0.1276595744680851,
+          "wer": 0.2857142857142857
+        }
+      ]
+    },
+    {
+      "reference": "I've attached a detailed proposal for your review.",
+      "hypotheses": [
+        {
+          "text": "he attached a detailed proposal for and review.",
+          "score": -85.6611073605774,
+          "per": 0.15151515151515152,
+          "cer": 0.14285714285714285,
+          "wer": 0.25
+        },
+        {
+          "text": "be attached a detailed proposal for and review.",
+          "score": -85.73570696520983,
+          "per": 0.15151515151515152,
+          "cer": 0.14285714285714285,
+          "wer": 0.25
+        },
+        {
+          "text": "he attached or detailed proposal for and review.",
+          "score": -87.29620574386166,
+          "per": 0.21212121212121213,
+          "cer": 0.1836734693877551,
+          "wer": 0.375
+        },
+        {
+          "text": "be attached or detailed proposal for and review.",
+          "score": -87.37080534849409,
+          "per": 0.21212121212121213,
+          "cer": 0.1836734693877551,
+          "wer": 0.375
+        },
+        {
+          "text": "he attached a detailed proposal for your review.",
+          "score": -87.71972399749599,
+          "per": 0.06060606060606061,
+          "cer": 0.061224489795918366,
+          "wer": 0.125
+        },
+        {
+          "text": "be attached a detailed proposal for your review.",
+          "score": -87.79432360212843,
+          "per": 0.06060606060606061,
+          "cer": 0.061224489795918366,
+          "wer": 0.125
+        },
+        {
+          "text": "were attached a detailed proposal for and review.",
+          "score": -89.14165636972155,
+          "per": 0.15151515151515152,
+          "cer": 0.14285714285714285,
+          "wer": 0.25
+        },
+        {
+          "text": "her attached a detailed proposal for and review.",
+          "score": -89.19662130216129,
+          "per": 0.15151515151515152,
+          "cer": 0.16326530612244897,
+          "wer": 0.25
+        },
+        {
+          "text": "he attached a detailed proposal time and review.",
+          "score": -89.22564566951837,
+          "per": 0.24242424242424243,
+          "cer": 0.22448979591836735,
+          "wer": 0.375
+        },
+        {
+          "text": "we attached a detailed proposal for and review.",
+          "score": -89.29128005320814,
+          "per": 0.15151515151515152,
+          "cer": 0.14285714285714285,
+          "wer": 0.25
+        },
+        {
+          "text": "be attached a detailed proposal time and review.",
+          "score": -89.3002452741508,
+          "per": 0.24242424242424243,
+          "cer": 0.22448979591836735,
+          "wer": 0.375
+        },
+        {
+          "text": "he attached or detailed proposal for your review.",
+          "score": -89.35482238078026,
+          "per": 0.12121212121212122,
+          "cer": 0.10204081632653061,
+          "wer": 0.25
+        },
+        {
+          "text": "be attached or detailed proposal for your review.",
+          "score": -89.42942198541269,
+          "per": 0.12121212121212122,
+          "cer": 0.10204081632653061,
+          "wer": 0.25
+        },
+        {
+          "text": "he attached a detailed proposal can and review.",
+          "score": -89.81246383933205,
+          "per": 0.24242424242424243,
+          "cer": 0.20408163265306123,
+          "wer": 0.375
+        },
+        {
+          "text": "our attached a detailed proposal for and review.",
+          "score": -89.81668031296013,
+          "per": 0.15151515151515152,
+          "cer": 0.16326530612244897,
+          "wer": 0.25
+        },
+        {
+          "text": "me attached a detailed proposal for and review.",
+          "score": -89.857546827784,
+          "per": 0.15151515151515152,
+          "cer": 0.14285714285714285,
+          "wer": 0.25
+        },
+        {
+          "text": "he attached a detailed proposal said and review.",
+          "score": -89.88252294158386,
+          "per": 0.24242424242424243,
+          "cer": 0.22448979591836735,
+          "wer": 0.375
+        },
+        {
+          "text": "be attached a detailed proposal can and review.",
+          "score": -89.8870634439645,
+          "per": 0.24242424242424243,
+          "cer": 0.20408163265306123,
+          "wer": 0.375
+        },
+        {
+          "text": "be attached a detailed proposal said and review.",
+          "score": -89.95712254621628,
+          "per": 0.24242424242424243,
+          "cer": 0.22448979591836735,
+          "wer": 0.375
+        },
+        {
+          "text": "he aromas a detailed proposal for and review.",
+          "score": -90.16257775891683,
+          "per": 0.30303030303030304,
+          "cer": 0.2857142857142857,
+          "wer": 0.375
+        },
+        {
+          "text": "he attached are detailed proposal for and review.",
+          "score": -90.3286402501084,
+          "per": 0.21212121212121213,
+          "cer": 0.1836734693877551,
+          "wer": 0.375
+        },
+        {
+          "text": "be attached are detailed proposal for and review.",
+          "score": -90.40323985474086,
+          "per": 0.21212121212121213,
+          "cer": 0.1836734693877551,
+          "wer": 0.375
+        },
+        {
+          "text": "he attached a detailed proposal for youth review.",
+          "score": -90.42454973755895,
+          "per": 0.12121212121212122,
+          "cer": 0.10204081632653061,
+          "wer": 0.25
+        },
+        {
+          "text": "be aromas a detailed proposal for and review.",
+          "score": -90.44512151771724,
+          "per": 0.30303030303030304,
+          "cer": 0.2857142857142857,
+          "wer": 0.375
+        },
+        {
+          "text": "be attached a detailed proposal for youth review.",
+          "score": -90.49914934219137,
+          "per": 0.12121212121212122,
+          "cer": 0.10204081632653061,
+          "wer": 0.25
+        },
+        {
+          "text": "per attached a detailed proposal for and review.",
+          "score": -90.66808715529696,
+          "per": 0.15151515151515152,
+          "cer": 0.16326530612244897,
+          "wer": 0.25
+        },
+        {
+          "text": "he attached a detailed proposal side and review.",
+          "score": -90.72052443217827,
+          "per": 0.24242424242424243,
+          "cer": 0.22448979591836735,
+          "wer": 0.375
+        },
+        {
+          "text": "were attached or detailed proposal for and review.",
+          "score": -90.7767547530058,
+          "per": 0.21212121212121213,
+          "cer": 0.1836734693877551,
+          "wer": 0.375
+        },
+        {
+          "text": "be attached a detailed proposal side and review.",
+          "score": -90.79512403681069,
+          "per": 0.24242424242424243,
+          "cer": 0.22448979591836735,
+          "wer": 0.375
+        },
+        {
+          "text": "her attached or detailed proposal for and review.",
+          "score": -90.83171968544556,
+          "per": 0.21212121212121213,
+          "cer": 0.20408163265306123,
+          "wer": 0.375
+        }
+      ]
+    },
+    {
+      "reference": "Can everyone share their current progress?",
+      "hypotheses": [
+        {
+          "text": "for everyone than their service progress?",
+          "score": -65.26777095432095,
+          "per": 0.35714285714285715,
+          "cer": 0.2926829268292683,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone them their service progress?",
+          "score": -66.03803832173034,
+          "per": 0.32142857142857145,
+          "cer": 0.3170731707317073,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone then their service progress?",
+          "score": -66.2193482460379,
+          "per": 0.32142857142857145,
+          "cer": 0.3170731707317073,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone job their service progress?",
+          "score": -67.44964591917373,
+          "per": 0.35714285714285715,
+          "cer": 0.34146341463414637,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone lead their service progress?",
+          "score": -67.8783667076906,
+          "per": 0.32142857142857145,
+          "cer": 0.3170731707317073,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone share their service progress?",
+          "score": -68.07075815567437,
+          "per": 0.25,
+          "cer": 0.21951219512195122,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "for everyone then there service progress?",
+          "score": -68.24672765677215,
+          "per": 0.32142857142857145,
+          "cer": 0.36585365853658536,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone shore their service progress?",
+          "score": -68.40262368582245,
+          "per": 0.2857142857142857,
+          "cer": 0.24390243902439024,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone there their service progress?",
+          "score": -68.47576892479307,
+          "per": 0.2857142857142857,
+          "cer": 0.2682926829268293,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone their their service progress?",
+          "score": -68.49107433348425,
+          "per": 0.2857142857142857,
+          "cer": 0.3170731707317073,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone them there service progress?",
+          "score": -68.6698886386273,
+          "per": 0.32142857142857145,
+          "cer": 0.36585365853658536,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone than there service progress?",
+          "score": -68.75541070019187,
+          "per": 0.35714285714285715,
+          "cer": 0.34146341463414637,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone then there current progress?",
+          "score": -69.02245487455114,
+          "per": 0.17857142857142858,
+          "cer": 0.21951219512195122,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone than their current progress?",
+          "score": -69.10654220602402,
+          "per": 0.21428571428571427,
+          "cer": 0.14634146341463414,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "for everyone them than service progress?",
+          "score": -69.38072413105326,
+          "per": 0.39285714285714285,
+          "cer": 0.3902439024390244,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone them there current progress?",
+          "score": -69.44561585640628,
+          "per": 0.17857142857142858,
+          "cer": 0.21951219512195122,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone than there current progress?",
+          "score": -69.53113791797088,
+          "per": 0.21428571428571427,
+          "cer": 0.1951219512195122,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone them then service progress?",
+          "score": -69.56281661553173,
+          "per": 0.35714285714285715,
+          "cer": 0.36585365853658536,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone them their current progress?",
+          "score": -69.87680957343342,
+          "per": 0.17857142857142858,
+          "cer": 0.17073170731707318,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "for everyone then their current progress?",
+          "score": -70.05811949774098,
+          "per": 0.17857142857142858,
+          "cer": 0.17073170731707318,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "for everyone them than current progress?",
+          "score": -70.15645134883223,
+          "per": 0.25,
+          "cer": 0.24390243902439024,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone than john service progress?",
+          "score": -70.29082609762065,
+          "per": 0.4642857142857143,
+          "cer": 0.4146341463414634,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone them then current progress?",
+          "score": -70.33854383331071,
+          "per": 0.21428571428571427,
+          "cer": 0.21951219512195122,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone then there touches progress?",
+          "score": -70.42618837321942,
+          "per": 0.35714285714285715,
+          "cer": 0.36585365853658536,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone job there service progress?",
+          "score": -70.49738454440666,
+          "per": 0.35714285714285715,
+          "cer": 0.3902439024390244,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone than their touches progress?",
+          "score": -70.5102757046923,
+          "per": 0.39285714285714285,
+          "cer": 0.2926829268292683,
+          "wer": 0.5
+        },
+        {
+          "text": "for everyone their job service progress?",
+          "score": -70.51268995309783,
+          "per": 0.39285714285714285,
+          "cer": 0.43902439024390244,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone then there teaches progress?",
+          "score": -70.59500181299124,
+          "per": 0.35714285714285715,
+          "cer": 0.3902439024390244,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone led them service progress?",
+          "score": -70.66821457365873,
+          "per": 0.35714285714285715,
+          "cer": 0.3902439024390244,
+          "wer": 0.6666666666666666
+        },
+        {
+          "text": "for everyone than their teaches progress?",
+          "score": -70.67908914446413,
+          "per": 0.39285714285714285,
+          "cer": 0.3170731707317073,
+          "wer": 0.5
+        }
+      ]
+    }
+  ],
+  "average_metrics": {
+    "per": 0.23088023088023085,
+    "cer": 0.19281723379543828,
+    "wer": 0.346031746031746
+  },
+  "oracle_metrics": {
+    "per": 0.10303030303030303,
+    "cer": 0.08094581475558568,
+    "wer": 0.18968253968253967
+  },
+  "confusion_matrix": null
+}

@@ -1,0 +1,63 @@
+{
+  "item_name": "CTC beam search, lexicon constraints, shallow fusion, and KenLM",
+  "bibliographic_identity": {
+    "short_name": "CTC, shallow fusion, and KenLM decoding",
+    "representative_sources": [
+      "CTC",
+      "KenLM",
+      "Deep AVSR",
+      "PyTorch CTC decoder"
+    ]
+  },
+  "task_and_units": "This object covers sequence decoding from frame-level or token-level recognizers, including CTC beam search and external language model constraints.",
+  "method_or_decoder": "CTC beam search keeps multiple prefix hypotheses. Shallow fusion adds an external LM score during decoding, while lexicon decoders restrict candidates to legal word sequences. KenLM provides fast n-gram scoring.",
+  "language_model_or_prior": "The prior can be a word n-gram, character n-gram, RNN LM, Transformer LM, or phoneme n-gram. The project uses a small phoneme 5-gram as a phonotactic prior and fuses ranks rather than calibrated scores.",
+  "dataset_and_metrics": "The sources cover ASR and VSR settings. Metrics are usually WER and sometimes CER; the project additionally reports SeqAcc, degradation rate, changed outputs, and oracle headroom.",
+  "reported_results": "The literature establishes that external LMs often improve CTC decoding, but score calibration and LM weight tuning are recurring concerns. This motivates rank-level fusion when sources have incompatible scales.",
+  "retraining_required": "No retraining is needed for attaching an external n-gram LM to a compatible decoder, although building the LM and matching tokenization are required.",
+  "cost_latency_reporting": "KenLM is designed for fast and memory-efficient n-gram queries. Runtime cost is dominated by the number of candidate sequences and their length.",
+  "relation_to_project_claims": "This is direct support for the project's KenLM phonotactic component. The paper should emphasize that it uses KenLM as a weak prior over candidate ranks, not as a fully integrated first-pass decoder.",
+  "limitations_or_risks": "LM training text must be independent from evaluation transcripts. If the project reports LRS3 results, the paper should keep the Enron-only LM provenance visible.",
+  "citation_use": "Direct method motivation for CTC, KenLM, and shallow-fusion context.",
+  "sources": [
+    {
+      "url": "https://aclanthology.org/W11-2123/",
+      "title": "KenLM: Faster and Smaller Language Model Queries",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": ["Kenneth Heafield"],
+      "year": 2011,
+      "venue": "WMT"
+    },
+    {
+      "url": "https://doi.org/10.1145/1143844.1143891",
+      "title": "Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1145/1143844.1143891",
+      "authors": ["Alex Graves", "Santiago Fernandez", "Faustino Gomez", "Juergen Schmidhuber"],
+      "year": 2006,
+      "venue": "ICML"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.02108",
+      "title": "Deep Audio-Visual Speech Recognition",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.1809.02108",
+      "authors": ["Triantafyllos Afouras", "Joon Son Chung", "Andrew Zisserman"],
+      "year": 2018,
+      "venue": "arXiv"
+    },
+    {
+      "url": "https://k2-fsa.github.io/icefall/decoding-with-langugage-models/shallow-fusion.html",
+      "title": "Decoding with Language Models: Shallow Fusion",
+      "retrieved_at": "2026-06-27",
+      "source_type": "documentation",
+      "authors": ["k2-fsa and icefall contributors"],
+      "year": 2023,
+      "venue": "icefall documentation"
+    }
+  ],
+  "uncertain": []
+}

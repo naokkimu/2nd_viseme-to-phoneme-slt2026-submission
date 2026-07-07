@@ -1,0 +1,51 @@
+iteration: 4
+responses:
+  - issue_id: V-M1
+    action: add_existing_evidence
+    rationale: "Knob sweep CSVs already contain K, gate, lambda sensitivity on LRS3-500"
+    ledger:
+      path: PAPER/source/questions.yaml
+      item_id: Q.result.ablation
+    artifact:
+      path: reports_pub/knobs/table_lambda_mc1.csv
+      hash: "sha256:b8b61a7e00aee866f8bb6ba1252b1d282da2580a6df26e2a3158129ffc0ac83e"
+    manuscript_target: "Section 6, Table tab:ablation_sensitivity"
+    status: planned
+  - issue_id: V-M2
+    action: add_existing_evidence
+    rationale: "At K=30 gate<=12, lambda grid isolates KenLM contribution holding pool fixed"
+    ledger:
+      path: PAPER/source/questions.yaml
+      item_id: Q.result.ablation
+    artifact:
+      path: reports_pub/knobs/table_lambda_mc1.csv
+      hash: "sha256:b8b61a7e00aee866f8bb6ba1252b1d282da2580a6df26e2a3158129ffc0ac83e"
+    manuscript_target: "Section 6 paragraph + table note"
+    status: planned
+  - issue_id: C-M1
+    action: add_existing_evidence
+    rationale: "Same table; add Top-K rows from tableZ for K=20 vs 30"
+    ledger:
+      path: PAPER/source/questions.yaml
+      item_id: Q.result.ablation
+    artifact:
+      path: reports_pub/knobs/tableZ_knobs_mc1.csv
+      hash: "sha256:e27c496324193827b20d183a9a382c5dcaae9afdc7594f838861aac66a5cbfb8"
+    manuscript_target: "Section 6, Table tab:ablation_sensitivity"
+    status: planned
+  - issue_id: C-M2
+    action: edit_text
+    rationale: "Replace untraceable dropout wording with lambda=0 (RRF beam+LLM) vs lambda=1"
+    manuscript_target: "Section 6 closing sentences"
+    status: planned
+  - issue_id: V-S1
+    action: defer
+    rationale: "End-to-end latency requires new measurement; KenLM<0.1ms and LLM cache already stated"
+    manuscript_target: "Section 7 Limitations"
+    status: planned
+  - issue_id: D-B1
+    action: defer_experiment
+    rationale: "No baseline artifact for modern V2P rescoring baselines"
+    required_artifact: "baseline comparison table"
+    status: deferred
+    deferred_issue_id: D-B1

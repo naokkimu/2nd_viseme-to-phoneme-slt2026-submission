@@ -1,0 +1,51 @@
+\section{Introduction}
+\label{sec:intro}
+
+Visual speech recognition and lipreading systems must decode phoneme sequences under
+tight compute budgets; compressed phoneme-token maps reduce search cost but merge visually
+confusable phoneme classes.
+Beyond accuracy, improved V2P decoding may support assistive lipreading when latency and
+privacy constraints are met; we evaluate decoding accuracy and latency under explicit
+operating regimes, not user studies or end-to-end accessibility deployments.
+Compressed maps widen hypothesis neighborhoods: the beam-best transcript is often not the
+best reachable candidate, and merged N-best lists show measurable \emph{oracle headroom}
+(beam-best vs.\ best-in-pool phoneme-token error) that beam scoring alone does not exploit.
+Reranking helps only when a recoverable transcript remains in the pool.
+Under viseme compression that prerequisite depends on \emph{collision structure} (which
+phonemes share a token class), candidate budget, and map design---not compression rate alone.
+Existing work has not characterized this boundary independently of recognizer quality.
+
+\subsection{Related Work and Positioning}
+Modern visual speech recognition (VSR) systems pursue end-to-end audiovisual encoders and
+large-scale pretraining \cite{shi_avhubert2022a,burchi_avec2023a,ma_conformer_avsr2021a},
+while viseme-to-phoneme (V2P) pipelines retain explicit phoneme-token maps for constrained
+decoding \cite{Bear2017PhonemeToVisemeMappings,Jeffers1971SeeWhatWeSay}.
+Post-processing and rescoring over N-best or lattice outputs is a long-standing ASR strategy
+\cite{Goel2000MinimumBayesRisk,Fiscus1997APostProcessingSystem}, and recent work applies
+generative LLM rescoring to speech hypotheses \cite{Tur2024ProGResPromptedGenerative}.
+Reciprocal rank fusion (RRF) offers a calibration-free way to combine heterogeneous rankers
+\cite{Cormack2009ReciprocalRankFusion}.
+We do \emph{not} claim a new SOTA VSR system.
+Instead we isolate a controlled decoding question: how much SeqAcc remains in merged V2P
+pools after compression?
+We also report reranking cost and latency when the visual encoder is fixed.
+This complements full-pipeline benchmarks rather than replacing them.
+
+Fixed-pool LLM naturalness reranking recovers measurable SeqAcc from merged V2P pools under
+compression without retraining the visual encoder (Section~\ref{sec:results}).
+
+\textbf{Contributions.}
+\begin{enumerate}
+\item \textbf{No-retrain stored-pool reranking.} LLM naturalness scoring on merged CTC
+  pools with score fusion and optional KenLM+RRF bundle under one gate.
+\item \textbf{Anchor pub500 gains.} Fixed-pool SeqAcc lifts at $K{=}30$, gate $\leq 12$
+  (Section~\ref{sec:results}; Table~\ref{tab:component_isolation}).
+\item \textbf{Recovery profiling.} Transcript-only map and budget analysis
+  (Section~\ref{sec:recov}).
+\item \textbf{Runtime accounting.} Stored-pool, live cached, and cold-cache latencies
+  (Section~\ref{sec:setup}; Table~\ref{tab:deploy}).
+\end{enumerate}
+
+We release traced CSV/JSON artifacts for all tables in the supplementary material so
+downstream work can reproduce numbers without rerunning proprietary LLM calls where caches
+exist.

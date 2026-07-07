@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "map_id": "modality_emg_muscle",
+    "family": "modality_inspired",
+    "modality": "emg_articulatory_muscle",
+    "assumptions": [
+      "Groups approximate muscle-region activation: lips, jaw/vowel opening, tongue tip, tongue body, velum, laryngeal.",
+      "This is not an EMG classifier result; it is a recoverability stress profile."
+    ],
+    "n_tokens": 7,
+    "generation": "deterministic hypothesis map; transcript-only recoverability profile, not neural separability evidence",
+    "claim_guardrail": "Do not claim modality-optimal tokenization without empirical recognizer evidence."
+  },
+  "consonants": {
+    "lips": [
+      "B",
+      "F",
+      "M",
+      "P",
+      "V",
+      "W"
+    ],
+    "tongue_tip": [
+      "D",
+      "DH",
+      "L",
+      "N",
+      "R",
+      "S",
+      "T",
+      "TH",
+      "Z"
+    ],
+    "tongue_body": [
+      "CH",
+      "G",
+      "JH",
+      "K",
+      "NG",
+      "SH",
+      "Y",
+      "ZH"
+    ],
+    "laryngeal": [
+      "HH"
+    ]
+  },
+  "vowels": {
+    "jaw_open_vowels": [
+      "AA",
+      "AE",
+      "AO",
+      "AW",
+      "AY"
+    ],
+    "mid_vowels": [
+      "AH",
+      "EH",
+      "ER",
+      "EY",
+      "OW",
+      "OY"
+    ],
+    "high_vowels": [
+      "IH",
+      "IY",
+      "UH",
+      "UW"
+    ]
+  }
+}

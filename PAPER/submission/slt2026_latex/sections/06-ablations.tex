@@ -1,0 +1,55 @@
+\section{Ablations and Sensitivity}
+\label{sec:ablations}
+
+Hyperparameters were chosen from pre-specified discrete grids logged before final scoring
+(experiment ledger and knob tables in the supplementary material).
+Grid sweeps varied Top-$K$, gate length, $\lambda$, and $\kappa$ on the fixed pub500 pool
+without retraining; bundled headline setups were selected under a flip-rate cap
+($\leq 6\%$) before inspecting held-out-style final metrics on the same $N{=}\EvalN$ join.
+We report factorial component rows and sensitivity tables; Section~\ref{sec:review_evidence}
+adds post-hoc five-fold partition checks and prompt/model ablations on the same fixed pool
+without nested hyperparameter tuning per fold.
+Table~\ref{tab:component_isolation} isolates reranking components on a fixed stored pool;
+Table~\ref{tab:ablation_sensitivity} sweeps $\lambda$, Top-$K$, and gating under the same
+grid protocol (Table~\ref{tab:ablation_sensitivity} and supplementary knob tables).
+
+At fixed $K{=}30$ and gate $\leq 12$, increasing $\lambda$ from 0 (RRF beam+LLM) to 1.0
+(RRF+KenLM) changes the RRF row by \textbf{+0.49} SeqAcc points (70.80\%
+$\rightarrow$ 71.29\%) with moderate flip-rate increase (4.6\% $\rightarrow$ 5.2\%).
+This does \emph{not} isolate KenLM lift over LLM-only: at $\lambda{=}1$ the bundled row
+coincides with LLM-only (Table~\ref{tab:component_isolation}).
+For RRF-only ($\lambda{=}0$), Top-$K$ 20$\rightarrow$30 adds \textbf{+0.24} points at
+the same gate; with KenLM enabled, $K{=}20$ and $K{=}30$ differ by only 0.08 points.
+Disabling the length gate raises mean gain (+3.22 vs.\ +2.57 points) but increases flip rate
+to 8.4\%, consistent with the pre-specified operating objective in Section~\ref{sec:setup}.
+RRF damping $\kappa{=}60$ is stable; $\kappa{=}90$ slightly smooths outliers (not tabulated).
+Map-level sensitivity (fixed pool per map) is summarized in Table~\ref{tab:map_gen_full};
+\MapMediumTwelve{} benefits most (+3.14~pt) while \MapStrongNine{} matches the anchor
+map, consistent with overlapping compression groups.
+
+\begin{table}[!t]
+\centering
+\caption{Sensitivity rows from pre-run knob sweeps (LRS3-500; medium compression;
+  gate $\leq 12$).}
+\label{tab:ablation_sensitivity}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Setting & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
+\midrule
+\multicolumn{5}{l}{\emph{$K{=}30$, gate $\leq 12$}} \\
+RRF $\lambda{=}0$             & 70.80 & +2.08 & 4.6 & 35.3 \\
+RRF+KenLM $\lambda{=}0.1$       & 70.86 & +2.14 & 4.6 & 36.8 \\
+RRF+KenLM $\lambda{=}1.0$       & 71.29 & +2.57 & 5.2 & 41.4 \\
+\addlinespace
+\multicolumn{5}{l}{\emph{$\lambda{=}1$, gate $\leq 12$}} \\
+RRF+KenLM $K{=}20$              & 71.37 & +2.64 & 4.6 & 38.6 \\
+RRF+KenLM $K{=}30$              & 71.29 & +2.57 & 5.2 & 41.4 \\
+\addlinespace
+\multicolumn{5}{l}{\emph{$K{=}30$, $\lambda{=}1$}} \\
+gate $\leq 12$                  & 71.29 & +2.57 & 5.2 & 41.4 \\
+gate off                        & 71.94 & +3.22 & 8.4 & 59.4 \\
+\bottomrule
+\end{tabular}
+\end{table}

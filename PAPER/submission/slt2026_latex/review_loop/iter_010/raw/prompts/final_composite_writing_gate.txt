@@ -1,0 +1,16 @@
+reviewer_id: composite_writing_gate
+skill: composite-writing-reviewer
+model: gpt-5.5-medium
+iteration: 10-final
+timestamp_utc: 2026-06-30T13:08:00Z
+manuscript_path: PAPER/submission/slt2026_latex/main.tex
+manuscript_hash: post-edit
+
+Review the current manuscript as a composite writing gate. Do not inspect prior gate files or prior reviewer outputs. The manuscript has just been revised to disambiguate K/M notation, define random maps, align recoverability captions with transcript-only scope, clarify KenLM contribution, and add evidence-source captions.
+
+Return Markdown with:
+1. Readiness: Pass, Borderline, or Fail.
+2. Critical issue count.
+3. Major issue count.
+4. Main writing risks.
+5. Required edits if not Pass.

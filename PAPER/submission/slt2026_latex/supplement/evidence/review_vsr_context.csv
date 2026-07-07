@@ -1,0 +1,4 @@
+system,metric,value,source,note
+"AV-HuBERT (LRS3, 433h labeled)",WER [%],26.9,"Shi et al., ICLR 2022 (arXiv:2201.02185)",Published full-pipeline VSR; not matched to pub500 subset
+"This work (pub500 stored pool, beam)",SeqAcc [%],68.72,supplement/evidence/compare_medium_compression1.csv,Controlled decoding metric; not directly commensurable with WER
+This work (pub500 LLM-only fixed pool),SeqAcc [%],71.29,review_experiments reruns,Same pool; +delta vs beam

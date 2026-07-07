@@ -1,0 +1,53 @@
+{
+  "item_name": "ROVER, MBR, RRF, and rank or system combination",
+  "bibliographic_identity": {
+    "short_name": "System combination and rank fusion",
+    "representative_sources": [
+      "ROVER",
+      "MBR ASR",
+      "Reciprocal Rank Fusion"
+    ]
+  },
+  "task_and_units": "This object covers combining multiple recognizer outputs, candidate rankings, or decision criteria into a final sequence.",
+  "method_or_decoder": "ROVER aligns and votes over recognizer outputs, MBR selects hypotheses that minimize expected loss, and RRF combines ranked lists by reciprocal rank without requiring calibrated score magnitudes.",
+  "language_model_or_prior": "These methods do not require a language model, but they can combine outputs or ranks produced by language models, acoustic models, phonotactic priors, or semantic scorers.",
+  "dataset_and_metrics": "ROVER and MBR are historically evaluated with WER in ASR. RRF was proposed for information retrieval, but its score-calibration advantage transfers naturally to heterogeneous candidate rankings.",
+  "reported_results": "The shared result is that combination can outperform a single source when the sources make partially independent errors. RRF is especially attractive when only rank order is reliable.",
+  "retraining_required": "These are decoding or post-processing methods and generally do not require retraining the base recognizer.",
+  "cost_latency_reporting": "Combination cost depends on candidate count and alignment or ranking work. RRF is cheap because it only requires sorted candidate lists and a damping constant.",
+  "relation_to_project_claims": "This is the direct conceptual support for using RRF over beam, LLM, and KenLM rankings. It also suggests future comparisons against MBR and ROVER-style consensus.",
+  "limitations_or_risks": "RRF ignores score magnitudes. If one source is well calibrated and much stronger than the others, score-based fusion or MBR can outperform plain rank fusion.",
+  "citation_use": "Direct method motivation and future-work comparators.",
+  "sources": [
+    {
+      "url": "https://ieeexplore.ieee.org/document/659110",
+      "title": "A post-processing system to yield reduced word error rates: Recognizer Output Voting Error Reduction (ROVER)",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": ["Jonathan G. Fiscus"],
+      "year": 1997,
+      "venue": "ASRU"
+    },
+    {
+      "url": "https://doi.org/10.1006/csla.2000.0138",
+      "title": "Minimum Bayes-Risk Automatic Speech Recognition",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1006/csla.2000.0138",
+      "authors": ["Vaibhava Goel", "William J. Byrne"],
+      "year": 2000,
+      "venue": "Computer Speech and Language"
+    },
+    {
+      "url": "https://doi.org/10.1145/1571941.1572114",
+      "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1145/1571941.1572114",
+      "authors": ["Gordon V. Cormack", "Charles L. A. Clarke", "Stefan Buettcher"],
+      "year": 2009,
+      "venue": "SIGIR"
+    }
+  ],
+  "uncertain": []
+}

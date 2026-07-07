@@ -1,0 +1,15 @@
+mapping_family,stage_id,failure_type,n,mean_wer,mean_candidate_count,recoverable_later_rate
+designed_compressed,S4,lattice_explosion,2,0.07142857142857142,100.0,0.0
+designed_compressed,S4,oracle_loss,4,0.49516908212560384,100.0,0.0
+lexical_adversarial,S4,oracle_loss,6,0.7743271221532092,100.0,0.0
+lexicon_optimized_weird,S4,oracle_loss,3,0.550954681389464,100.0,0.0
+random_balanced,S4,lattice_explosion,1,0.2222222222222222,100.0,0.0
+random_balanced,S4,rank_failure,1,0.17391304347826086,100.0,0.0
+random_unbalanced,S4,lattice_explosion,1,0.07142857142857142,100.0,0.0
+random_unbalanced,S4,oracle_loss,2,0.3405797101449275,100.0,0.0
+stage_ablation,S0,early_bottleneck_failure,6,0.927536231884058,1.0,0.0
+stage_ablation,S1,lattice_explosion,3,0.4874626178974005,1000000000000.0,0.0
+stage_ablation,S2,lattice_explosion,3,0.0,1000000000000.0,0.0
+stage_ablation,S3,lattice_explosion,3,0.4874626178974005,1000000000000.0,0.0
+stage_ablation,S4,oracle_loss,2,0.49516908212560384,30.0,0.0
+stage_ablation,S4,rank_failure,1,0.07142857142857142,30.0,0.0

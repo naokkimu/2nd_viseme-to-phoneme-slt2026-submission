@@ -1,0 +1,107 @@
+\needspace{8\baselineskip}
+\section{Additional Rescoring Baselines and Stability Checks}
+\label{sec:review_evidence}
+
+Supplemental rows on the same stored pub500 pool add external N-best rescoring, clip-ID
+five-fold stability, prompt/model ablation, and published VSR orientation.
+Scope for folds and VSR rows is in Section~\ref{sec:limits}.
+
+\textbf{External N-best rescoring.}
+Table~\ref{tab:external_baselines} adds MBR \cite{Goel2000MinimumBayesRisk},
+ROVER-style voting \cite{Fiscus1997APostProcessingSystem}, and weighted acoustic+LM sum
+($\beta{=}0.5$) on identical pools ($K{=}30$, gate $\leq 12$).
+MBR uses normalized edit-distance consensus; ROVER applies majority vote per clip; weighted
+sum combines CTC and KenLM log-scores ($\beta{=}0.5$).
+Classical rescoring does not beat beam on this pool (MBR/ROVER: $-$0.33~pt); LLM-only gains
+match Table~\ref{tab:component_isolation}, so lift is not generic fusion alone.
+
+\begin{table}[!t]
+\centering
+\caption{External and LLM rescoring on pub500 ($N{=}\EvalN$; $K{=}30$; gate $\leq 12$).}
+\label{tab:external_baselines}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+System & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
+\midrule
+Beam                 & 68.72 & 0.00  & 0.0  & 0.0  \\
+Wtd.\ sum ($\beta{=}0.5$) & 68.72 & 0.00  & 0.0  & 0.0  \\
+MBR                  & 68.39 & $-$0.33 & 7.6  & 18.5 \\
+ROVER                & 68.39 & $-$0.33 & 5.0  & 10.2 \\
+Score fusion         & 71.07 & +2.35 & 3.8  & 35.7 \\
+LLM-only             & 71.29 & +2.57 & 5.2  & 41.4 \\
+RRF+KenLM            & 71.29 & +2.57 & 5.2  & 41.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Post-hoc five-fold stability.}
+Clips are partitioned into five folds by SHA256 clip ID (fixed hyperparameters per fold;
+no nested tuning).
+Mean $\Delta$SeqAcc vs.\ beam appears in Table~\ref{tab:cv5}; VSR orientation rows are in
+Table~\ref{tab:vsr_context} (repeatability scope in Section~\ref{sec:limits}).
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{minipage}[t]{0.48\columnwidth}
+\centering
+\caption{Five-fold mean $\Delta$SeqAcc [pt] vs.\ beam (SHA256 clip-ID folds).}
+\label{tab:cv5}
+\begin{tabular}{@{}lc@{}}
+\toprule
+System & Mean $\Delta$ [pt] \\
+\midrule
+MBR           & $-$0.32 \\
+ROVER         & $-$0.32 \\
+Score fusion  & +2.35 \\
+LLM-only      & +2.56 \\
+RRF+KenLM     & +2.56 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\columnwidth}
+\centering
+\caption{VSR context (orientation only; WER vs.\ SeqAcc not commensurable).}
+\label{tab:vsr_context}
+\begin{tabular}{@{}lc@{}}
+\toprule
+System & Value \\
+\midrule
+AV-HuBERT \cite{shi_avhubert2022a} & 26.9 WER \\
+Pub500 beam & 68.72 SeqAcc \\
+Pub500 LLM-only & 71.29 SeqAcc \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table}
+
+\textbf{Prompt and open-model proxy.}
+Table~\ref{tab:prompt_ablation} compares full vs.\ phonotactic-only prompts and a
+\texttt{gpt-4o-mini} proxy on an 80-utterance prefix subset (first pool IDs in merge order;
+not stratified random).
+Full vs.\ phonotactic-only LLM prompts differ by only 0.15~pt SeqAcc (+2.41 vs.\ +2.27~pt
+vs.\ full-pool beam baseline).
+\texttt{gpt-4o-mini} under the full prompt reaches +1.48~pt, suggesting cheaper models trade
+accuracy for cost but preserve part of the lift.
+Cold-cache RRF+KenLM on the same subset matches cached LLM-only SeqAcc (71.77\%; 58/80 gated
+LLM calls) with response reuse disabled.
+
+\begin{table}[!t]
+\centering
+\caption{LLM prompt/model ablation (80-utt subset; vs.\ full-pool beam baseline).}
+\label{tab:prompt_ablation}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Condition & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] \\
+\midrule
+Full (gpt-4o, full prompt)            & 71.77 & +2.41 & 7.5 \\
+Phonotactic (gpt-4o)                  & 71.62 & +2.27 & 8.8 \\
+Mini proxy (gpt-4o-mini, full prompt) & 70.83 & +1.48 & 8.8 \\
+\bottomrule
+\end{tabular}
+\end{table}

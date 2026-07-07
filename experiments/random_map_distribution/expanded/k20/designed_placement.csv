@@ -1,0 +1,3 @@
+mapping,mapping_family,K,WER,random_WER_median,random_percentile_lower_is_better,placement
+identity,identity,39,0.0,0.05434782608695652,1.0,random-top-or-better
+medium_compression1,designed_compressed,9,0.49516908212560384,0.05434782608695652,0.0,worse-than-random-median

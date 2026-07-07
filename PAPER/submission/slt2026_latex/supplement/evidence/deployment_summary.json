@@ -1,0 +1,97 @@
+{
+  "run_id": "deployment-pub500-mc1",
+  "mapping": "src/mappings/medium_compression1.json",
+  "test": "data/public_lrs3_500.json",
+  "nbest": "experiments/nbest_pub/merged_mc1_pub500.json",
+  "settings": {
+    "topk": 30,
+    "gate_max_len": 12,
+    "rrf_k": 60,
+    "kenlm_lambda": 1.0,
+    "mode": "rrf_kenlm"
+  },
+  "artifacts": {
+    "offline_latency_json": "/Users/naokkimu/viseme_deployment_evidence/deployment/offline_latency.json",
+    "cached_profile_json": "/Users/naokkimu/viseme_deployment_evidence/deployment/cached_rrf_kenlm_profile.json",
+    "uncached_profile_json": "/Users/naokkimu/viseme_deployment_evidence/deployment/uncached_rrf_kenlm_profile.json"
+  },
+  "merge_load_ms": 5.026957951486111,
+  "stored_pool_rerank_only_ms": {
+    "p50": 0.050728966016322374,
+    "p95": 0.07070798892527819
+  },
+  "stored_pool_breakdown_ms": {
+    "beam": {
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "kenlm": {
+      "p50": 0.01856300514191389,
+      "p95": 0.03245903644710779
+    },
+    "rrf": {
+      "p50": 0.03191700670868158,
+      "p95": 0.03529200330376625
+    }
+  },
+  "cached_llm_path": {
+    "n": 498,
+    "ms_beam": {
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "ms_rank": {
+      "p50": 0.4550415324047208,
+      "p95": 0.6430830108001828
+    },
+    "ms_total": {
+      "p50": 0.46016706619411707,
+      "p95": 0.6484169280156493
+    },
+    "llm_cache_hits": 349,
+    "llm_cache_misses": 0,
+    "llm_api_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "n": 0
+    },
+    "llm_total_tokens": 0,
+    "use_cache": true,
+    "live_beam": false
+  },
+  "uncached_llm_path": {
+    "n": 40,
+    "ms_beam": {
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "ms_rank": {
+      "p50": 1548.653353995178,
+      "p95": 2846.9247500179335
+    },
+    "ms_total": {
+      "p50": 1548.6997915431857,
+      "p95": 2846.9535000622272
+    },
+    "llm_cache_hits": 0,
+    "llm_cache_misses": 28,
+    "llm_api_ms": {
+      "p50": 1661.684854014311,
+      "p95": 2845.640374929644,
+      "n": 28
+    },
+    "llm_total_tokens": 23112,
+    "use_cache": false,
+    "live_beam": false
+  },
+  "notes": [
+    "offline_latency: KenLM+RRF on stored n-best (beam=0 in profiler)",
+    "cached_llm_path: full pub500 RRF+KenLM with persistent LLM cache",
+    "uncached_llm_path: gated subset with empty LLM cache (API wall time)"
+  ],
+  "hashes": {
+    "offline_latency": "sha256:5c581162298827fb68a5128cbda6d2883ec88c404d726fb34513ac823626ce0b",
+    "cached_profile": "sha256:0b8e3c9ca7d5243e98ac5673e2a601689142bc34369999d15f188fa93d83175e",
+    "uncached_profile": "sha256:62dfe5c8b320f7f40db09154e78b8b817c177ce7a465a25776bfc05ccd3de09e"
+  }
+}

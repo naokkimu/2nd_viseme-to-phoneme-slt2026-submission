@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+      "beam_search": {
+        "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in that year 2 16 01 fire",
+        "score": -370.6051110925873,
+        "match_ratio": 56.52173913043478
+      },
+      "llm_reranking": {
+        "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in that year 2 16 01 fire",
+        "score": -370.6051110925873,
+        "match_ratio": 56.52173913043478
+      },
+      "improvement": 0.0
+    },
+    {
+      "original": "rating drops below investment grade according to company filings",
+      "beam_search": {
+        "best_match": "writing blocks course investment great according to company failings",
+        "score": -146.74899568595976,
+        "match_ratio": 44.44444444444444
+      },
+      "llm_reranking": {
+        "best_match": "waiting blocks course investment great according to company filings",
+        "score": 0.048039215686274506,
+        "match_ratio": 55.55555555555556
+      },
+      "improvement": 11.111111111111114
+    },
+    {
+      "original": "those instances where limits are granted to a business unit for a basket of",
+      "beam_search": {
+        "best_match": "those instances where records are granted to a business unit for a basket of",
+        "score": -206.52882648225147,
+        "match_ratio": 92.85714285714286
+      },
+      "llm_reranking": {
+        "best_match": "those instances where records are granted to a business unit for a basket of",
+        "score": -206.52882648225147,
+        "match_ratio": 92.85714285714286
+      },
+      "improvement": 0.0
+    },
+    {
+      "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+      "beam_search": {
+        "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+        "score": -180.28065319927373,
+        "match_ratio": 50.0
+      },
+      "llm_reranking": {
+        "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+        "score": 0.05,
+        "match_ratio": 50.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "original": "375 rene periard gatineau p quebec",
+      "beam_search": {
+        "best_match": "375 once periard gatineau be treated",
+        "score": -93.36977526905261,
+        "match_ratio": 50.0
+      },
+      "llm_reranking": {
+        "best_match": "375 once periard gatineau to quebec",
+        "score": 0.046153846153846156,
+        "match_ratio": 66.66666666666666
+      },
+      "improvement": 16.666666666666657
+    }
+  ],
+  "avg_improvement": 5.5555555555555545,
+  "alpha": 0.1
+}

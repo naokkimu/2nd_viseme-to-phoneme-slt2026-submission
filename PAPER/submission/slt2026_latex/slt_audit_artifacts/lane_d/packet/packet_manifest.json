@@ -1,0 +1,16 @@
+{
+  "input_pdf": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/build/main.pdf",
+  "out_dir": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/slt_audit_artifacts/lane_d/packet",
+  "render_dir": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/slt_audit_artifacts/lane_d/packet/renders",
+  "page_count": 6,
+  "dpi": 200,
+  "engine": "pymupdf",
+  "contact_sheets": [
+    "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/slt_audit_artifacts/lane_d/packet/contact_sheets/contact_sheet_01_p1-6.png"
+  ],
+  "agent_instructions": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/slt_audit_artifacts/lane_d/packet/agent_instructions.md",
+  "audit_report_template": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/slt_audit_artifacts/lane_d/packet/audit_report_template.md",
+  "audit_findings_template": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/slt_audit_artifacts/lane_d/packet/audit_findings_template.json",
+  "preflight_returncode": 0,
+  "inspect_returncode": 0
+}

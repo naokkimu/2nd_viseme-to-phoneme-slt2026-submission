@@ -1,0 +1,23 @@
+\needspace{10\baselineskip}
+\section{Discussion}
+\label{sec:discussion}
+
+Section~\ref{sec:results} reports factorial and runtime outcomes; here we focus on row
+selection and naming.
+
+Practitioners should match objective to table rows: LLM-only or RRF+KenLM for max SeqAcc
+under warm cache; score fusion or gated RRF-only for lower flip rate; collision-balanced
+maps before adding reranker cost when redesigning token sets (Section~\ref{sec:recov}).
+
+\textbf{Why RRF+KenLM as the operating label?}
+The headline setup bundles beam, LLM, and KenLM ranks under one gate so downstream code can
+swap $\lambda$ and $\kappa$ without changing the inference graph.
+It does not beat LLM-only on the anchor fixed pool (Table~\ref{tab:component_isolation}).
+Keeping KenLM in the fusion preserves a phonotactic prior that may matter on noisier pools
+and aligns with historical ASR rescoring pipelines that combine acoustic, LM, and auxiliary
+rankers \cite{Goel2000MinimumBayesRisk,Fiscus1997APostProcessingSystem}.
+
+\textbf{Runtime regimes.}
+Stored-pool, live cached, and cold-cache/API paths are defined in Section~\ref{sec:setup}
+(Table~\ref{tab:deploy}).
+Assistive, privacy, and user-study scope are consolidated in Section~\ref{sec:limits}.

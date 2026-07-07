@@ -1,0 +1,22 @@
+{
+  "minimal_compression": {
+    "compression_ratio": 75.0,
+    "avg_match_ratio": 68.58725703317113
+  },
+  "medium_compression1": {
+    "compression_ratio": 79.54545454545455,
+    "avg_match_ratio": 69.85085889315852
+  },
+  "medium_compression2": {
+    "compression_ratio": 84.0909090909091,
+    "avg_match_ratio": 65.8717997996416
+  },
+  "max_compression": {
+    "compression_ratio": 88.63636363636364,
+    "avg_match_ratio": 54.249136725564185
+  },
+  "best_mapping": {
+    "compression_ratio": 81.81818181818181,
+    "avg_match_ratio": 66.98007171514243
+  }
+}

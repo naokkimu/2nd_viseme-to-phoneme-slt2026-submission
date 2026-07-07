@@ -1,0 +1,26 @@
+{
+  "systems": {
+    "rrf_kenlm": [
+      {
+        "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+        "hyp": "stuff i have a 0 1 winding problem will set up to fixed i felt this in that year 2 16 01 fire"
+      },
+      {
+        "original": "rating drops below investment grade according to company filings",
+        "hyp": "waiting blocks course investment great according to company filings"
+      },
+      {
+        "original": "those instances where limits are granted to a business unit for a basket of",
+        "hyp": "those instances where records are granted to a business unit for a basket of"
+      },
+      {
+        "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+        "hyp": "http today bna got it bna been nsf it a0a4y6f4v2_"
+      },
+      {
+        "original": "375 rene periard gatineau p quebec",
+        "hyp": "375 once periard gatineau to quebec"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+version: "1.1"
+manuscript: PAPER/submission/slt2026_latex/main.tex
+manuscript_root: PAPER/submission/slt2026_latex
+venue: slt
+writing_skill: composite-writing-reviewer
+venue_skill: slt-review-simulation
+reviewer_model: gpt-5.5-medium
+editor_model: claude-4.6-sonnet-medium-thinking
+max_iterations: 5
+commit_each_revision: false
+user_exit_criterion: "all 5 reviewers score >= 5.0/6; fill 6 SLT content pages"
+page_target_content: 6
+format_audit_each_iteration: true
+format_audit_skill: slt-format-audit
+gates_required:
+  - writing_gate
+  - reviewer_satisfaction_gate
+  - positioning_gate
+  - scientific_gate
+  - evidence_gate
+  - deferred_issue_gate
+  - compile_gate
+optional_positioning_reviewers: []
+positioning_gate:
+  enabled: false
+  blocking: false
+compile_gate:
+  enabled: true
+  command: "latexmk -pdf -interaction=nonstopmode -output-directory=build main.tex"
+venue_thresholds:
+  median_overall_min: 4
+  reviewer_floor: 3
+  require_full_rerun_on_final: true
+evidence_sources:
+  question_ledgers:
+    - PAPER/source/questions.yaml
+    - qpaper.yaml
+  result_dirs:
+    - reports_pub/
+    - experiments/
+    - PAPER/generated/
+  manuscript_trace:
+    - PAPER/generated/trace.md
+allowed_additional_work:
+  - organize_existing_data
+  - extract_values_from_existing_artifacts
+  - lightweight_analysis_existing_data
+  - add_missing_description_or_caveat
+  - add_traceable_evidence_to_text_or_tables
+  - compile_and_format_checks
+forbidden_work:
+  - new_model_training
+  - new_benchmark_sweeps
+  - new_data_collection
+  - new_baseline_experiments
+loop:
+  required: true
+  mode: dynamic
+  sentinel_prefix: AGENT_LOOP_WAKE_AUDITABLE_REVIEW
+  payload: "iter_012 review experiments + five-reviewer rerun; >=5 gate"
+  schedule: "one-shot heartbeat armed by shell sleeper"
+  armed_at_utc: "2026-07-01T00:00:00Z"
+  heartbeat_status: "armed_and_observed"
+  stop_condition: "all required gates pass or user explicitly stops"

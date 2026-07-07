@@ -1,0 +1,16 @@
+# SLT Format Checks
+PDF: /Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/build/main.pdf
+TeX: not provided
+Track: double-blind
+Pages: 6
+References start page: 6
+Content pages: 5
+Reference pages: 1
+Min body font: 8.88 pt
+Abstract words: 110
+Fonts: CMBX10, CMBX7, CMEX10, CMMI10, CMMI7, CMMI8, CMMI9, CMR10...
+
+Issues: 2
+
+% FONT_SIZE (Global) [FONT SIZE] [Severity: Minor] [Priority: P2]: Minimum detected font size 8.88 pt is below 9.0 pt; verify this is limited to IEEE template abstract/keywords/captions rather than body text
+% LENGTH (Page 6) [LENGTH] [Severity: Minor] [Priority: P2]: Page at/after REFERENCES may contain non-reference body content (heuristic)

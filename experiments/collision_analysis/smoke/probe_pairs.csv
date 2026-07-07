@@ -1,0 +1,16 @@
+mapping,mapping_family,probe_pair,a_in_evaluated_corpus,b_in_evaluated_corpus,a_count,b_count,same_token_signature,same_phoneme_sequence,phoneme_distance,token_signature_a,token_signature_b,quantitative_use
+identity,identity,to/do,True,False,2,0,False,False,1,T UW,D UW,yes
+identity,identity,to/two,True,False,2,0,True,True,0,T UW,T UW,yes
+identity,identity,bat/pat,False,False,0,0,False,False,1,B AE T,P AE T,lexicon_only_probe
+identity,identity,can/man,False,False,0,0,False,False,1,K AE N,M AE N,lexicon_only_probe
+identity,identity,right/light,False,False,0,0,False,False,1,R AY T,L AY T,lexicon_only_probe
+medium_compression1,designed_compressed,to/do,True,False,2,0,True,False,1,group_6 group_3,group_6 group_3,yes
+medium_compression1,designed_compressed,to/two,True,False,2,0,True,True,0,group_6 group_3,group_6 group_3,yes
+medium_compression1,designed_compressed,bat/pat,False,False,0,0,True,False,1,group_6 group_1 group_6,group_6 group_1 group_6,lexicon_only_probe
+medium_compression1,designed_compressed,can/man,False,False,0,0,True,False,1,group_6 group_1 group_4,group_6 group_1 group_4,lexicon_only_probe
+medium_compression1,designed_compressed,right/light,False,False,0,0,True,False,1,group_5 group_2 group_6,group_5 group_2 group_6,lexicon_only_probe
+stress_consonants_collapsed_vowels_preserved,phonology_stress_test,to/do,True,False,2,0,True,False,1,C_COLLAPSED UW,C_COLLAPSED UW,yes
+stress_consonants_collapsed_vowels_preserved,phonology_stress_test,to/two,True,False,2,0,True,True,0,C_COLLAPSED UW,C_COLLAPSED UW,yes
+stress_consonants_collapsed_vowels_preserved,phonology_stress_test,bat/pat,False,False,0,0,True,False,1,C_COLLAPSED AE C_COLLAPSED,C_COLLAPSED AE C_COLLAPSED,lexicon_only_probe
+stress_consonants_collapsed_vowels_preserved,phonology_stress_test,can/man,False,False,0,0,True,False,1,C_COLLAPSED AE C_COLLAPSED,C_COLLAPSED AE C_COLLAPSED,lexicon_only_probe
+stress_consonants_collapsed_vowels_preserved,phonology_stress_test,right/light,False,False,0,0,True,False,1,C_COLLAPSED AY C_COLLAPSED,C_COLLAPSED AY C_COLLAPSED,lexicon_only_probe

@@ -1,0 +1,13 @@
+mapping,route_id,route_name,route_status,n,SeqAcc,WER,CER,Oracle@30_WER,Oracle@30_retained,Oracle@100_WER,Oracle@100_retained,candidate_count,latency_sec,LLM_calls
+identity,R1,token_to_1best_phoneme_to_text,run,3,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.1662444440104688,0
+identity,R2,token_to_phoneme_lattice_to_word_lattice,run,3,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1656858.6666666667,0.8841729446624716,0
+identity,R3,token_to_direct_word_lattice,run,3,1.0,0.0,0.0,0.0,1.0,0.0,1.0,85.33333333333333,0.007713208013835053,0
+identity,R4,token_to_direct_llm_generation,not_run_unconfigured,3,1.0,0.0,0.0,0.0,1.0,0.0,1.0,85.33333333333333,0.0,0
+identity,R5,token_to_word_lattice_llm_rerank,not_run_unconfigured,3,1.0,0.0,0.0,0.0,1.0,0.0,1.0,85.33333333333333,0.0,0
+identity,R6,token_to_word_lattice_kenlm_llm_rrf,not_run_unconfigured,3,1.0,0.0,0.0,0.0,1.0,0.0,1.0,85.33333333333333,0.0,0
+medium_compression1,R1,token_to_1best_phoneme_to_text,run,3,0.0,0.8654244306418218,1.4045833333333333,0.8654244306418218,0.0,0.8654244306418218,0.0,1.0,0.1532168053284598,0
+medium_compression1,R2,token_to_phoneme_lattice_to_word_lattice,run,3,0.0,0.4874626178974005,0.30444444444444446,0.0,1.0,0.0,1.0,1000000000000.0,0.6557308056896242,0
+medium_compression1,R3,token_to_direct_word_lattice,run,3,0.0,0.35392224522659305,0.21,0.22705314009661834,0.3333333333333333,0.22705314009661834,0.3333333333333333,100.0,0.17251747233482698,0
+medium_compression1,R4,token_to_direct_llm_generation,not_run_unconfigured,3,0.0,0.35392224522659305,0.21,0.22705314009661834,0.3333333333333333,0.22705314009661834,0.3333333333333333,100.0,0.0,0
+medium_compression1,R5,token_to_word_lattice_llm_rerank,not_run_unconfigured,3,0.0,0.35392224522659305,0.21,0.22705314009661834,0.3333333333333333,0.22705314009661834,0.3333333333333333,100.0,0.0,0
+medium_compression1,R6,token_to_word_lattice_kenlm_llm_rrf,not_run_unconfigured,3,0.0,0.35392224522659305,0.21,0.22705314009661834,0.3333333333333333,0.22705314009661834,0.3333333333333333,100.0,0.0,0

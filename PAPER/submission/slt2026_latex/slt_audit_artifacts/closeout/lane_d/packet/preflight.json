@@ -1,0 +1,142 @@
+{
+  "pdf": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/build/main.pdf",
+  "page_count": 6,
+  "encrypted": false,
+  "page_sizes_pt": [
+    {
+      "width": 612.0,
+      "height": 792.0
+    }
+  ],
+  "fonts": [
+    {
+      "name": "ABJKWP+CMSY10",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "DFGLRG+CMMI8",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "HQNCIF+NimbusRomNo9L-Medi",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "IXNPPI+CMEX10",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "JYDOJV+CMBX10",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "KARWDH+CMR9",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "LJCUZC+CMMI7",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "LREKMX+NimbusRomNo9L-MediItal",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "MFGXVX+CMSY7",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "MICXOT+NimbusMonL-Regu",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "MLLELN+CMR7",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "MOEQIF+CMBX7",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "ORIFWM+CMSY8",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "RPLWXT+CMMI10",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "RZTYJJ+CMSY9",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "SMPOEY+NimbusRomNo9L-ReguItal",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "TUNHXE+CMR8",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "TZNNOB+CMMI9",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "VLWIQM+CMR10",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    },
+    {
+      "name": "VNVJVS+NimbusRomNo9L-Regu",
+      "type": "pfa",
+      "encoding": "Type1",
+      "embedded": "no"
+    }
+  ],
+  "warnings": [
+    "Non-embedded fonts detected: ABJKWP+CMSY10, DFGLRG+CMMI8, HQNCIF+NimbusRomNo9L-Medi, IXNPPI+CMEX10, JYDOJV+CMBX10, KARWDH+CMR9, LJCUZC+CMMI7, LREKMX+NimbusRomNo9L-MediItal, MFGXVX+CMSY7, MICXOT+NimbusMonL-Regu, MLLELN+CMR7, MOEQIF+CMBX7, ORIFWM+CMSY8, RPLWXT+CMMI10, RZTYJJ+CMSY9, SMPOEY+NimbusRomNo9L-ReguItal, TUNHXE+CMR8, TZNNOB+CMMI9, VLWIQM+CMR10, VNVJVS+NimbusRomNo9L-Regu"
+  ],
+  "metadata": {
+    "title": "",
+    "author": "",
+    "creator": "TeX",
+    "producer": "pdfTeX-1.40.29"
+  }
+}

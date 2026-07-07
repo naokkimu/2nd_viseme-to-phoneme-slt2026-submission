@@ -1,0 +1,24 @@
+{
+  "iteration": 5,
+  "note": "Honest independent full rerun on post-iter_004 manuscript; supersedes iter_004 self-scored gate",
+  "gates": {
+    "writing_gate": {"pass": false, "critical": 0, "major": 4, "readiness": "Borderline"},
+    "reviewer_satisfaction_gate": {
+      "pass": false,
+      "full_rerun": true,
+      "independent_subagents": true,
+      "venue_scores": [3, 3, 5],
+      "mean": 3.67,
+      "median": 3,
+      "floor": 3,
+      "floor_pass": false,
+      "mean_pass": false
+    },
+    "scientific_gate": {"pass": false, "open_major_methodology": 2},
+    "evidence_gate": {"pass": true, "orphan_claims": 0},
+    "compile_gate": {"pass": true},
+    "deferred_issue_gate": {"pass": true, "deferred_count": 3},
+    "loop_pass": false
+  },
+  "next_action": "continue_loop_claim_calibration_and_defer_experiments"
+}

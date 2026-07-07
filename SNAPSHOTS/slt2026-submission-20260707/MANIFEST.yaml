@@ -1,0 +1,33 @@
+snapshot_id: slt2026-submission-20260707
+frozen_at_utc: "2026-07-07T07:20:00Z"
+venue: IEEE SLT 2026
+submission_status: submitted
+title: Stored-Pool LLM Reranking and Recoverability Analysis for Compressed Viseme-to-Phoneme Decoding
+
+git:
+  source_repo: naokkimu/2nd_viseme-to-phoneme
+  freeze_tag: slt2026-submission-20260707
+  archive_repo: naokkimu/2nd_viseme-to-phoneme-slt2026-submission
+
+manuscript:
+  tex_entry: PAPER/submission/slt2026_latex/main.tex
+  pages: 6
+  format_audit: PAPER/submission/slt2026_latex/slt_audit_artifacts/closeout/SLT_FORMAT_AUDIT.md
+  format_verdict: PASS with advisories
+
+submission_artifacts:
+  - path: submission/Stored-Pool LLM Reranking and.pdf
+    role: main_pdf
+    size_bytes: 258216
+    sha256: 6044eaac9cb1b64bc58658105415390b446af7440165d01258a93df8707f0b23
+  - path: submission/put_this_zip_to_your_agent_or_llm_chat.zip
+    role: supplementary_material
+    size_bytes: 77403
+    sha256: 9a8ddd8b57b333319351f42cc7b4323f425712d19de733192669b964de24172b
+  - path: submission/openreview_packet.md
+    role: openreview_fields
+    size_bytes: 2502
+    sha256: 6d4a79b4ed7033ffa6fa05f3162fd1fa8909f50a122267495dbf5dfe4968edd8
+
+external_pack_copy:
+  source: /Volumes/lysd26/SLT_submission/stored-pool-llm-reranking-v2p-slt2026

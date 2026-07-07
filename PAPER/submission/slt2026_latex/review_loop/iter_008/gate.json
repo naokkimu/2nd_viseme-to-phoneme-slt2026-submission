@@ -1,0 +1,17 @@
+{
+  "iteration": 8,
+  "gates": {
+    "writing_gate": {"pass": true, "critical": 0, "major": 0},
+    "reviewer_satisfaction_gate": {
+      "pass": false,
+      "full_rerun": true,
+      "venue_scores": [3, 4, 4],
+      "mean": 3.67,
+      "floor": 3,
+      "all_above_4": false,
+      "user_threshold": "all scores must be > 4 (minimum 5)"
+    },
+    "loop_pass": false
+  },
+  "blocker": "Text-only loop ceiling: stored-pool scope and no live VSR/latency experiments prevent methodology-skeptic from exceeding 4 without defer_experiment work"
+}

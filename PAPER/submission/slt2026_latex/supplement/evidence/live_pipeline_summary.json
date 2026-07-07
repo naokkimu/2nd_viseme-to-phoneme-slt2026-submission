@@ -1,0 +1,169 @@
+{
+  "run_id": "live-pub500-mc1",
+  "mapping": "src/mappings/medium_compression1.json",
+  "test": "data/public_lrs3_500.json",
+  "live_beam": true,
+  "settings": {
+    "topk": 30,
+    "gate_max_len": 12,
+    "rrf_k": 60,
+    "kenlm_lambda": 1.0
+  },
+  "metrics": {
+    "beam_live": {
+      "seqacc_pct": 68.74147821385455,
+      "delta_pt": 0.0,
+      "degrade_pct": 0.0,
+      "changed_pct": 0.0,
+      "n": 498,
+      "llm_apply_n": 0,
+      "gate_open_n": 352,
+      "timing_summary": {
+        "n": 498,
+        "ms_beam": {
+          "p50": 112.38170851720497,
+          "p95": 439.56262501887977
+        },
+        "ms_rank": {
+          "p50": 0.0025420449674129486,
+          "p95": 0.003249966539442539
+        },
+        "ms_total": {
+          "p50": 112.39970801398158,
+          "p95": 439.57529100589454
+        },
+        "llm_cache_hits": 0,
+        "llm_cache_misses": 0,
+        "llm_api_ms": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "n": 0
+        },
+        "llm_total_tokens": 0,
+        "use_cache": true,
+        "live_beam": true
+      }
+    },
+    "rrf_kenlm_live": {
+      "seqacc_pct": 71.21669654750661,
+      "delta_pt": 2.475218333652074,
+      "degrade_pct": 5.220883534136546,
+      "changed_pct": 41.365461847389554,
+      "n": 498,
+      "llm_apply_n": 352,
+      "gate_open_n": 352,
+      "timing_summary": {
+        "n": 498,
+        "ms_beam": {
+          "p50": 113.77037497004494,
+          "p95": 451.6434579854831
+        },
+        "ms_rank": {
+          "p50": 0.8691660477779806,
+          "p95": 1.1637499555945396
+        },
+        "ms_total": {
+          "p50": 114.77699951501563,
+          "p95": 481.1979579972103
+        },
+        "llm_cache_hits": 345,
+        "llm_cache_misses": 4,
+        "llm_api_ms": {
+          "p50": 1998.370437475387,
+          "p95": 2095.331000047736,
+          "n": 4
+        },
+        "llm_total_tokens": 3432,
+        "use_cache": true,
+        "live_beam": true
+      }
+    }
+  },
+  "timing": {
+    "beam_live": {
+      "n": 498,
+      "ms_beam": {
+        "p50": 112.38170851720497,
+        "p95": 439.56262501887977
+      },
+      "ms_rank": {
+        "p50": 0.0025420449674129486,
+        "p95": 0.003249966539442539
+      },
+      "ms_total": {
+        "p50": 112.39970801398158,
+        "p95": 439.57529100589454
+      },
+      "llm_cache_hits": 0,
+      "llm_cache_misses": 0,
+      "llm_api_ms": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "n": 0
+      },
+      "llm_total_tokens": 0,
+      "use_cache": true,
+      "live_beam": true
+    },
+    "rrf_kenlm_live": {
+      "n": 498,
+      "ms_beam": {
+        "p50": 113.77037497004494,
+        "p95": 451.6434579854831
+      },
+      "ms_rank": {
+        "p50": 0.8691660477779806,
+        "p95": 1.1637499555945396
+      },
+      "ms_total": {
+        "p50": 114.77699951501563,
+        "p95": 481.1979579972103
+      },
+      "llm_cache_hits": 345,
+      "llm_cache_misses": 4,
+      "llm_api_ms": {
+        "p50": 1998.370437475387,
+        "p95": 2095.331000047736,
+        "n": 4
+      },
+      "llm_total_tokens": 3432,
+      "use_cache": true,
+      "live_beam": true
+    },
+    "uncached_subset": {
+      "n": 40,
+      "ms_beam": {
+        "p50": 256.96089601842687,
+        "p95": 657.3579160030931
+      },
+      "ms_rank": {
+        "p50": 1426.310167007614,
+        "p95": 3407.8014170518145
+      },
+      "ms_total": {
+        "p50": 1754.3305834406056,
+        "p95": 3606.928166002035
+      },
+      "llm_cache_hits": 0,
+      "llm_cache_misses": 28,
+      "llm_api_ms": {
+        "p50": 1859.497604018543,
+        "p95": 3406.2867499887943,
+        "n": 28
+      },
+      "llm_total_tokens": 23112,
+      "use_cache": false,
+      "live_beam": true
+    }
+  },
+  "artifacts": {
+    "live_beam_run": "/Users/naokkimu/viseme_deployment_evidence/deployment/live_beam_run.json",
+    "live_rrf_kenlm_run": "/Users/naokkimu/viseme_deployment_evidence/deployment/live_rrf_kenlm_run.json",
+    "live_beam_profile": "/Users/naokkimu/viseme_deployment_evidence/deployment/live_beam_profile.json",
+    "live_rrf_kenlm_profile": "/Users/naokkimu/viseme_deployment_evidence/deployment/live_rrf_kenlm_profile.json"
+  },
+  "hashes": {
+    "live_rrf_kenlm_run": "sha256:fcef9a70803c566b5a00e74a936f0cd663596f2a9340b5fe64426e734a4f4289",
+    "live_rrf_kenlm_profile": "sha256:b390e15d31f15e77088d94194e47ea5b6942a1bd952df6ff15f06b8a38fb86d9"
+  }
+}

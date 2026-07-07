@@ -1,0 +1,8 @@
+stage,metric,p50_ms,p95_ms,notes
+merge_load,wall,5.027,,load merged n-best JSON
+stored_rerank,total,0.050728966016322374,0.07070798892527819,KenLM+RRF offline
+stored_rerank,kenlm,0.01856300514191389,0.03245903644710779,
+stored_rerank,rrf,0.03191700670868158,0.03529200330376625,
+cached_llm,rank_total,0.4550415324047208,0.6430830108001828,RRF+KenLM+LLM cache hits
+cached_llm,llm_api,0.0,0.0,n=0
+uncached_llm,llm_api,1661.684854014311,2845.640374929644,subset n=40

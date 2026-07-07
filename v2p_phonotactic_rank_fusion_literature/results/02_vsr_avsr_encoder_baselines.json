@@ -1,0 +1,76 @@
+{
+  "item_name": "VSR and AVSR encoder baselines",
+  "bibliographic_identity": {
+    "short_name": "End-to-end lipreading and AVSR baselines",
+    "representative_sources": [
+      "LipNet",
+      "Lip Reading Sentences in the Wild",
+      "Deep AVSR",
+      "AV-HuBERT",
+      "Conformer AVSR"
+    ]
+  },
+  "task_and_units": "These systems map video-only or audio-visual inputs directly to characters, subwords, words, or phoneme-related sequences. They establish the modern VSR/AVSR context but usually optimize the recognizer, not a frozen decoder under a fixed viseme map.",
+  "method_or_decoder": "Representative methods include CTC, sequence-to-sequence attention, Transformer/Conformer encoders, and self-supervised pretraining. Decoding is often beam search with optional external language-model support.",
+  "language_model_or_prior": "External language models appear as shallow fusion or rescoring components in several systems. Some systems rely primarily on an implicit decoder language model, while CTC-based systems often use beam search plus a character, word, or subword LM.",
+  "dataset_and_metrics": "Common datasets include GRID, LRS, LRS2, and LRS3. Metrics include WER, CER, sentence accuracy, and sometimes BLEU or exact sentence accuracy.",
+  "reported_results": "The encoder literature shows large gains from data scale and architecture, for example from LipNet on GRID to AV-HuBERT and Conformer-style systems on LRS3. These numbers are not directly comparable to this repository's compressed V2P reranking setup because input units, outputs, training data, and evaluation protocols differ.",
+  "retraining_required": "Most encoder baseline advances require training or fine tuning visual or audio-visual models. They are complementary to the project's no-retrain reranking stage.",
+  "cost_latency_reporting": "Large encoders and self-supervised models can be expensive to train and run. The project should position its method as a lightweight decoding add-on rather than an encoder replacement.",
+  "relation_to_project_claims": "Use these papers to show that visual speech recognition is mature and encoder progress is strong, while the project's contribution is narrower: improving candidate selection when a recognizer or compressed token map is already fixed.",
+  "limitations_or_risks": "Do not compare raw WER numbers as if they were the same task. Dataset versions, modalities, output units, and training scale differ substantially.",
+  "citation_use": "Related work context and non-direct baseline framing.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1611.01599",
+      "title": "LipNet: End-to-End Sentence-level Lipreading",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.1611.01599",
+      "authors": ["Yannis M. Assael", "Brendan Shillingford", "Shimon Whiteson", "Nando de Freitas"],
+      "year": 2016,
+      "venue": "arXiv"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Chung_Lip_Reading_Sentences_CVPR_2017_paper.html",
+      "title": "Lip Reading Sentences in the Wild",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1109/CVPR.2017.367",
+      "authors": ["Joon Son Chung", "Andrew Zisserman"],
+      "year": 2017,
+      "venue": "CVPR"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.02108",
+      "title": "Deep Audio-Visual Speech Recognition",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.1809.02108",
+      "authors": ["Triantafyllos Afouras", "Joon Son Chung", "Andrew Zisserman"],
+      "year": 2018,
+      "venue": "arXiv"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.02184",
+      "title": "AV-HuBERT: Self-Supervised Audio-Visual Speech Recognition",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.2201.02184",
+      "authors": ["Bowen Shi", "Wei-Ning Hsu", "Kushal Lakhotia", "Abdelrahman Mohamed"],
+      "year": 2022,
+      "venue": "ICLR"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.06657",
+      "title": "End-to-End Audio-Visual Speech Recognition with Conformers",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.2102.06657",
+      "authors": ["Pingchuan Ma", "Stavros Petridis", "Maja Pantic"],
+      "year": 2021,
+      "venue": "ICASSP"
+    }
+  ],
+  "uncertain": []
+}

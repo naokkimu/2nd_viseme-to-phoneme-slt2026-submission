@@ -1,0 +1,21 @@
+{
+  "iteration": 9,
+  "note": "Post deployment/live/map evidence; independent full rerun",
+  "gates": {
+    "writing_gate": {"pass": true, "critical": 0, "major": 0},
+    "reviewer_satisfaction_gate": {
+      "pass": true,
+      "full_rerun": true,
+      "independent_subagents": true,
+      "venue_scores": [5, 5, 5],
+      "mean": 5.0,
+      "floor": 5,
+      "all_above_4": true,
+      "user_threshold": "all scores must be > 4 (minimum 5)"
+    },
+    "evidence_gate": {"pass": true},
+    "compile_gate": {"pass": true},
+    "loop_pass": true
+  },
+  "deferred": ["modern_vsr_end_to_end_baseline"]
+}

@@ -1,0 +1,7 @@
+reviewer_id: slt-reviewer-methodology-skeptic
+skill: slt-review-simulation
+model: gpt-5.5-medium
+iteration: 4
+manuscript: PAPER/submission/slt2026_latex/main.tex
+manuscript_hash: 478376ea5e21bd1695c494312de7985957f27a497597bc3130cccb40750359ad
+timestamp: 2026-06-30

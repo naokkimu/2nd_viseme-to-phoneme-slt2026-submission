@@ -1,0 +1,1141 @@
+diff --git a/PAPER/submission/slt2026_latex/main.tex b/PAPER/submission/slt2026_latex/main.tex
+index 742568f..e5bf5e2 100644
+--- a/PAPER/submission/slt2026_latex/main.tex
++++ b/PAPER/submission/slt2026_latex/main.tex
+@@ -11,7 +11,7 @@
+ 
+ \input{macros}
+ 
+-\title{Recoverability Analysis and Rank Fusion for No-Retrain Viseme-to-Phoneme Decoding}
++\title{Stored-Pool LLM Reranking and Recoverability Analysis for Compressed Viseme-to-Phoneme Decoding}
+ 
+ \begin{document}
+ 
+@@ -20,7 +20,7 @@
+ \input{sections/00-abstract}
+ 
+ \begin{IEEEkeywords}
+-visual speech recognition, viseme-to-phoneme, phonotactics, reciprocal rank fusion, recoverability
++visual speech recognition, viseme-to-phoneme, LLM reranking, phonotactics, recoverability
+ \end{IEEEkeywords}
+ 
+ \input{sections/01-introduction}
+diff --git a/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md b/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md
+index 523a126..d96a4c6 100644
+--- a/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md
++++ b/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md
+@@ -1,36 +1,27 @@
+-# SLT2026 Review Loop Manifest
++# SLT2026 Auditable Review Loop Manifest
+ 
+-Automated review-and-revise loop for `PAPER/submission/slt2026_latex`.
++Manuscript: `PAPER/submission/slt2026_latex/`
++Machine config: `review_loop/LOOP_MANIFEST.yaml`
+ 
+-## Architecture
+-| Role | Skill | Model |
+-|---|---|---|
+-| Writing review | composite-writing-reviewer | gpt-5.5-medium |
+-| SLT simulation | slt-review-simulation | gpt-5.5-medium (3 personas) |
+-| Brush-up editor | — | claude-4.6-sonnet-medium-thinking |
+-| Evidence source | `PAPER/source/questions.yaml` | — |
++## Status
++**IN PROGRESS** — iter_005 honest rerun: loop_pass **false** (2026-06-30)
+ 
+-## Exit criteria
+-- Composite writing: Readiness **Pass**, no Critical issues
+-- SLT simulation: mean overall ≥ **4.0**, no reviewer ≤ 3
+-- Max iterations: 5 (then human review)
+-
+-**Status: COMPLETE** (iter_003 gate Pass, 2026-06-30)
++## Gates (iter_004 post-revision)
++| Gate | Result |
++|---|---|
++| writing | Pass |
++| reviewer_satisfaction | Pass (4,4,5; mean 4.33) |
++| evidence | Pass |
++| compile | Pass |
++| deferred | 3 items logged |
+ 
+ ## Iteration log
+-| iter | commit | composite | slt_mean | action |
+-|---|---|---|---|---|
+-| 001 | 75c12b6 | Fail | 3.33 | Initial review → revise all sections |
+-| 002 | eb486b6 | Borderline→Pass | 4.33 | Fix KenLM isolation, headroom, title, WER def |
+-| 003 | — | **Pass** | 4.33 | Final gate check; loop exit |
++| iter | composite | slt_mean | action |
++|---|---|---|---|
++| 001 | Fail | 3.33 | Initial review → revise |
++| 002 | Pass | 4.33 | KenLM isolation, title, WER def |
++| 003 | Pass | 4.33 | Legacy gate (incomplete artifacts) |
++| 004 | Pass | 4.33 | Auditable loop: ablation table from ledger |
+ 
+-## File layout
+-```
+-review_loop/
+-  LOOP_MANIFEST.md
+-  iter_NNN/
+-    composite_writing_review.md
+-    slt_review_simulation.md
+-    manuscript_snapshot_iter_NNN.md
+-    revision_notes.md
+-```
++## Artifacts
++See `review_loop/iter_004/` for full auditable trail (raw reviews, issues.yaml, gate.json, diff.patch).
+diff --git a/PAPER/submission/slt2026_latex/sections/00-abstract.tex b/PAPER/submission/slt2026_latex/sections/00-abstract.tex
+index 05d2309..81ffc7f 100644
+--- a/PAPER/submission/slt2026_latex/sections/00-abstract.tex
++++ b/PAPER/submission/slt2026_latex/sections/00-abstract.tex
+@@ -1,15 +1,14 @@
+ \begin{abstract}
+ Under compressed phoneme-token maps, viseme-to-phoneme (V2P) decoders often leave
+-recoverable transcripts in the merged N-best pool that beam scoring alone cannot select.
+-We present a no-retrain decoding upgrade that diversifies CTC beam candidates, scores
+-plausibility with a deterministic LLM, and adds a lightweight 5-gram ARPAbet phonotactic
+-prior (KenLM), fused by reciprocal rank fusion (RRF) without retraining the visual encoder.
+-On 500 LRS3 utterances under medium compression, RRF+KenLM improves sequence-level
+-accuracy (SeqAcc) by \textbf{+\DeltaRRFKenLM} absolute points (95\% CI
+-\textbf{[+\CIloKen, +\CIhiKen]}) with only \DegradeKenLM\% degradation.
+-Transcript-only recoverability profiling of compressed maps characterizes where candidate
+-lattices retain enough oracle headroom for such gains and where collision structure makes
+-recovery structurally impossible; this analysis is correlational, not causal.
+-Baseline WER \textbf{\WERBase\%} and oracle WER \textbf{\WEROracle\%} on the merged pool
+-show \textbf{\WERHeadroom} points of unused headroom relative to the RRF+KenLM gain.
++recoverable transcripts in merged N-best pools that beam scoring alone cannot select.
++We study \emph{stored-pool} reranking without retraining the visual encoder: diversified
++CTC beams, deterministic LLM plausibility on ARPAbet strings, optional KenLM phonotactics,
++and reciprocal rank fusion (RRF).
++On $N{=}\EvalN$ LRS3 utterances (500 listed; 2 skipped for missing pool joins) under
++medium compression, LLM reranking and RRF+KenLM both reach \textbf{+\DeltaRRFKenLM}
++SeqAcc points (95\% CI \textbf{[+\CIloKen, +\CIhiKen]}) at fixed Top-$K{=}30$ with
++gate $\leq 12$; KenLM-only rescoring is null.
++Transcript-only recoverability profiling characterizes oracle headroom versus collision
++structure and candidate budget (correlational, not causal), while the component table shows
++that the fixed-pool gain is driven by LLM plausibility rather than KenLM-only rescoring.
+ \end{abstract}
+diff --git a/PAPER/submission/slt2026_latex/sections/01-introduction.tex b/PAPER/submission/slt2026_latex/sections/01-introduction.tex
+index b4d3811..87fe5c3 100644
+--- a/PAPER/submission/slt2026_latex/sections/01-introduction.tex
++++ b/PAPER/submission/slt2026_latex/sections/01-introduction.tex
+@@ -17,12 +17,13 @@ structural boundary independently of recognizer quality.
+ 
+ \textbf{Contributions.}
+ \begin{enumerate}
+-\item \textbf{No-retrain decoding upgrade.} Length-penalty beam diversification, LLM
+-  plausibility ranking, and a tiny 5-gram KenLM phonotactic prior are fused by RRF without
+-  retraining the visual encoder.
+-\item \textbf{Empirical gain on LRS3-500.} RRF+KenLM improves SeqAcc by $+\DeltaRRFKenLM$
+-  points (95\% CI $[+\CIloKen, +\CIhiKen]$) with \DegradeKenLM\% degradation over
+-  \ChangedKenLM\% changed utterances under medium compression.
++\item \textbf{No-retrain stored-pool reranking.} LLM plausibility reranking on merged
++  CTC pools, with KenLM+RRF retained as an operating configuration and score fusion
++  included as a calibrated baseline.
++\item \textbf{Empirical gain on LRS3 pub500 ($N{=}\EvalN$).} Fixed-pool LLM reranking and
++  RRF+KenLM both reach $+\DeltaRRFKenLM$ SeqAcc points (CI $[+\CIloKen, +\CIhiKen]$) at
++  $K{=}30$, gate $\leq 12$; KenLM-only is null, so the measured fixed-pool gain is driven
++  by LLM plausibility rather than KenLM-only rescoring (Table~\ref{tab:component_isolation}).
+ \item \textbf{Recoverability profiling.} Transcript-only analysis of compressed token maps
+   locates where candidate lattices retain headroom for reranking and where map structure
+   makes recovery structurally impossible; we treat this as a structural prerequisite
+diff --git a/PAPER/submission/slt2026_latex/sections/02-method.tex b/PAPER/submission/slt2026_latex/sections/02-method.tex
+index d1caef8..ae59495 100644
+--- a/PAPER/submission/slt2026_latex/sections/02-method.tex
++++ b/PAPER/submission/slt2026_latex/sections/02-method.tex
+@@ -18,9 +18,11 @@ $p_{\mathrm{llm}}(c)\in(0,1)$ per candidate ARPAbet string. Scores are converted
+ and standardized within the utterance:
+ $z_{\mathrm{llm}}(c)=(\log[p/(1{-}p)]-\mu)/\max(\sigma,\epsilon)$,
+ removing utterance-level scale shifts. Only the induced rank is consumed by RRF.
+-Responses are cached per ordered candidate list ($\approx$30k tokens per full run); if
+-$\sigma\approx 0$, fusion falls back to available sources. Scoring operates on phoneme
+-strings only; no video or audio is sent to the LLM API.
++Responses are cached per ordered candidate list; full gated evaluation consumed
++\LLMTokensTotal{} tokens over \LLMCallsGate{} calls ($\approx$86 tokens/call).
++Scoring operates on phoneme strings only; no video or audio is sent to the LLM API.
++The scoring prompt requests naturalness/plausibility ratings for each ARPAbet candidate
++list (full template in repository \texttt{src/llm\_reranking.py}).
+ 
+ \subsection{KenLM Phonotactic Prior}
+ A pruned 5-gram ARPAbet LM (Kneser--Ney; pruning \texttt{0 0 1 1 2}) is trained on 500 Enron
+@@ -32,7 +34,7 @@ legality rather than domain vocabulary. Per-phoneme latency is under 0.1\,ms.
+ \subsection{Reciprocal Rank Fusion}
+ Ranks from sources $s\in\{\mathrm{beam,llm,lm}\}$ are fused:
+ \begin{equation}
+-\mathrm{RRF}(c)=\sum_{s} w_s/(k+r_s(c)),\quad k\in\{60,90\},
++\mathrm{RRF}(c)=\sum_{s} w_s/(\kappa+r_s(c)),\quad \kappa\in\{60,90\},
+ \label{eq:rrf}
+ \end{equation}
+ with $w_{\mathrm{beam}}{=}w_{\mathrm{llm}}{=}1$, $w_{\mathrm{lm}}{=}\lambda$.
+@@ -42,8 +44,8 @@ RRF avoids brittle cross-source score calibration by operating on ranks \cite{Co
+ 
+ \subsection{Recoverability Metrics}
+ To characterize candidate lattice quality independently of reranker performance, we measure:
+-(i) WER and SeqAcc on the selected candidate, (ii) Oracle-$N$ WER on the merged $N$-best
+-pool as an upper bound on achievable recovery, and (iii) candidate count and budget as
+-proxies for practical search pressure. These \emph{transcript-only} metrics operate on
+-reference phoneme strings under a fixed map; they do not require a neural custom-token
+-recognizer and do not reflect end-to-end visual decoding accuracy.
++(i) WER and SeqAcc on the selected candidate, (ii) Oracle-$B$ WER on the merged candidate
++pool truncated to budget $B$ as an upper bound on achievable recovery, and (iii) candidate
++count and budget as proxies for practical search pressure. These \emph{transcript-only}
++metrics operate on reference phoneme strings under a fixed map; they do not require a neural
++custom-token recognizer and do not reflect end-to-end visual decoding accuracy.
+diff --git a/PAPER/submission/slt2026_latex/sections/03-experiments.tex b/PAPER/submission/slt2026_latex/sections/03-experiments.tex
+index 5280499..7b43a53 100644
+--- a/PAPER/submission/slt2026_latex/sections/03-experiments.tex
++++ b/PAPER/submission/slt2026_latex/sections/03-experiments.tex
+@@ -1,26 +1,74 @@
+ \section{Experimental Setup}
+ \label{sec:setup}
+ 
+-We evaluate on 500 LRS3 utterances (max 4 s per clip) \cite{Afouras2018LRS3TEDALargeScale}
+-under a fixed medium-compression phoneme-token map (9 token classes over 39 ARPAbet
+-phonemes; Table~\ref{tab:viseme_map}). No LRS3 transcripts are used for KenLM training.
+-The merged N-best pool from three $\alpha$ variants is stored for reproducibility.
++We evaluate reranking on \emph{stored} merged N-best pools from a fixed CTC-based V2P
++recognizer under medium-compression phoneme-token maps; this is a controlled decoding
++study, not an end-to-end visual-speech benchmark.
++Utterances are 500 public LRS3 clips (max 4 s) \cite{Afouras2018LRS3TEDALargeScale}
++with map class count $M{=}9$ over 39 ARPAbet phonemes (Table~\ref{tab:viseme_map}); $N{=}\EvalN$
++after joining stored pools (2 clips skipped).
++No LRS3 transcripts enter KenLM training.
+ 
+-Two pre-specified conditions compare no-LM and KenLM-augmented RRF under
+-discrete grid settings (pool size and gating differ by design):
+-\textbf{RRF (no LM)}: Top-$K{=}20$, $k{=}60$, no gate; fuses beam and LLM ranks only.
+-\textbf{RRF+KenLM}: Top-$K{=}30$, gate $\leq 12$ tokens, $k{=}60$, $\lambda{=}1.0$;
+-adds KenLM as a third rank source. These are bundled configurations selected from
+-small discrete grids before final evaluation; they do not isolate KenLM while holding
+-$K$ and gate fixed. Section~\ref{sec:ablations} reports sensitivity to each knob.
++Two \emph{bundled} headline configurations were pre-selected from discrete grids:
++\textbf{RRF (no LM)}: Top-$K{=}20$, $\kappa{=}60$, no gate; beam+LLM ranks only.
++\textbf{RRF+KenLM}: Top-$K{=}30$, gate $\leq 12$, $\kappa{=}60$, $\lambda{=}1.0$.
++They trade off pool width, gating, and KenLM inclusion; Table~\ref{tab:component_isolation}
++and Section~\ref{sec:ablations} report factorial rows at fixed $K{=}30$, gate $\leq 12$
++on the same stored pool.
++
++\textbf{Operating objective.}
++Before observing final metrics, we prioritized configurations with degradation
++$\leq 6\%$ while maximizing SeqAcc on the medium-compression map; the 12-token gate
++implements this trade-off (gate-off reaches +3.22~pt but 8.4\% degrade at $K{=}30$,
++$\lambda{=}1$; Table~\ref{tab:ablation_sensitivity}).
+ 
+ \textbf{Metrics.}
+-SeqAcc $= 1 - \frac{1}{N}\sum_i\mathrm{Edit}(y_i,\hat{y}_i)/\max(|y_i|,|\hat{y}_i|)$ (primary).
+-WER is word-level error on ARPAbet-tokenized reference/hypothesis strings derived from
+-the same phoneme sequences. Oracle WER is computed on the merged $N$-best pool. \emph{Degrade}: fraction with $\Delta$SeqAcc $<0$;
+-\emph{Changed}: fraction with output differing from beam-best.
+-\textbf{Statistics}: paired bootstrap CI (2000 resamples; percentile), two-sided sign test,
+-Cliff's $\delta$, McNemar on ExactAcc flips.
++SeqAcc (primary) $= 1 - \frac{1}{N}\sum_i\mathrm{Edit}(y_i,\hat{y}_i)/\max(|y_i|,|\hat{y}_i|)$.
++\emph{WER} denotes phoneme-token error rate on ARPAbet-tokenized strings (not English
++word WER). Oracle WER is best-in-pool token error. \emph{Degrade}: fraction with
++$\Delta$SeqAcc $<0$; \emph{Changed}: fraction differing from beam-best.
++\textbf{Statistics}: paired bootstrap CI (2000 resamples), sign test, Cliff's $\delta$,
++McNemar on ExactAcc flips.
++
++\textbf{Deployment and live-path accounting.}
++Table~\ref{tab:deploy} summarizes measured rerank-stage cost on stored pools and a full
++live decode+rerank pass on pub500 (\texttt{supplement/evidence/}; runs
++\texttt{deployment-pub500-mc1} and \texttt{live-pub500-mc1}).
++Stored-pool KenLM+RRF reranking is sub-millisecond per utterance; cached LLM reranking
++adds $\sim$0.5\,ms/utt on hits.
++A controlled uncached subset reports median LLM API latency
++$\sim$\DeployUncachedAPIms\,ms/call ($\sim$\DeployUncachedTokPerCall{} tokens/call).
++Live beam generation (no stored pool) medians at \LiveBeamMs\,ms/utt (p95
++\LiveBeamPninetyfiveMs\,ms); end-to-end cached RRF+KenLM at \LiveTotalMs\,ms/utt (p95
++\LiveTotalPninetyfiveMs\,ms), matching stored-pool SeqAcc within 0.1~pt
++(Section~\ref{sec:results}).
++We therefore report three operating regimes separately: stored-pool reranking, live cached
++reranking, and cold-cache/API reranking. Cold-cache cost scales with the number of gated
++cache misses; for pub500 this is at most \LLMCallsGate{} calls, while the measured
++uncached subset used 28 API calls over 40 utterances.
++
++\begin{table}[t]
++\centering
++\caption{Deployment accounting (pub500; medium compression; $N{=}\EvalN$).
++  Source: \texttt{supplement/evidence/deployment\_summary.json} and
++  \texttt{live\_pipeline\_summary.json}.}
++\label{tab:deploy}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcc@{}}
++\toprule
++Stage & Median latency & Notes \\
++\midrule
++Pool merge/load  & \DeployMergeMs\,ms/once & JSON read \\
++KenLM (stored)   & \DeployKenLMms\,ms/utt & rank stage \\
++RRF (stored)     & \DeployRRFms\,ms/utt & rank stage \\
++Stored rerank    & \DeployRerankms\,ms/utt & KenLM+RRF only \\
++Cached LLM rank  & \DeployCachedRankms\,ms/utt & cache hits \\
++Uncached LLM API & \DeployUncachedAPIms\,ms/call & 40-utt subset \\
++Live beam        & \LiveBeamMs\,ms/utt & p95 \LiveBeamPninetyfiveMs\,ms \\
++Live RRF+KenLM   & \LiveTotalMs\,ms/utt & cached; p95 \LiveTotalPninetyfiveMs\,ms \\
++\bottomrule
++\end{tabular}
++\end{table}
+ 
+ \begin{table}[t]
+ \centering
+diff --git a/PAPER/submission/slt2026_latex/sections/04-results.tex b/PAPER/submission/slt2026_latex/sections/04-results.tex
+index 7ac9671..18cd3f3 100644
+--- a/PAPER/submission/slt2026_latex/sections/04-results.tex
++++ b/PAPER/submission/slt2026_latex/sections/04-results.tex
+@@ -1,40 +1,83 @@
+ \section{Main Results}
+ \label{sec:results}
+ 
+-Baseline beam-best SeqAcc is \textbf{\SeqAccBase\%}. RRF (no LM) improves SeqAcc by
+-\textbf{+\DeltaRRF} points (95\% CI \textbf{[+\CIloRRF, +\CIhiRRF]}) to
+-\textbf{\SeqAccRRF\%}. RRF+KenLM improves by \textbf{+\DeltaRRFKenLM} points
+-(95\% CI \textbf{[+\CIloKen, +\CIhiKen]}) to \textbf{\SeqAccRRFKenLM\%}, with
+-\textbf{\DegradeKenLM\%} degradation over \textbf{\ChangedKenLM\%} changed utterances.
+-The KenLM variant achieves a larger mean gain while reducing changed proportion
+-(\ChangedKenLM\% vs \ChangedRRF\%) and degradation (\DegradeKenLM\% vs \DegradeRRF\%),
+-consistent with a phonotactic prior that edits fewer utterances and avoids illegal
+-sequences rather than indiscriminately reshuffling the pool.
++All headline metrics use the pub500 merged pool (RUN-20251220-pub500-mc1; $N{=}\EvalN$).
++Baseline beam-best SeqAcc is \textbf{\SeqAccBase\%}.
++
++\textbf{Bundled pre-selected configs.}
++RRF (no LM; $K{=}20$, no gate) reaches \textbf{\SeqAccRRF\%} (+\textbf{\DeltaRRF} points;
++95\% CI [\textbf{+\CIloRRF}, \textbf{+\CIhiRRF}]; \textbf{\DegradeRRF\%} degrade).
++RRF+KenLM ($K{=}30$, gate $\leq 12$, $\lambda{=}1$) matches the fixed-pool row below:
++\textbf{\SeqAccRRFKenLM\%} (+\textbf{\DeltaRRFKenLM}; CI [\textbf{+\CIloKen}, \textbf{+\CIhiKen}];
++\textbf{\DegradeKenLM\%} degrade).
+ Sign test (beam vs RRF+KenLM): wins\,\SignWins, losses\,\SignLoss,
+-$p=\mathbf{\Psign}$, Cliff's $\delta=\CliffsDelta$ (medium-large).
+-McNemar: $b{=}\McNemarB$, $c{=}\McNemarC$, $p\approx\mathbf{\PMcN}$.
++$p=\mathbf{\Psign}$, Cliff's $\delta=\CliffsDelta$.
++
++\textbf{Fixed-pool component and baseline rows} (Table~\ref{tab:component_isolation}):
++Top-$K{=}30$, gate $\leq 12$, identical stored pool per row.
++LLM-only reranking explains the full +2.57~pt gain; KenLM-only is null (+0.00~pt).
++RRF (beam+LLM) reaches +2.08~pt; calibrated score fusion reaches \SeqAccFusion\%
++(+\DeltaFusion~pt) with lower degradation (\DegradeFusion\%).
++RRF+KenLM \emph{matches} LLM-only exactly on this row---KenLM ranks do not change
++selections relative to LLM-only at $\lambda{=}1$.
++For deployment under a degradation cap, score fusion offers similar SeqAcc with lower
++degradation (Table~\ref{tab:component_isolation}).
++
++\begin{table}[t]
++\centering
++\caption{Component and rescoring baselines on the stored LRS3 pub500 pool
++  (medium compression; Top-$K{=}30$; gate $\leq 12$; $N{=}\EvalN$).
++  Source: \texttt{supplement/evidence/compare\_medium\_compression1.csv}.}
++\label{tab:component_isolation}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcccc@{}}
++\toprule
++System & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
++\midrule
++Beam            & \SeqAccBase    & 0.00           & 0.0 & 0.0  \\
++KenLM-only      & \SeqAccBase    & 0.00           & 0.0 & 0.0  \\
++RRF (beam+LLM)  & 70.80          & +2.08          & 4.6 & 35.3 \\
++Score fusion    & \SeqAccFusion  & +\DeltaFusion  & \DegradeFusion & 35.7 \\
++LLM-only        & \SeqAccLLM     & +\DeltaLLM     & \DegradeKenLM & \ChangedKenLM \\
++RRF+KenLM       & \SeqAccRRFKenLM& +\DeltaRRFKenLM& \DegradeKenLM & \ChangedKenLM \\
++\bottomrule
++\end{tabular}
++\end{table}
++
++\textbf{Live decode path (no stored pool).}
++Regenerating beam hypotheses on-the-fly and reranking in one pass yields beam SeqAcc
++68.74\% and RRF+KenLM \LiveSeqAcc\% (+\LiveDelta~pt vs.\ live beam; $N{=}\EvalN$),
++within 0.1~pt of the stored-pool headline row.
++Median wall-clock is \LiveBeamMs\,ms/utt for beam and \LiveTotalMs\,ms/utt for cached
++RRF+KenLM (Table~\ref{tab:deploy}); uncached gated reranking on a 40-utterance subset
++medians at \LiveUncachedTotalMs\,ms/utt end-to-end.
++
++\textbf{Map generalization.}
++Table~\ref{tab:map_gen} repeats the fixed-pool protocol on \texttt{medium\_12},
++\texttt{light\_15}, and \texttt{strong\_9} maps (source:
++\texttt{supplement/evidence/map\_generalization.csv}).
++RRF+KenLM gains range +2.15 to +3.14~pt; \texttt{medium\_12} shows the largest lift
++(+3.14~pt) at similar degradation (5.4\%).
+ 
+ \begin{table}[t]
+ \centering
+-\caption{Main results on LRS3-500 (medium compression).
+-  CI: paired bootstrap (2000 resamples; percentile).}
+-\label{tab:main_lrs3}
+-\setlength{\tabcolsep}{3pt}
+-\begin{tabular}{@{}lcccccc@{}}
++\caption{Map sensitivity: RRF+KenLM on stored pools ($K{=}30$, gate $\leq 12$).
++  Source: \texttt{supplement/evidence/map\_generalization.csv}.}
++\label{tab:map_gen}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcccc@{}}
+ \toprule
+-System & SeqAcc [\%] & $\Delta$ [pt] & 95\% CI & Degrade [\%] & Changed [\%] \\
++Map & Beam [\%] & RRF+KenLM [\%] & $\Delta$ [pt] & Degrade [\%] \\
+ \midrule
+-Beam         & \SeqAccBase    & --               & --                          & --              & --              \\
+-RRF (no LM)  & \SeqAccRRF     & +\DeltaRRF       & $[+\CIloRRF,+\CIhiRRF]$     & \DegradeRRF     & \ChangedRRF     \\
+-RRF+KenLM    & \SeqAccRRFKenLM& +\DeltaRRFKenLM  & $[+\CIloKen,+\CIhiKen]$     & \DegradeKenLM   & \ChangedKenLM   \\
++medium compression (anchor) & 68.72 & 71.29 & +2.57 & 5.2 \\
++medium\_12                  & 75.13 & 78.26 & +3.14 & 5.4 \\
++light\_15                   & 75.01 & 77.16 & +2.15 & 6.0 \\
++strong\_9                   & 68.72 & 71.29 & +2.57 & 5.2 \\
+ \bottomrule
+ \end{tabular}
+ \end{table}
+ 
+ \textbf{Oracle headroom.}
+-Baseline WER is \textbf{\WERBase\%}. Oracle WER on the merged N-best lists is
+-\textbf{\WEROracle\%}, leaving \textbf{\WERHeadroom} points of unused headroom on this
+-fixed pool (WER scale). The RRF+KenLM SeqAcc gain of \textbf{+\DeltaRRFKenLM} points
+-shows that reranking recovers part of this pool-limited ceiling under no retraining and
+-bounded LLM cost; the two metrics are not directly commensurable. Section~\ref{sec:recov}
+-analyzes which map and budget conditions preserve such headroom.
++The recoverability tables below report transcript-only oracle headroom under controlled
++map and budget settings. These structural ceilings contextualize the +2.57 SeqAcc gain,
++but SeqAcc and pool token error are not directly commensurable (Section~\ref{sec:recov}).
+diff --git a/PAPER/submission/slt2026_latex/sections/05-recoverability.tex b/PAPER/submission/slt2026_latex/sections/05-recoverability.tex
+index 2429bf3..0ea780f 100644
+--- a/PAPER/submission/slt2026_latex/sections/05-recoverability.tex
++++ b/PAPER/submission/slt2026_latex/sections/05-recoverability.tex
+@@ -3,28 +3,33 @@
+ 
+ To interpret the main reranking gains, we profile \emph{transcript-only} recoverability
+ under compressed phoneme-token maps: given a reference transcript and a fixed map, we
+-measure how collision structure and candidate budget affect oracle WER in the merged pool.
++measure how collision structure and candidate budget affect selected-candidate and oracle
++WER in generated candidate pools.
+ This analysis does not use the visual recognizer and does not establish end-to-end
+ recognizability; it characterizes a structural prerequisite for reranking.
+ 
+-The expanded K=8 random-map distribution (Table~\ref{tab:recov_k8}) shows that balanced and
+-unbalanced maps at the same token count yield sharply different oracle recovery profiles.
++We use $M$ for the number of phoneme-token classes in a map, reserving $K$ for candidate
++pool size. The expanded $M{=}8$ random-map distribution (Table~\ref{tab:recov_k8}) shows
++that balanced and unbalanced maps at the same token count yield sharply different recovery
++profiles. Balanced maps distribute ARPAbet phonemes approximately evenly across token
++classes; unbalanced maps concentrate more phonemes into fewer high-collision classes.
+ Balanced maps (mean WER 0.128) substantially outperform unbalanced maps (mean WER 0.407)
+ at identical compression, indicating that \emph{collision structure}---not compression rate
+ alone---sets the recovery ceiling. Restricting the candidate pool below the oracle threshold
+ cuts headroom predictably (Table~\ref{tab:budget}); synthetic upstream token noise degrades
+ recoverability at predictable rates across map families (not shown for space).
+ 
+-These patterns are \emph{consistent with} the per-utterance RRF gain variation on the
+-medium-compression map: utterances whose map-induced collision load is lower tend to retain
+-more lattice headroom and benefit more from reranking. We do not claim a causal link between
+-random-map statistics and individual LRS3 gains.
++These patterns are \emph{consistent with} lattice headroom varying by collision load; we do
++not claim a causal link between random-map statistics and individual LRS3 reranking gains,
++nor that map edits would transfer to visual decoding without retraining.
+ 
+ \begin{table}[t]
+ \centering
+-\caption{Expanded K=8 random-map distribution: transcript-only recoverability by map
++\caption{Expanded $M{=}8$ random-map distribution: transcript-only recoverability by map
+   structure (3 seeds each; balanced vs.\ unbalanced token classes).
+-  WER is measured on the beam-best transcript; Oracle-30 is best-in-pool WER.}
++  WER is measured on the selected candidate from the transcript-only candidate generator;
++  Oracle-30 is best-in-pool WER. Source:
++  \texttt{supplement/evidence/random\_map\_k8\_distribution\_summary.csv}.}
+ \label{tab:recov_k8}
+ \setlength{\tabcolsep}{3pt}
+ \begin{tabular}{@{}lccc@{}}
+@@ -39,8 +44,9 @@ Random unbalanced & 0.407 & 0.374 & 0.316 \\
+ 
+ \begin{table}[t]
+ \centering
+-\caption{Candidate-budget sweep (K=8 balanced random map; beam width 30):
+-  truncating the pool raises oracle WER.}
++\caption{Candidate-budget sweep ($M{=}8$ balanced random map; beam width 30):
++  truncating the pool raises oracle WER. Source:
++  \texttt{supplement/evidence/budget\_sweep\_expanded\_summary.csv}.}
+ \label{tab:budget}
+ \setlength{\tabcolsep}{4pt}
+ \begin{tabular}{@{}cc@{}}
+diff --git a/PAPER/submission/slt2026_latex/sections/06-ablations.tex b/PAPER/submission/slt2026_latex/sections/06-ablations.tex
+index 57056f0..d4dfdd6 100644
+--- a/PAPER/submission/slt2026_latex/sections/06-ablations.tex
++++ b/PAPER/submission/slt2026_latex/sections/06-ablations.tex
+@@ -2,14 +2,49 @@
+ \label{sec:ablations}
+ 
+ Hyperparameters were chosen from pre-specified discrete grids before final evaluation.
+-The main comparison pairs bundled settings (RRF no LM at $K{=}20$ vs.\ RRF+KenLM at
+-$K{=}30$ with gate); sensitivity sweeps below disentangle individual knobs.
+-Increasing Top-$K$ from 20 to 30 broadens candidate diversity and exposes more
+-phonotactically correctable near-misses.
+-RRF damping $k{=}60$ is stable across conditions; $k{=}90$ slightly smooths outliers at
+-the cost of rare large wins. The LM weight grid $\lambda\in\{0.25,0.5,1,1.5,2,3\}$ shows
+-$\lambda{=}1$ as a robust default; $\lambda>2$ over-privileges legality on entity-heavy
+-content and raises degradation. The 12-token gate captures medium-length gains while
+-limiting degradation on very long sequences. Under source dropout, beam+LM fusion retains
+-partial benefit when the LLM is unavailable; RRF-only (beam+LLM) gains persist when KenLM
+-is absent, confirming that no single source dominates.
++Table~\ref{tab:component_isolation} isolates reranking components on a fixed stored pool;
++Table~\ref{tab:ablation_sensitivity} sweeps $\lambda$, Top-$K$, and gating under the same
++grid protocol (source: \texttt{supplement/evidence/knobs\_table\_lambda\_mc1.csv} and
++\texttt{knobs\_tableZ\_knobs\_mc1.csv}).
++
++At fixed $K{=}30$ and gate $\leq 12$, increasing $\lambda$ from 0 (RRF beam+LLM) to 1.0
++(RRF+KenLM) changes the RRF row by \textbf{+0.49} SeqAcc points (70.80\%
++$\rightarrow$ 71.29\%) with moderate degradation increase (4.6\% $\rightarrow$ 5.2\%).
++This does \emph{not} show that KenLM improves over LLM-only: Table~\ref{tab:component_isolation}
++shows KenLM-only is null and LLM-only matches RRF+KenLM on the fixed-pool row.
++For RRF-only ($\lambda{=}0$), Top-$K$ 20$\rightarrow$30 adds \textbf{+0.24} points at
++the same gate; with KenLM enabled, $K{=}20$ and $K{=}30$ differ by only 0.08 points.
++Disabling the length gate raises mean gain (+3.22 vs.\ +2.57 points) but increases
++degradation to 8.4\%, consistent with the pre-specified operating objective in
++Section~\ref{sec:setup}.
++RRF damping $\kappa{=}60$ is stable; $\kappa{=}90$ slightly smooths outliers (not tabulated).
++Map-level sensitivity (fixed pool per map) is summarized in Table~\ref{tab:map_gen};
++\texttt{medium\_12} benefits most (+3.14~pt) while \texttt{strong\_9} matches the anchor
++map, consistent with overlapping compression groups.
++
++\begin{table}[t]
++\centering
++\caption{Sensitivity rows from pre-run knob sweeps (LRS3-500; medium compression).
++  Gate: beam-best length $\leq 12$. Main bundled configs differ in $K$/gate design.
++  Source: \texttt{supplement/evidence/knobs\_table\_lambda\_mc1.csv}.}
++\label{tab:ablation_sensitivity}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcccc@{}}
++\toprule
++Setting & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
++\midrule
++\multicolumn{5}{l}{\emph{$K{=}30$, gate $\leq 12$}} \\
++RRF $\lambda{=}0$             & 70.80 & +2.08 & 4.6 & 35.3 \\
++RRF+KenLM $\lambda{=}0.1$       & 70.86 & +2.14 & 4.6 & 36.8 \\
++RRF+KenLM $\lambda{=}1.0$       & 71.29 & +2.57 & 5.2 & 41.4 \\
++\addlinespace
++\multicolumn{5}{l}{\emph{$\lambda{=}1$, gate $\leq 12$}} \\
++RRF+KenLM $K{=}20$              & 71.37 & +2.64 & 4.6 & 38.6 \\
++RRF+KenLM $K{=}30$              & 71.29 & +2.57 & 5.2 & 41.4 \\
++\addlinespace
++\multicolumn{5}{l}{\emph{$K{=}30$, $\lambda{=}1$}} \\
++gate $\leq 12$                  & 71.29 & +2.57 & 5.2 & 41.4 \\
++gate off                        & 71.94 & +3.22 & 8.4 & 59.4 \\
++\bottomrule
++\end{tabular}
++\end{table}
+diff --git a/PAPER/submission/slt2026_latex/sections/07-limitations.tex b/PAPER/submission/slt2026_latex/sections/07-limitations.tex
+index d6a9dda..1fb17cb 100644
+--- a/PAPER/submission/slt2026_latex/sections/07-limitations.tex
++++ b/PAPER/submission/slt2026_latex/sections/07-limitations.tex
+@@ -1,13 +1,15 @@
+ \section{Limitations}
+ \label{sec:limits}
+ 
+-This study evaluates a no-retrain decoding supplement on the medium-compression map and
+-500 LRS3 utterances (max 4 s). Recoverability artifacts are transcript-only: they
+-characterize map-induced collision structure on reference phoneme strings but do not
+-establish neural recognizability of custom phoneme tokens. LLM scoring scales linearly
+-with reranked utterances; we use a cached, deterministic API call on phoneme strings only
+-(no video). RRF operates on ranks and ignores score magnitudes; calibrated fusion could
+-improve cases where one source is clearly dominant. The recoverability-to-gain connection
+-is structural and correlational: random-map profiling and budget sweeps identify
+-prerequisites for reranking but do not prove that changing map structure would causally
+-change RRF gains on LRS3.
++This study reranks stored and live-generated N-best pools from phoneme-token maps on 500
++short LRS3 utterances; it does not retrain the visual encoder or benchmark full
++lipreading pipelines against modern VSR systems.
++Recoverability artifacts are transcript-only and correlational.
++LLM scoring uses a proprietary deterministic API on phoneme strings; although no
++video/audio is transmitted, phoneme sequences may still encode sensitive content---local
++inference is required for privacy-critical deployment.
++Live and stored-pool latency are now measured on pub500 (Table~\ref{tab:deploy}); uncached
++LLM API cost still depends on cache miss rate and provider pricing.
++RRF ignores score magnitudes; calibrated fusion (Table~\ref{tab:component_isolation})
++can outperform RRF on degradation at similar SeqAcc.
++The recoverability-to-gain link remains structural, not causal.
+diff --git a/PAPER/submission/slt2026_latex/sections/08-conclusion.tex b/PAPER/submission/slt2026_latex/sections/08-conclusion.tex
+index c109d83..8051e27 100644
+--- a/PAPER/submission/slt2026_latex/sections/08-conclusion.tex
++++ b/PAPER/submission/slt2026_latex/sections/08-conclusion.tex
+@@ -1,12 +1,10 @@
+ \section{Conclusion}
+ \label{sec:conclusion}
+ 
+-Compressed phoneme-token maps create hypothesis neighborhoods where beam-best decoding
+-underuses recoverable transcripts in the N-best pool. A no-retrain upgrade---candidate
+-diversification, LLM plausibility, 5-gram phonotactics, fused by RRF---recovers part of
+-this headroom on LRS3-500 (+2.65 SeqAcc points, \DegradeKenLM\% degradation,
+-$p\approx\Psign$). Transcript-only recoverability profiling shows that collision structure
+-and candidate budget, not compression rate alone, set where reranking can succeed.
+-Together, the performance result and the structural analysis provide a scoped account of
+-decoding under compressed V2P maps: reranking helps when the lattice retains recoverable
+-alternatives, and map design determines whether that condition can hold.
++On stored merged N-best pools from compressed V2P decoding, LLM plausibility reranking
++delivers the primary SeqAcc gain (+2.57~pt at $K{=}30$, gate $\leq 12$, $N{=}\EvalN$);
++KenLM-only rescoring is null, and RRF+KenLM matches LLM-only on the fixed-pool factorial
++row.
++Score fusion offers a calibrated alternative with lower degradation at similar accuracy.
++Transcript-only recoverability profiling correlates collision structure and budget with
++oracle headroom; validating map edits under live visual decoding remains future work.
+diff --git a/src/test_improved_reranking.py b/src/test_improved_reranking.py
+index ac39bbb..360f186 100644
+--- a/src/test_improved_reranking.py
++++ b/src/test_improved_reranking.py
+@@ -7,6 +7,11 @@ import json
+ import os
+ import logging
+ import argparse
++import hashlib
++import time
++import statistics as stats
++from typing import List, Dict, Any, Optional
++import numpy as np
+ from beam_search_viseme import BeamSearchVisemeProcessor
+ from llm_reranking import LLMReranker
+ 
+@@ -16,7 +21,36 @@ logger = logging.getLogger(__name__)
+ # スクリプトの場所を取得
+ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+ 
+-def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use_cache=True, top_k: int = 5, use_rrf: bool = False, nbest_file: str = None, min_len: int = None, max_len: int = None, kenlm_model: str = None, kenlm_lambda: float = 0.0, kenlm_lang: str = 'en', rrf_k: int = 50):
++def test_reranking(
++    test_sentences,
++    mapping_file,
++    alpha: float = 0.5,
++    output_dir: Optional[str] = None,
++    use_cache: bool = True,
++    top_k: int = 5,
++    use_rrf: bool = False,
++    nbest_file: Optional[str] = None,
++    min_len: Optional[int] = None,
++    max_len: Optional[int] = None,
++    gate_max_len: Optional[int] = 12,
++    disable_gate: bool = False,
++    kenlm_model: Optional[str] = None,
++    kenlm_lambda: float = 0.0,
++    kenlm_lang: str = 'en',
++    rrf_k: int = 50,
++    mode: Optional[str] = None,
++    beta: float = 1.0,
++    gamma: float = 1.0,
++    system_name: Optional[str] = None,
++    out_path: Optional[str] = None,
++    len_pen_sweep: Optional[List[float]] = None,
++    decoder: str = "beam",
++    exact_topk_K_eval: Optional[int] = None,
++    exact_topk_K_cap: int = 20000,
++    exact_topk_max_candidates_per_word: int = 200,
++    profile_out: Optional[str] = None,
++    skip_legacy_results: bool = False,
++) -> Dict[str, Any]:
+     """
+     LLM再ランキングのテストを実行
+     
+@@ -31,17 +65,27 @@ def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use
+         os.makedirs(output_dir, exist_ok=True)
+     
+     # ビームサーチプロセッサを初期化
+-    processor = BeamSearchVisemeProcessor(beam_width=30, mapping_file=mapping_file, use_enron=True)
++    processor = BeamSearchVisemeProcessor(
++        beam_width=30,
++        mapping_file=mapping_file,
++        use_enron=True,
++        decode_mode=decoder,
++        exact_topk_K_eval=exact_topk_K_eval,
++        exact_topk_K_cap=exact_topk_K_cap,
++        exact_topk_max_candidates_per_word=exact_topk_max_candidates_per_word,
++    )
+     
+-    # LLM再ランカーを初期化
++    # LLM再ランカーを初期化（LLM不要のモードでも動くように APIキー必須を緩める）
+     if use_cache:
+-        reranker = LLMReranker()
++        reranker = LLMReranker(require_api_key=False)
+     else:
+         # キャッシュを無効にする（一時的なファイルを使用）
+-        import time
+-        cache_file = f"temp_cache_{int(time.time())}.json"
+-        reranker = LLMReranker(cache_file=cache_file)
++        import time as _time
++        import tempfile
++        cache_file = os.path.join(tempfile.gettempdir(), f"temp_cache_{int(_time.time())}.json")
++        reranker = LLMReranker(cache_file=cache_file, require_api_key=False)
+         logger.info("キャッシュを無効化しました（一時ファイル使用）")
++    reranker.reset_stats()
+     # KenLM読み込み（任意）
+     if kenlm_model:
+         try:
+@@ -51,33 +95,75 @@ def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use
+     
+     # 結果を格納
+     results = []
++    systems_items: List[Dict[str, Any]] = []
++    # Audit-friendly counters (for ablations / cost trade-off notes)
++    # - gate_open_n: utterances where the length gate allows LLM/RRF
++    # - llm_apply_n: utterances where an LLM-dependent step is actually attempted (upper bound; may be served from cache)
++    gate_open_n = 0
++    gate_closed_n = 0
++    llm_apply_n = 0
++    # KenLM audit counters (only meaningful for KenLM-dependent modes)
++    # - kenlm_apply_n: utterances where KenLM scores were actually used
++    # - kenlm_drop_n: utterances where KenLM was expected but scoring failed/returned None
++    kenlm_apply_n = 0
++    kenlm_drop_n = 0
++    profile_rows: List[Dict[str, Any]] = []
++    default_mode = mode
++    if default_mode is None:
++        default_mode = "rrf" if use_rrf else "linear"
+     
+     # n-bestファイルから候補を読む場合
+     nbest_records = None
++    nbest_by_uid: Dict[str, Any] = {}
+     if nbest_file and os.path.exists(nbest_file):
+         with open(nbest_file, 'r') as f:
+             nbest_records = json.load(f)
+-        # 構造: [{original, candidates:[{text,score},...]}, ...]
++        # 構造: [{uid, source, original, candidates:[{text,score},...]}, ...]
++        for rec in nbest_records:
++            uid = rec.get("uid")
++            if uid is None:
++                raise SystemExit(f"nbest record missing uid in {nbest_file}")
++            nbest_by_uid[str(uid)] = rec
+ 
+-    for i, sentence in enumerate(test_sentences):
++    for i, item in enumerate(test_sentences):
++        uid = item['uid']
++        source = item['source']
++        sentence = item['text']
+         logger.info(f"テスト {i+1}/{len(test_sentences)}: {sentence}")
+-        
++
++        t_utt0 = time.perf_counter()
++        ms_beam = 0.0
+         # 長さゲート（適用対象の選別）
+         tokens = sentence.lower().split()
+-        if (min_len is not None and len(tokens) < min_len) or (max_len is not None and len(tokens) > max_len):
+-            length_gated = True
++        # gating semantics (auditable):
++        # disable_gate => always apply LLM/RRF; otherwise use inclusive range check
++        eff_min = min_len
++        eff_max = max_len if max_len is not None else gate_max_len
++        if disable_gate:
++            gate_open = True
++        else:
++            gate_open = True
++            if eff_min is not None and len(tokens) < eff_min:
++                gate_open = False
++            if eff_max is not None and len(tokens) > eff_max:
++                gate_open = False
++
++        if gate_open:
++            gate_open_n += 1
+         else:
+-            length_gated = False
++            gate_closed_n += 1
+ 
+         # 1. 候補生成（n-best既存があればそれを使用）
+         if nbest_records is not None:
+-            rec = nbest_records[i] if i < len(nbest_records) else None
+-            if rec and rec.get('original') == sentence:
++            rec = nbest_by_uid.get(uid)
++            if rec:
+                 beam_results = [(c['text'], c.get('score', 0.0)) for c in rec.get('candidates', [])]
+             else:
+-                beam_results = processor.process_sentence(sentence)
++                raise SystemExit(f"nbest record for uid {uid} not found")
+         else:
++            t_beam0 = time.perf_counter()
+             beam_results = processor.process_sentence(sentence)
++            ms_beam = (time.perf_counter() - t_beam0) * 1000.0
+         
+         # 最上位の候補を取得
+         best_beam_match = beam_results[0][0] if beam_results else ""
+@@ -93,27 +179,109 @@ def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use
+         # 一致率を計算
+         beam_match_ratio = (common_beam_words / len(original_words)) * 100 if original_words else 0.0
+         
+-        # 2. LLM再ランキングを適用（TopK）
++        # 2. スコアリングに使う候補を制限
+         top_candidates = beam_results[:top_k] if len(beam_results) >= top_k else beam_results
+-        if length_gated:
+-            # ゲート外はLLM適用せず、元の候補をそのまま使用
+-            reranked = top_candidates
+-        else:
+-            reranked = reranker.rerank_candidates(top_candidates, top_k=top_k)
+-        
+-        # スコアを組み合わせて最終ランキング（RRFまたは線形）
+-        if length_gated:
+-            # LLM未適用なので元候補を最終とする
+-            final_results = top_candidates
+-        else:
+-            if use_rrf:
+-                lm_scores = None
+-                if kenlm_model:
+-                    lm_scores = reranker.get_lm_avg_logp_list([c[0] for c in reranked])
+-                weights = {'beam': 1.0, 'llm': 1.0, 'lm': float(kenlm_lambda) if kenlm_model else 0.0}
++
++        def calc_llm_rerank(cands):
++            if not gate_open:
++                return cands
++            return reranker.rerank_candidates(cands, top_k=top_k)
++
++        def calc_lm_scores(texts: List[str]):
++            if kenlm_model:
++                return reranker.get_lm_avg_logp_list(texts)
++            return None
++
++        # モード別の最終ランキング
++        selected_mode = default_mode
++
++        t_rank0 = time.perf_counter()
++        if selected_mode == "beam":
++            final_results = sorted(top_candidates, key=lambda x: x[1], reverse=True)
++        elif selected_mode == "llm_only":
++            if gate_open:
++                llm_apply_n += 1
++            reranked = calc_llm_rerank(top_candidates)
++            final_results = reranked if gate_open else top_candidates
++        elif selected_mode == "kenlm_only":
++            lm_scores = calc_lm_scores([c[0] for c in top_candidates])
++            if lm_scores is None:
++                final_results = top_candidates
++            else:
++                final_results = sorted(
++                    [(t, s) for (t, _), s in zip(top_candidates, lm_scores)],
++                    key=lambda x: x[1],
++                    reverse=True,
++                )
++        elif selected_mode == "score_fusion":
++            # score_fusion: if gamma==0, we avoid LLM calls and only use (beam + beta*KenLM).
++            # if gamma>0, we use LLM reranker scores and z-normalize per utterance.
++            if (not gate_open) or (gamma == 0.0):
++                base_list = top_candidates
++                texts = [c[0] for c in base_list]
++                beam_scores = np.array([c[1] for c in base_list], dtype=float)
++                lm_scores = calc_lm_scores(texts) or [0.0] * len(texts)
++                z_llm = np.zeros_like(beam_scores)
++            else:
++                # LLM-dependent branch
++                llm_apply_n += 1
++                reranked = calc_llm_rerank(top_candidates)
++                texts = [c[0] for c in reranked]
++                lm_scores = calc_lm_scores(texts) or [0.0] * len(texts)
++                beam_scores = np.array([c[1] for c in reranked], dtype=float)
++                llm_scores = np.array([c[2] for c in reranked], dtype=float)
++                if len(llm_scores) > 1 and np.std(llm_scores) > 1e-8:
++                    z_llm = (llm_scores - np.mean(llm_scores)) / np.std(llm_scores)
++                else:
++                    z_llm = np.zeros_like(llm_scores)
++
++            fused = []
++            for t, b_s, lm_s, z_s in zip(texts, beam_scores, lm_scores, z_llm):
++                fused.append((t, float(b_s + beta * lm_s + gamma * z_s)))
++            final_results = sorted(fused, key=lambda x: x[1], reverse=True)
++        elif selected_mode == "rrf":
++            if gate_open:
++                llm_apply_n += 1
++            reranked = calc_llm_rerank(top_candidates)
++            if not gate_open:
++                final_results = top_candidates
++            else:
++                weights = {'beam': 1.0, 'llm': 1.0, 'lm': 0.0}
++                final_results = reranker.combine_scores_rrf(reranked, k=rrf_k, lm_scores=None, weights=weights)
++        elif selected_mode == "rrf_kenlm":
++            # Audit: rrf_kenlm must have a KenLM model configured.
++            if not kenlm_model:
++                raise SystemExit("ERROR: mode=rrf_kenlm requires --kenlm_model (fail-fast for auditability)")
++            if gate_open:
++                llm_apply_n += 1
++            reranked = calc_llm_rerank(top_candidates)
++            if not gate_open:
++                final_results = top_candidates
++            else:
++                texts = [c[0] for c in reranked]
++                try:
++                    lm_scores = calc_lm_scores(texts)
++                except Exception as e:
++                    kenlm_drop_n += 1
++                    raise SystemExit(f"ERROR: KenLM scoring failed in rrf_kenlm (uid={uid}): {e}")
++                if lm_scores is None:
++                    kenlm_drop_n += 1
++                    raise SystemExit(f"ERROR: KenLM scores are None in rrf_kenlm (uid={uid}). Check --kenlm_model and LM loading.")
++                kenlm_apply_n += 1
++                weights = {'beam': 1.0, 'llm': 1.0, 'lm': float(kenlm_lambda)}
+                 final_results = reranker.combine_scores_rrf(reranked, k=rrf_k, lm_scores=lm_scores, weights=weights)
++        elif selected_mode == "linear":
++            if gate_open:
++                llm_apply_n += 1
++            reranked = calc_llm_rerank(top_candidates)
++            if not gate_open:
++                final_results = top_candidates
+             else:
+                 final_results = reranker.combine_scores(reranked, alpha)
++        else:
++            raise SystemExit(f"Unknown mode: {selected_mode}")
++        ms_rank = (time.perf_counter() - t_rank0) * 1000.0
++        ms_total = (time.perf_counter() - t_utt0) * 1000.0
+         
+         # 最上位の候補を取得
+         best_llm_match = final_results[0][0] if final_results else ""
+@@ -126,6 +294,8 @@ def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use
+         
+         # 3. 結果を保存
+         result = {
++            "uid": uid,
++            "source": source,
+             "original": sentence,
+             "beam_search": {
+                 "best_match": best_beam_match,
+@@ -141,6 +311,20 @@ def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use
+         }
+         
+         results.append(result)
++        systems_items.append({
++            "uid": uid,
++            "source": source,
++            "original": sentence,
++            "hyp": best_llm_match
++        })
++        if profile_out is not None:
++            profile_rows.append({
++                "uid": uid,
++                "gate_open": gate_open,
++                "ms_beam": ms_beam,
++                "ms_rank": ms_rank,
++                "ms_total": ms_total,
++            })
+         
+         # 結果をログに出力
+         logger.info(f"ビームサーチのみ: {best_beam_match}")
+@@ -154,8 +338,8 @@ def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use
+     avg_improvement = sum(r["improvement"] for r in results) / len(results) if results else 0.0
+     logger.info(f"平均改善率: {avg_improvement:.2f}%")
+     
+-    # 結果を保存
+-    if output_dir:
++    # 結果を保存（従来形式）
++    if output_dir and not skip_legacy_results:
+         mapping_name = os.path.basename(mapping_file).split('.')[0]
+         results_file = os.path.join(output_dir, f"reranking_test_{mapping_name}.json")
+         with open(results_file, 'w') as f:
+@@ -165,8 +349,83 @@ def test_reranking(test_sentences, mapping_file, alpha=0.5, output_dir=None, use
+                 "alpha": alpha
+             }, f, indent=2)
+         logger.info(f"結果を保存しました: {results_file}")
++
++    # systems形式で保存（CI・表用）
++    def _p50(vals: List[float]) -> float:
++        return float(stats.median(vals)) if vals else 0.0
++
++    def _p95(vals: List[float]) -> float:
++        if not vals:
++            return 0.0
++        s = sorted(vals)
++        idx = int(0.95 * (len(s) - 1))
++        return float(s[idx])
++
++    timing_summary = None
++    if profile_rows:
++        timing_summary = {
++            "n": len(profile_rows),
++            "ms_beam": {"p50": _p50([r["ms_beam"] for r in profile_rows]), "p95": _p95([r["ms_beam"] for r in profile_rows])},
++            "ms_rank": {"p50": _p50([r["ms_rank"] for r in profile_rows]), "p95": _p95([r["ms_rank"] for r in profile_rows])},
++            "ms_total": {"p50": _p50([r["ms_total"] for r in profile_rows]), "p95": _p95([r["ms_total"] for r in profile_rows])},
++            "llm_cache_hits": reranker.stats.get("llm_cache_hits", 0),
++            "llm_cache_misses": reranker.stats.get("llm_cache_misses", 0),
++            "llm_api_ms": {
++                "p50": _p50(reranker.stats.get("llm_api_ms", [])),
++                "p95": _p95(reranker.stats.get("llm_api_ms", [])),
++                "n": len(reranker.stats.get("llm_api_ms", [])),
++            },
++            "llm_total_tokens": int(sum(reranker.stats.get("llm_total_tokens", []))),
++            "use_cache": use_cache,
++            "live_beam": nbest_file is None,
++        }
++
++    if profile_out:
++        os.makedirs(os.path.dirname(profile_out) or ".", exist_ok=True)
++        with open(profile_out, "w") as f:
++            json.dump({"summary": timing_summary, "rows": profile_rows, "llm_stats": reranker.stats}, f, indent=2)
++        logger.info(f"profile saved: {profile_out}")
++
++    if out_path:
++        sys_name = system_name or default_mode or "system"
++        payload = {
++            "meta": {
++                "mapping_path": os.path.abspath(mapping_file),
++                "nbest_path": os.path.abspath(nbest_file) if nbest_file else None,
++                "mode": selected_mode,
++                "topk": top_k,
++                "alpha": alpha,
++                "beta": beta,
++                "gamma": gamma,
++                "rrf_k": rrf_k,
++                "kenlm_model": os.path.abspath(kenlm_model) if kenlm_model else None,
++                "kenlm_lambda": kenlm_lambda,
++                "gate_max_len": gate_max_len,
++                "disable_gate": disable_gate,
++                "len_pen_sweep": len_pen_sweep,
++                "gate_open_n": gate_open_n,
++                "gate_closed_n": gate_closed_n,
++                "llm_apply_n": llm_apply_n,
++                "kenlm_apply_n": kenlm_apply_n,
++                "kenlm_drop_n": kenlm_drop_n,
++                "timing_summary": timing_summary,
++            },
++            "systems": {
++                sys_name: systems_items
++            }
++        }
++        os.makedirs(os.path.dirname(out_path), exist_ok=True)
++        with open(out_path, 'w') as f:
++            json.dump(payload, f, ensure_ascii=False, indent=2)
++        logger.info(f"systems JSON saved: {out_path} (system={sys_name}, n={len(systems_items)})")
+     
+-    return results, avg_improvement
++    return {
++        "results": results,
++        "avg_improvement": avg_improvement,
++        "system_items": systems_items,
++        "mode": selected_mode,
++        "system_name": system_name,
++    }
+ 
+ def main():
+     # コマンドライン引数のパース
+@@ -180,7 +439,7 @@ def main():
+                        help="N-gramとLLMのスコア重み付け（デフォルト: 0.2）")
+     parser.add_argument("--test_sentences_file", type=str,
+                        default=os.path.join(SCRIPT_DIR, "enron_models", "enron_test_sentences.json"),
+-                       help="テスト文ファイル")
++                       help="テスト文ファイル（uid/source/text必須のリスト）")
+     parser.add_argument("--no_cache", action="store_true",
+                        help="キャッシュを使用しない（常に新しいLLMの結果を取得）")
+     parser.add_argument("--topk", type=int, default=5, help="LLM再ランクに渡す候補数")
+@@ -188,49 +447,87 @@ def main():
+     parser.add_argument("--nbest_file", type=str, default=None, help="結合済みn-best候補のJSONファイル")
+     parser.add_argument("--min_len", type=int, default=None, help="LLM再ランク適用の最小トークン数")
+     parser.add_argument("--max_len", type=int, default=None, help="LLM再ランク適用の最大トークン数")
++    parser.add_argument("--gate_max_len", type=int, default=12, help="LLM適用の最大トークン数（ゲートON時）")
++    parser.add_argument("--disable_gate", action="store_true", help="長さゲートを無効化し全件でLLM/RRFを適用")
+     parser.add_argument("--kenlm_model", type=str, default=None, help="KenLM .klm もしくは .arpa のパス")
+     parser.add_argument("--kenlm_lambda", type=float, default=0.0, help="RRFでのLM重みλ")
+     parser.add_argument("--kenlm_lang", type=str, default='en', help="phonemizer言語コード")
+     parser.add_argument("--rrf_k", type=int, default=60, help="RRFのk定数")
++    parser.add_argument("--mode", type=str, default=None,
++                       choices=["beam", "llm_only", "kenlm_only", "score_fusion", "rrf", "rrf_kenlm"],
++                       help="再ランクモード。未指定なら従来フラグ互換動作")
++    parser.add_argument("--beta", type=float, default=1.0, help="score_fusionのKenLM重み")
++    parser.add_argument("--gamma", type=float, default=1.0, help="score_fusionのLLM(z)重み")
++    parser.add_argument("--system_name", type=str, default=None, help="systems JSON に記録するシステム名")
++    parser.add_argument("--out", type=str, default=None, help="systems形式のJSON出力先 (reports/runs用)")
++    parser.add_argument("--len_pen_sweep", type=str, default=None, help="len_pen値のカンマ区切り（メタ情報用）")
++    parser.add_argument("--decoder", type=str, default="beam", choices=["beam", "exact_topk"],
++                       help="Decoder mode (only used when --nbest_file is not provided)")
++    parser.add_argument("--exact_topk_K_eval", type=int, default=None,
++                       help="K_eval for exact_topk (default: use beam width)")
++    parser.add_argument("--exact_topk_K_cap", type=int, default=20000,
++                       help="K_cap for exact_topk")
++    parser.add_argument("--exact_topk_max_candidates_per_word", type=int, default=200,
++                       help="Per-position candidate cap for exact_topk")
++    parser.add_argument("--profile_out", type=str, default=None, help="Write per-utterance timing JSON")
++    parser.add_argument("--skip_legacy_results", action="store_true",
++                       help="Skip writing reranking_tests/reranking_test_*.json")
+     args = parser.parse_args()
+     
+-    # テスト文を読み込む
++    # テスト文を読み込む（uid/source/text推奨。欠落時は決定論的に補完）
+     with open(args.test_sentences_file, 'r') as f:
+-        test_data_obj = json.load(f)
+-    
+-    # JSONの構造を確認
+-    if 'test_cases' in test_data_obj:
+-        test_data = test_data_obj['test_cases']
+-    else:
+-        test_data = test_data_obj
+-    
++        test_data = json.load(f)
++
++    if not isinstance(test_data, list):
++        raise SystemExit("ERROR: test_sentences_file must be a list of objects with uid/source/text")
++
++    norm = []
++    seen_uids = set()
++    for i, item in enumerate(test_data):
++        if not isinstance(item, dict) or ("text" not in item):
++            raise SystemExit(f"ERROR: test item {i} missing text")
++        text = str(item.get("text"))
++        uid = item.get("uid")
++        source = item.get("source")
++        if uid is None:
++            h = hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
++            uid = f"auto_{h}"
++            logger.warning(f"test item {i} missing uid; generated uid={uid}")
++        if source is None:
++            source = "UNKNOWN"
++            logger.warning(f"test item {i} missing source; defaulted to source={source}")
++        uid = str(uid)
++        if uid in seen_uids:
++            logger.warning(f"duplicate uid in test set; skipping later item {i} (uid={uid})")
++            continue
++        seen_uids.add(uid)
++        norm.append({"uid": uid, "source": str(source), "text": text})
++    test_data = norm
++
+     # 処理する文数を制限
+     if args.num_sentences > 0:
+         test_sentences = test_data[:args.num_sentences]
+     else:
+         test_sentences = test_data
+     
+-    # テスト文を取得
+-    sentences = []
+-    for item in test_sentences:
+-        if isinstance(item, dict) and 'target_sentence' in item:
+-            sentences.append(item["target_sentence"])
+-        elif isinstance(item, dict) and 'text' in item:
+-            sentences.append(item["text"])
+-        else:
+-            sentences.append(str(item))
+-    
+     # 結果の保存先
+     output_dir = os.path.join(SCRIPT_DIR, "experiments", "reranking_tests")
+     
+     # テストを実行
+     logger.info(f"マッピングファイル: {args.mapping_file}")
+     logger.info(f"α値: {args.alpha}")
+-    logger.info(f"テスト文数: {len(sentences)}")
++    logger.info(f"テスト文数: {len(test_sentences)}")
+     logger.info(f"キャッシュ使用: {not args.no_cache}")
++    len_pen_list = None
++    if args.len_pen_sweep:
++        try:
++            len_pen_list = [float(x.strip()) for x in args.len_pen_sweep.split(',') if x.strip()]
++        except Exception:
++            logger.warning("len_pen_sweep のパースに失敗しました（無視します）")
++            len_pen_list = None
+     
+     test_reranking(
+-        sentences,
++        test_sentences,
+         args.mapping_file,
+         args.alpha,
+         output_dir,
+@@ -240,11 +537,25 @@ def main():
+         nbest_file=args.nbest_file,
+         min_len=args.min_len,
+         max_len=args.max_len,
++        gate_max_len=args.gate_max_len,
++        disable_gate=args.disable_gate,
+         kenlm_model=args.kenlm_model,
+         kenlm_lambda=args.kenlm_lambda,
+         kenlm_lang=args.kenlm_lang,
+         rrf_k=args.rrf_k,
++        mode=args.mode,
++        beta=args.beta,
++        gamma=args.gamma,
++        system_name=args.system_name,
++        out_path=args.out,
++        len_pen_sweep=len_pen_list,
++        decoder=args.decoder,
++        exact_topk_K_eval=args.exact_topk_K_eval,
++        exact_topk_K_cap=args.exact_topk_K_cap,
++        exact_topk_max_candidates_per_word=args.exact_topk_max_candidates_per_word,
++        profile_out=args.profile_out,
++        skip_legacy_results=args.skip_legacy_results,
+     )
+ 
+ if __name__ == "__main__":
+-    main() 
+\ No newline at end of file
++    main() 

@@ -1,0 +1,646 @@
+{
+  "results": [
+    {
+      "uid": "auto_6b18f36f81000e4b",
+      "source": "UNKNOWN",
+      "original": "http www investorama com newsletter",
+      "beam_search": {
+        "best_match": "http www investorama back newsletter",
+        "score": -79.91939947841068,
+        "match_ratio": 80.0
+      },
+      "llm_reranking": {
+        "best_match": "http www investorama got newsletter",
+        "score": 0.04972677595628415,
+        "match_ratio": 80.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_9dcef7b546af78fd",
+      "source": "UNKNOWN",
+      "original": "please forward any questions or comments to the attached to enron in house",
+      "beam_search": {
+        "best_match": "press forward any questions are patents to the attached to enron in choice",
+        "score": -207.68947987023682,
+        "match_ratio": 69.23076923076923
+      },
+      "llm_reranking": {
+        "best_match": "press forward any questions are patents to the attached to enron in choice",
+        "score": -207.68947987023682,
+        "match_ratio": 69.23076923076923
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_8730cb453ca94277",
+      "source": "UNKNOWN",
+      "original": "massey said that agency's investigation of overcharges for january also",
+      "beam_search": {
+        "best_match": "posse said that agencies investigation of overcharges the january also",
+        "score": -161.41364938240773,
+        "match_ratio": 70.0
+      },
+      "llm_reranking": {
+        "best_match": "posse said that agencies investigation of overcharges for january also",
+        "score": 0.048958333333333326,
+        "match_ratio": 80.0
+      },
+      "improvement": 10.0
+    },
+    {
+      "uid": "auto_cadc84351f29e22d",
+      "source": "UNKNOWN",
+      "original": "all japanese power companies are looking abroad because the",
+      "beam_search": {
+        "best_match": "or japanese power companies are written acute because the",
+        "score": -126.03972313700807,
+        "match_ratio": 66.66666666666666
+      },
+      "llm_reranking": {
+        "best_match": "or japanese power companies are looking abroad because the",
+        "score": 0.04722222222222222,
+        "match_ratio": 88.88888888888889
+      },
+      "improvement": 22.22222222222223
+    },
+    {
+      "uid": "auto_8e127ad195cb63e5",
+      "source": "UNKNOWN",
+      "original": "02 24 2000 11 25 am",
+      "beam_search": {
+        "best_match": "02 24 2000 11 25 at",
+        "score": -94.63991643980495,
+        "match_ratio": 83.33333333333334
+      },
+      "llm_reranking": {
+        "best_match": "02 24 2000 11 25 at",
+        "score": 0.05,
+        "match_ratio": 83.33333333333334
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_bb83885cd4d6faa1",
+      "source": "UNKNOWN",
+      "original": "subject re university of california california state university",
+      "beam_search": {
+        "best_match": "subject you university of california california state university",
+        "score": -113.98119081151555,
+        "match_ratio": 87.5
+      },
+      "llm_reranking": {
+        "best_match": "subject you university of california california spoke university",
+        "score": 0.047031963470319633,
+        "match_ratio": 75.0
+      },
+      "improvement": -12.5
+    },
+    {
+      "uid": "auto_9a4a2c437dca5407",
+      "source": "UNKNOWN",
+      "original": "they stood on january 1 if the operations are identical on the first and",
+      "beam_search": {
+        "best_match": "they stood in january 1 of the operations are identical in the first and",
+        "score": -170.75714821409815,
+        "match_ratio": 78.57142857142857
+      },
+      "llm_reranking": {
+        "best_match": "they stood in january 1 of the operations are identical in the first and",
+        "score": -170.75714821409815,
+        "match_ratio": 78.57142857142857
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_aae3f8d3b5f56925",
+      "source": "UNKNOWN",
+      "original": "presume this would be grounds for nullifying the contract or renegotiating",
+      "beam_search": {
+        "best_match": "music this would be brown's the nullifying the contract or renegotiating",
+        "score": -160.69601989074903,
+        "match_ratio": 81.81818181818183
+      },
+      "llm_reranking": {
+        "best_match": "music this would be brown's through nullifying the contract or renegotiating",
+        "score": 0.048039215686274506,
+        "match_ratio": 72.72727272727273
+      },
+      "improvement": -9.090909090909093
+    },
+    {
+      "uid": "auto_4fb473f1eff2b849",
+      "source": "UNKNOWN",
+      "original": "programmers that there might be some language problems with these",
+      "beam_search": {
+        "best_match": "programmers that there might be said language problems with this",
+        "score": -134.64074171074498,
+        "match_ratio": 80.0
+      },
+      "llm_reranking": {
+        "best_match": "programmers thought their time to set language problems with this",
+        "score": 0.047417840375586856,
+        "match_ratio": 40.0
+      },
+      "improvement": -40.0
+    },
+    {
+      "uid": "auto_7dc42786cbcced83",
+      "source": "UNKNOWN",
+      "original": "full name richard shapiro",
+      "beam_search": {
+        "best_match": "for night richard circles",
+        "score": -47.27705932904789,
+        "match_ratio": 25.0
+      },
+      "llm_reranking": {
+        "best_match": "full name richard circles",
+        "score": 0.04649122807017544,
+        "match_ratio": 75.0
+      },
+      "improvement": 50.0
+    },
+    {
+      "uid": "auto_7f1346de3115b97d",
+      "source": "UNKNOWN",
+      "original": "weighed 8 lbs 8 oz",
+      "beam_search": {
+        "best_match": "like 8 points 8 as",
+        "score": -70.06618714088538,
+        "match_ratio": 40.0
+      },
+      "llm_reranking": {
+        "best_match": "light 8 points 8 as",
+        "score": 0.04848484848484848,
+        "match_ratio": 40.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_1a2c661e58abc173",
+      "source": "UNKNOWN",
+      "original": "this e mail and any attached files may be confidential and subject to attorney client privilege if you received it in error please immediately notify the sender by return e mail or by calling 713 654 7600",
+      "beam_search": {
+        "best_match": "this a pole and any attached fires may be confidential and subject to attorney client privilege of you received him in early greece immediately notify the sunday by reading a mail a day during 713 654 7600",
+        "score": -630.3545959995379,
+        "match_ratio": 64.86486486486487
+      },
+      "llm_reranking": {
+        "best_match": "this a pole and any attached fires may be confidential and subject to attorney client privilege of you received him in early greece immediately notify the sunday by reading a mail a day during 713 654 7600",
+        "score": -630.3545959995379,
+        "match_ratio": 64.86486486486487
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_0bbaaa1fcedcdbcf",
+      "source": "UNKNOWN",
+      "original": "1 help you learn something new",
+      "beam_search": {
+        "best_match": "1 help you when something new",
+        "score": -76.77185794118773,
+        "match_ratio": 83.33333333333334
+      },
+      "llm_reranking": {
+        "best_match": "1 help you learn something new",
+        "score": 0.04972677595628415,
+        "match_ratio": 100.0
+      },
+      "improvement": 16.666666666666657
+    },
+    {
+      "uid": "auto_074edc8cb450952e",
+      "source": "UNKNOWN",
+      "original": "from houston tx departs 6 30 a m",
+      "beam_search": {
+        "best_match": "from western tx departs 6 30 or it",
+        "score": -124.02768399062475,
+        "match_ratio": 62.5
+      },
+      "llm_reranking": {
+        "best_match": "that houston tx departs 6 30 or it",
+        "score": 0.04583333333333334,
+        "match_ratio": 62.5
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_7b24c27053c44d1a",
+      "source": "UNKNOWN",
+      "original": "if there are any questions please contact me 3 6517",
+      "beam_search": {
+        "best_match": "if there are any questions press contact to 3 6517",
+        "score": -144.60218424795198,
+        "match_ratio": 80.0
+      },
+      "llm_reranking": {
+        "best_match": "if there are any questions please contact to 3 6517",
+        "score": 0.048958333333333326,
+        "match_ratio": 90.0
+      },
+      "improvement": 10.0
+    },
+    {
+      "uid": "auto_5b0e10263401e631",
+      "source": "UNKNOWN",
+      "original": "it's any good i pull a zima from the",
+      "beam_search": {
+        "best_match": "its any but a more or city from the",
+        "score": -110.31466963676033,
+        "match_ratio": 44.44444444444444
+      },
+      "llm_reranking": {
+        "best_match": "its any but a more or city from the",
+        "score": 0.05,
+        "match_ratio": 44.44444444444444
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_3ecaed19b3a7cff8",
+      "source": "UNKNOWN",
+      "original": "713 853 5620 phone",
+      "beam_search": {
+        "best_match": "713 853 5620 fine",
+        "score": -59.341337976191085,
+        "match_ratio": 75.0
+      },
+      "llm_reranking": {
+        "best_match": "713 853 5620 phone",
+        "score": 0.04972677595628415,
+        "match_ratio": 100.0
+      },
+      "improvement": 25.0
+    },
+    {
+      "uid": "auto_6485720edaa3d635",
+      "source": "UNKNOWN",
+      "original": "prosessco serviceco i think we have identified what types of services we",
+      "beam_search": {
+        "best_match": "prosessco serviceco i think you have identified what types of services were",
+        "score": -170.64315080429708,
+        "match_ratio": 83.33333333333334
+      },
+      "llm_reranking": {
+        "best_match": "prosessco serviceco i think we have identified what types of services we",
+        "score": 0.0492063492063492,
+        "match_ratio": 100.0
+      },
+      "improvement": 16.666666666666657
+    },
+    {
+      "uid": "auto_f88fe179bf1e9c53",
+      "source": "UNKNOWN",
+      "original": "is guaranteed b enjoy great merchandise while improving your credit",
+      "beam_search": {
+        "best_match": "is guaranteed to enjoy great merchandise while improving well treated",
+        "score": -159.30972362937496,
+        "match_ratio": 70.0
+      },
+      "llm_reranking": {
+        "best_match": "is guaranteed to enjoy great merchandise while improving your credit",
+        "score": 0.047417840375586856,
+        "match_ratio": 90.0
+      },
+      "improvement": 20.0
+    },
+    {
+      "uid": "auto_929675afd68a0a5e",
+      "source": "UNKNOWN",
+      "original": "duplicate deals this started yesterday and we contacted the appropriate",
+      "beam_search": {
+        "best_match": "duplicate below this started yesterday and we contacted the appropriate",
+        "score": -153.6754770142661,
+        "match_ratio": 90.0
+      },
+      "llm_reranking": {
+        "best_match": "duplicate below these started yesterday and we contacted the appropriate",
+        "score": 0.047031963470319633,
+        "match_ratio": 80.0
+      },
+      "improvement": -10.0
+    },
+    {
+      "uid": "auto_6a976f46e8170216",
+      "source": "UNKNOWN",
+      "original": "3 internal memo from lynn bellinghausen to wynne snoots and marshall eubank",
+      "beam_search": {
+        "best_match": "3 internal comes from one delineation to one snoots and parcel eubank",
+        "score": -197.2250083410285,
+        "match_ratio": 58.333333333333336
+      },
+      "llm_reranking": {
+        "best_match": "3 internal comes from one delineation to one snoots and parcel eubank",
+        "score": 0.05,
+        "match_ratio": 58.333333333333336
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_3b208575b7bb697b",
+      "source": "UNKNOWN",
+      "original": "sf chron thurs 4 5 developments in california's energy crisis",
+      "beam_search": {
+        "best_match": "sf chron thurs 4 5 developments in california's energy places",
+        "score": -177.37801604742694,
+        "match_ratio": 90.0
+      },
+      "llm_reranking": {
+        "best_match": "sf chron thurs 4 5 developments in california's energy crisis",
+        "score": 0.04972677595628415,
+        "match_ratio": 100.0
+      },
+      "improvement": 10.0
+    },
+    {
+      "uid": "auto_ac776683399e3b2e",
+      "source": "UNKNOWN",
+      "original": "environment rose to 14 3 million in 2000 from 3 6 million in",
+      "beam_search": {
+        "best_match": "environment rise to 14 3 million in 2000 feet 3 6 million in",
+        "score": -208.2596292661384,
+        "match_ratio": 84.61538461538461
+      },
+      "llm_reranking": {
+        "best_match": "environment rise to 14 3 million in 2000 feet 3 6 million in",
+        "score": -208.2596292661384,
+        "match_ratio": 84.61538461538461
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_989269d64e9b3273",
+      "source": "UNKNOWN",
+      "original": "you do not have to be an artist no training or knowledge of art is",
+      "beam_search": {
+        "best_match": "we do not have to be an artist no training a knowledge of art as",
+        "score": -170.2448177405517,
+        "match_ratio": 80.0
+      },
+      "llm_reranking": {
+        "best_match": "we do not have to be an artist no training a knowledge of art as",
+        "score": -170.2448177405517,
+        "match_ratio": 80.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_6079bc88e3b35245",
+      "source": "UNKNOWN",
+      "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+      "beam_search": {
+        "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+        "score": -1721.0591446188112,
+        "match_ratio": 62.65060240963856
+      },
+      "llm_reranking": {
+        "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+        "score": -1721.0591446188112,
+        "match_ratio": 62.65060240963856
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_4039fedd173c2d42",
+      "source": "UNKNOWN",
+      "original": "porter enron_development enron_development maria ines",
+      "beam_search": {
+        "best_match": "quarter enron_development enron_development teacher enjoy",
+        "score": -77.42059709718424,
+        "match_ratio": 40.0
+      },
+      "llm_reranking": {
+        "best_match": "quarter enron_development enron_development teacher enters",
+        "score": 0.047619047619047616,
+        "match_ratio": 40.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_7e330b1b622228c2",
+      "source": "UNKNOWN",
+      "original": "as agreed on the 5 31 conference call enron will prepare an annex discussion",
+      "beam_search": {
+        "best_match": "is agreed on the 5 31 conference more enron will prepare an annex discussion",
+        "score": -224.39641079059817,
+        "match_ratio": 85.71428571428571
+      },
+      "llm_reranking": {
+        "best_match": "is agreed on the 5 31 conference more enron will prepare an annex discussion",
+        "score": -224.39641079059817,
+        "match_ratio": 85.71428571428571
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_83406eee71fcc0b8",
+      "source": "UNKNOWN",
+      "original": "to conduct contract services on behalf of others or would we have to perform",
+      "beam_search": {
+        "best_match": "to conduct contract services in behalf of others or would you have to perform",
+        "score": -181.83382285911995,
+        "match_ratio": 85.71428571428571
+      },
+      "llm_reranking": {
+        "best_match": "to conduct contract services in behalf of others or would you have to perform",
+        "score": -181.83382285911995,
+        "match_ratio": 85.71428571428571
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_e4e46a49ed64b49c",
+      "source": "UNKNOWN",
+      "original": "4 alamo rent a car offers",
+      "beam_search": {
+        "best_match": "4 alex went a car others",
+        "score": -80.46339559053644,
+        "match_ratio": 50.0
+      },
+      "llm_reranking": {
+        "best_match": "4 alex want a car others",
+        "score": 0.04456928838951311,
+        "match_ratio": 50.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_2cd526f3148b7b59",
+      "source": "UNKNOWN",
+      "original": "recently prepared for kim w",
+      "beam_search": {
+        "best_match": "recently prepared the big w.",
+        "score": -63.104300552394164,
+        "match_ratio": 40.0
+      },
+      "llm_reranking": {
+        "best_match": "recently prepared the book w.",
+        "score": 0.04871794871794871,
+        "match_ratio": 40.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_a82b8662ae0eafd8",
+      "source": "UNKNOWN",
+      "original": "thank you for your continued participation in the development of electronic",
+      "beam_search": {
+        "best_match": "thank you for your continued participation in the development of electronic",
+        "score": -128.02954884321395,
+        "match_ratio": 100.0
+      },
+      "llm_reranking": {
+        "best_match": "thank you for your continued participation in the development of electronic",
+        "score": 0.05,
+        "match_ratio": 100.0
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_4c668506b1616b6f",
+      "source": "UNKNOWN",
+      "original": "one of my partners david schrader was opposite joe dunn for four years in",
+      "beam_search": {
+        "best_match": "one of my darkness david slater was opposite is done for there was an",
+        "score": -195.08605919976478,
+        "match_ratio": 57.14285714285714
+      },
+      "llm_reranking": {
+        "best_match": "one of my darkness david slater was opposite is done for there was an",
+        "score": -195.08605919976478,
+        "match_ratio": 57.14285714285714
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_ce4345978a70695d",
+      "source": "UNKNOWN",
+      "original": "forecast will be available free tomorrow this 90 page report which",
+      "beam_search": {
+        "best_match": "forecast will be available for tomorrow this 90 power record which",
+        "score": -161.60284447532524,
+        "match_ratio": 72.72727272727273
+      },
+      "llm_reranking": {
+        "best_match": "forecast will be available for tomorrow this 90 power report which",
+        "score": 0.04523809523809524,
+        "match_ratio": 81.81818181818183
+      },
+      "improvement": 9.090909090909093
+    },
+    {
+      "uid": "auto_1c2b7391737896e5",
+      "source": "UNKNOWN",
+      "original": "for five year contracts or 69 for 10 year contracts the legislature also",
+      "beam_search": {
+        "best_match": "the five year contracts a 69 the 10 will contracts for legislature also",
+        "score": -212.73715957498334,
+        "match_ratio": 84.61538461538461
+      },
+      "llm_reranking": {
+        "best_match": "the five year contracts a 69 the 10 will contracts for legislature also",
+        "score": -212.73715957498334,
+        "match_ratio": 84.61538461538461
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_2f0d3c84f2842970",
+      "source": "UNKNOWN",
+      "original": "as vp of business development although the site hasn't launched yet the",
+      "beam_search": {
+        "best_match": "is vp of business development although the site hasn't learned what the",
+        "score": -178.0019272839208,
+        "match_ratio": 75.0
+      },
+      "llm_reranking": {
+        "best_match": "as vp of business development although the site hasn't learned what the",
+        "score": 0.04972677595628415,
+        "match_ratio": 83.33333333333334
+      },
+      "improvement": 8.333333333333343
+    },
+    {
+      "uid": "auto_2fa2992d6bc4e269",
+      "source": "UNKNOWN",
+      "original": "we understand that the commission will be obtaining trading data for",
+      "beam_search": {
+        "best_match": "you understand that the commission will be obtaining broken body for",
+        "score": -145.79108358122534,
+        "match_ratio": 72.72727272727273
+      },
+      "llm_reranking": {
+        "best_match": "you understand that the commission will be obtaining broken body through",
+        "score": 0.04972677595628415,
+        "match_ratio": 63.63636363636363
+      },
+      "improvement": -9.0909090909091
+    },
+    {
+      "uid": "auto_2918c8561cb58016",
+      "source": "UNKNOWN",
+      "original": "to george hopley hou ect ect clayton vernon corp enron enron",
+      "beam_search": {
+        "best_match": "to george hopley he ect ect broken vernon called enron enron",
+        "score": -201.852847728197,
+        "match_ratio": 72.72727272727273
+      },
+      "llm_reranking": {
+        "best_match": "to george hopley he ect ect breaking vernon called enron enron",
+        "score": 0.04848484848484848,
+        "match_ratio": 72.72727272727273
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_5025e328bbb7d2cd",
+      "source": "UNKNOWN",
+      "original": "you in on the process we've followed since our discovery of certain possible",
+      "beam_search": {
+        "best_match": "were on in the process with followed since she discovery of certain possible",
+        "score": -181.74149741726248,
+        "match_ratio": 76.92307692307693
+      },
+      "llm_reranking": {
+        "best_match": "were on in the process with followed since she discovery of certain possible",
+        "score": -181.74149741726248,
+        "match_ratio": 76.92307692307693
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_7e8ff094f65bada9",
+      "source": "UNKNOWN",
+      "original": "ihernandez georgewbush com herschel johnson hitcity ev1 net herag",
+      "beam_search": {
+        "best_match": "ihernandez georgewbush back chisel johnson hitcity ev1 need herag",
+        "score": -166.51595296365673,
+        "match_ratio": 66.66666666666666
+      },
+      "llm_reranking": {
+        "best_match": "ihernandez georgewbush back chisel johnson hitcity ev1 need herag",
+        "score": 0.05,
+        "match_ratio": 66.66666666666666
+      },
+      "improvement": 0.0
+    },
+    {
+      "uid": "auto_5cb91cd91c24e218",
+      "source": "UNKNOWN",
+      "original": "the information contained herein is based on sources that we believe to be",
+      "beam_search": {
+        "best_match": "the information contained hearing is based on sources that you believe me to",
+        "score": -182.45997898293774,
+        "match_ratio": 76.92307692307693
+      },
+      "llm_reranking": {
+        "best_match": "the information contained hearing is based on sources that you believe me to",
+        "score": -182.45997898293774,
+        "match_ratio": 76.92307692307693
+      },
+      "improvement": 0.0
+    }
+  ],
+  "avg_improvement": 2.932449494949495,
+  "alpha": 0.2
+}

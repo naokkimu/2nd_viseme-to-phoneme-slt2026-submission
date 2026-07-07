@@ -1,0 +1,784 @@
+{
+  "command": "tools/optimize_weird_maps.py --test-file data/train.txt --max-examples 3 --target-ks 20,15,12,10,8 --beam-width 30 --out-dir src/mappings/optimized_weird --trace-out experiments/optimized_weird/smoke/merge_trace.json --results-out experiments/optimized_weird/smoke/results.json --summary-csv experiments/optimized_weird/smoke/summary.csv",
+  "target_ks": [
+    20,
+    15,
+    12,
+    10,
+    8
+  ],
+  "n_examples": 3,
+  "n_lexicon_words": 36,
+  "generated_maps": [
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k10.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k12.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k15.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k20.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k8.json"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "from_k": 39,
+      "to_k": 38,
+      "merged_a": [
+        "AA"
+      ],
+      "merged_b": [
+        "AE"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 2,
+      "from_k": 38,
+      "to_k": 37,
+      "merged_a": [
+        "AH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 3,
+      "from_k": 37,
+      "to_k": 36,
+      "merged_a": [
+        "AO"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 4,
+      "from_k": 36,
+      "to_k": 35,
+      "merged_a": [
+        "AW"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 5,
+      "from_k": 35,
+      "to_k": 34,
+      "merged_a": [
+        "AY"
+      ],
+      "merged_b": [
+        "B"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 6,
+      "from_k": 34,
+      "to_k": 33,
+      "merged_a": [
+        "CH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 7,
+      "from_k": 33,
+      "to_k": 32,
+      "merged_a": [
+        "D"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 8,
+      "from_k": 32,
+      "to_k": 31,
+      "merged_a": [
+        "DH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 9,
+      "from_k": 31,
+      "to_k": 30,
+      "merged_a": [
+        "EH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 10,
+      "from_k": 30,
+      "to_k": 29,
+      "merged_a": [
+        "ER"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 11,
+      "from_k": 29,
+      "to_k": 28,
+      "merged_a": [
+        "EY"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 12,
+      "from_k": 28,
+      "to_k": 27,
+      "merged_a": [
+        "F"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 13,
+      "from_k": 27,
+      "to_k": 26,
+      "merged_a": [
+        "G"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 14,
+      "from_k": 26,
+      "to_k": 25,
+      "merged_a": [
+        "HH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 15,
+      "from_k": 25,
+      "to_k": 24,
+      "merged_a": [
+        "IH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 16,
+      "from_k": 24,
+      "to_k": 23,
+      "merged_a": [
+        "IY"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 17,
+      "from_k": 23,
+      "to_k": 22,
+      "merged_a": [
+        "JH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 18,
+      "from_k": 22,
+      "to_k": 21,
+      "merged_a": [
+        "K"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 19,
+      "from_k": 21,
+      "to_k": 20,
+      "merged_a": [
+        "L"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 20,
+      "from_k": 20,
+      "to_k": 19,
+      "merged_a": [
+        "M"
+      ],
+      "merged_b": [
+        "AY",
+        "B"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 21,
+      "from_k": 19,
+      "to_k": 18,
+      "merged_a": [
+        "N"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 22,
+      "from_k": 18,
+      "to_k": 17,
+      "merged_a": [
+        "NG"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L",
+        "N"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 23,
+      "from_k": 17,
+      "to_k": 16,
+      "merged_a": [
+        "OW"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L",
+        "N",
+        "NG"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 24,
+      "from_k": 16,
+      "to_k": 15,
+      "merged_a": [
+        "OY"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L",
+        "N",
+        "NG",
+        "OW"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 25,
+      "from_k": 15,
+      "to_k": 14,
+      "merged_a": [
+        "P"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L",
+        "N",
+        "NG",
+        "OW",
+        "OY"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 26,
+      "from_k": 14,
+      "to_k": 13,
+      "merged_a": [
+        "R"
+      ],
+      "merged_b": [
+        "AY",
+        "B",
+        "M"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 27,
+      "from_k": 13,
+      "to_k": 12,
+      "merged_a": [
+        "S"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L",
+        "N",
+        "NG",
+        "OW",
+        "OY",
+        "P"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 28,
+      "from_k": 12,
+      "to_k": 11,
+      "merged_a": [
+        "SH"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L",
+        "N",
+        "NG",
+        "OW",
+        "OY",
+        "P",
+        "S"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 29,
+      "from_k": 11,
+      "to_k": 10,
+      "merged_a": [
+        "T"
+      ],
+      "merged_b": [
+        "TH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 30,
+      "from_k": 10,
+      "to_k": 9,
+      "merged_a": [
+        "UH"
+      ],
+      "merged_b": [
+        "T",
+        "TH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    },
+    {
+      "step": 31,
+      "from_k": 9,
+      "to_k": 8,
+      "merged_a": [
+        "UW"
+      ],
+      "merged_b": [
+        "AA",
+        "AE",
+        "AH",
+        "AO",
+        "AW",
+        "CH",
+        "D",
+        "DH",
+        "EH",
+        "ER",
+        "EY",
+        "F",
+        "G",
+        "HH",
+        "IH",
+        "IY",
+        "JH",
+        "K",
+        "L",
+        "N",
+        "NG",
+        "OW",
+        "OY",
+        "P",
+        "S",
+        "SH"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 0.0,
+      "delta": 0.0
+    }
+  ]
+}

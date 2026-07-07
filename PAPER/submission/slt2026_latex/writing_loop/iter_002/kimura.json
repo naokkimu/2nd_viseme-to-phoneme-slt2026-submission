@@ -1,0 +1,106 @@
+{
+  "analysis": {
+    "metrics": {
+      "sentence_length": 22.5,
+      "flesch_kincaid_grade": 12.2,
+      "flesch_reading_ease": 36.6,
+      "passive_ratio": 0.13,
+      "awl_coverage": 0.0259,
+      "hedge_per_1000": 14.7,
+      "nominalization_per_1000": 71.1
+    },
+    "deviations": {
+      "sentence_length": 5.5,
+      "flesch_kincaid_grade": 1.2,
+      "flesch_reading_ease": -8.4,
+      "passive_ratio": 3.0,
+      "awl_coverage": -8.4,
+      "hedge_per_1000": -1.6,
+      "nominalization_per_1000": 39.6
+    },
+    "total_words": 3276,
+    "total_sentences": 173,
+    "long_sentences": [
+      {
+        "text": "The resulting hypothesis neighborhoods contain many locally plausible sequences, and the\nbeam-best t...",
+        "length": 47
+      },
+      {
+        "text": "We do not claim a new SOTA VSR system; instead we isolate a controlled decoding\nquestion: how much S...",
+        "length": 47
+      },
+      {
+        "text": "Per-phoneme latency is under 0.1 ms.\nBecause KenLM scores are length-normalized log-probabilities, t...",
+        "length": 56
+      },
+      {
+        "text": "Multiplying the measured uncached median ( ms/call) by the gated-call\nupper bound yields a conservat...",
+        "length": 53
+      },
+      {
+        "text": "Evaluation Protocol Summary\nFor readers reproducing the controlled comparison, the protocol fixes:\n(...",
+        "length": 59
+      }
+    ],
+    "nominalizations_found": [
+      [
+        "configuration",
+        "configure",
+        7
+      ],
+      [
+        "evaluation",
+        "evaluate",
+        4
+      ],
+      [
+        "improvement",
+        "improve",
+        1
+      ],
+      [
+        "complexity",
+        "be complex",
+        1
+      ]
+    ],
+    "simplify_suggestions": [
+      [
+        "approximately",
+        "about",
+        1
+      ]
+    ],
+    "careful_word_counts": {
+      "therefore": 2
+    },
+    "careful_words_per_1000": 0.6
+  },
+  "diagnosis": {
+    "score": 65,
+    "grade": "B",
+    "grade_description": "良好 - 小さな改善点あり",
+    "issues": [
+      {
+        "type": "NOMINALIZATION_HIGH",
+        "message": "名詞化が多すぎます (71.1/1000語 > 目標31.5)",
+        "severity": "high",
+        "fix": "-tion/-ment形を動詞形に変換してください"
+      },
+      {
+        "type": "LONG_SENTENCES",
+        "message": "40語以上の長文が 5 個あります",
+        "severity": "high",
+        "fix": "セミコロンや関係節で分割してください"
+      }
+    ],
+    "warnings": [
+      {
+        "type": "AWL_LOW",
+        "message": "学術語彙が不足しています (2.6% < 目標10.9%)",
+        "severity": "low",
+        "fix": "use→utilize, show→demonstrate 等の学術語彙を適度に使用"
+      }
+    ]
+  }
+}

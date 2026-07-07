@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "map_id": "stress_place_preserved_manner_collapsed",
+    "family": "phonology_stress_test",
+    "map_type": "place_preserved",
+    "description": "Consonants collapse by broad place of articulation; vowels remain distinct.",
+    "n_tokens": 23,
+    "generation": "deterministic phonological stress-test map"
+  },
+  "consonants": {
+    "place_bilabial": [
+      "B",
+      "M",
+      "P",
+      "W"
+    ],
+    "place_labiodental": [
+      "F",
+      "V"
+    ],
+    "place_dental": [
+      "DH",
+      "TH"
+    ],
+    "place_alveolar": [
+      "D",
+      "L",
+      "N",
+      "R",
+      "S",
+      "T",
+      "Z"
+    ],
+    "place_postalveolar": [
+      "CH",
+      "JH",
+      "SH",
+      "ZH"
+    ],
+    "place_palatal": [
+      "Y"
+    ],
+    "place_velar": [
+      "G",
+      "K",
+      "NG"
+    ],
+    "place_glottal": [
+      "HH"
+    ]
+  },
+  "vowels": {
+    "AA": [
+      "AA"
+    ],
+    "AE": [
+      "AE"
+    ],
+    "AH": [
+      "AH"
+    ],
+    "AO": [
+      "AO"
+    ],
+    "AW": [
+      "AW"
+    ],
+    "AY": [
+      "AY"
+    ],
+    "EH": [
+      "EH"
+    ],
+    "ER": [
+      "ER"
+    ],
+    "EY": [
+      "EY"
+    ],
+    "IH": [
+      "IH"
+    ],
+    "IY": [
+      "IY"
+    ],
+    "OW": [
+      "OW"
+    ],
+    "OY": [
+      "OY"
+    ],
+    "UH": [
+      "UH"
+    ],
+    "UW": [
+      "UW"
+    ]
+  }
+}

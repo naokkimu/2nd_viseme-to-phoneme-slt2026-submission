@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "map_id": "stress_nasality_collapsed",
+    "family": "phonology_stress_test",
+    "map_type": "nasality_collapse",
+    "description": "Nasal consonants collapse; vowels and non-nasal consonants remain distinct.",
+    "n_tokens": 37,
+    "generation": "deterministic phonological stress-test map"
+  },
+  "consonants": {
+    "B": [
+      "B"
+    ],
+    "CH": [
+      "CH"
+    ],
+    "D": [
+      "D"
+    ],
+    "DH": [
+      "DH"
+    ],
+    "F": [
+      "F"
+    ],
+    "G": [
+      "G"
+    ],
+    "HH": [
+      "HH"
+    ],
+    "JH": [
+      "JH"
+    ],
+    "K": [
+      "K"
+    ],
+    "L": [
+      "L"
+    ],
+    "P": [
+      "P"
+    ],
+    "R": [
+      "R"
+    ],
+    "S": [
+      "S"
+    ],
+    "SH": [
+      "SH"
+    ],
+    "T": [
+      "T"
+    ],
+    "TH": [
+      "TH"
+    ],
+    "V": [
+      "V"
+    ],
+    "W": [
+      "W"
+    ],
+    "Y": [
+      "Y"
+    ],
+    "Z": [
+      "Z"
+    ],
+    "ZH": [
+      "ZH"
+    ],
+    "NASAL_COLLAPSED": [
+      "M",
+      "N",
+      "NG"
+    ]
+  },
+  "vowels": {
+    "AA": [
+      "AA"
+    ],
+    "AE": [
+      "AE"
+    ],
+    "AH": [
+      "AH"
+    ],
+    "AO": [
+      "AO"
+    ],
+    "AW": [
+      "AW"
+    ],
+    "AY": [
+      "AY"
+    ],
+    "EH": [
+      "EH"
+    ],
+    "ER": [
+      "ER"
+    ],
+    "EY": [
+      "EY"
+    ],
+    "IH": [
+      "IH"
+    ],
+    "IY": [
+      "IY"
+    ],
+    "OW": [
+      "OW"
+    ],
+    "OY": [
+      "OY"
+    ],
+    "UH": [
+      "UH"
+    ],
+    "UW": [
+      "UW"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+diff --git a/PAPER/submission/slt2026_latex/sections/03-experiments.tex b/PAPER/submission/slt2026_latex/sections/03-experiments.tex
+index 5280499..f33ca82 100644
+--- a/PAPER/submission/slt2026_latex/sections/03-experiments.tex
++++ b/PAPER/submission/slt2026_latex/sections/03-experiments.tex
+@@ -12,7 +12,8 @@ discrete grid settings (pool size and gating differ by design):
+ \textbf{RRF+KenLM}: Top-$K{=}30$, gate $\leq 12$ tokens, $k{=}60$, $\lambda{=}1.0$;
+ adds KenLM as a third rank source. These are bundled configurations selected from
+ small discrete grids before final evaluation; they do not isolate KenLM while holding
+-$K$ and gate fixed. Section~\ref{sec:ablations} reports sensitivity to each knob.
++$K$ and gate fixed. Section~\ref{sec:ablations} reports factorial rows at fixed
++$K{=}30$ and gate $\leq 12$ from the same grid, plus Top-$K$ and gate sweeps.
+ 
+ \textbf{Metrics.}
+ SeqAcc $= 1 - \frac{1}{N}\sum_i\mathrm{Edit}(y_i,\hat{y}_i)/\max(|y_i|,|\hat{y}_i|)$ (primary).
+diff --git a/PAPER/submission/slt2026_latex/sections/06-ablations.tex b/PAPER/submission/slt2026_latex/sections/06-ablations.tex
+index 57056f0..540b2ef 100644
+--- a/PAPER/submission/slt2026_latex/sections/06-ablations.tex
++++ b/PAPER/submission/slt2026_latex/sections/06-ablations.tex
+@@ -3,13 +3,47 @@
+ 
+ Hyperparameters were chosen from pre-specified discrete grids before final evaluation.
+ The main comparison pairs bundled settings (RRF no LM at $K{=}20$ vs.\ RRF+KenLM at
+-$K{=}30$ with gate); sensitivity sweeps below disentangle individual knobs.
+-Increasing Top-$K$ from 20 to 30 broadens candidate diversity and exposes more
+-phonotactically correctable near-misses.
+-RRF damping $k{=}60$ is stable across conditions; $k{=}90$ slightly smooths outliers at
+-the cost of rare large wins. The LM weight grid $\lambda\in\{0.25,0.5,1,1.5,2,3\}$ shows
+-$\lambda{=}1$ as a robust default; $\lambda>2$ over-privileges legality on entity-heavy
+-content and raises degradation. The 12-token gate captures medium-length gains while
+-limiting degradation on very long sequences. Under source dropout, beam+LM fusion retains
+-partial benefit when the LLM is unavailable; RRF-only (beam+LLM) gains persist when KenLM
+-is absent, confirming that no single source dominates.
++$K{=}30$ with gate); Table~\ref{tab:ablation_sensitivity} reports factorial rows at
++fixed $K{=}30$, gate $\leq 12$ from the same grid, isolating $\lambda$ and Top-$K$
++while holding the merged pool protocol constant.
++
++At fixed $K{=}30$ and gate $\leq 12$, increasing $\lambda$ from 0 (beam+LLM RRF only)
++to 1.0 adds \textbf{+0.49} SeqAcc points (70.80\% $\rightarrow$ 71.29\%) with
++moderate degradation increase (4.6\% $\rightarrow$ 5.2\%).
++For RRF-only ($\lambda{=}0$), increasing Top-$K$ from 20 to 30 at the same gate adds
++\textbf{+0.24} points (70.56\% $\rightarrow$ 70.80\%), showing broader pools help before
++KenLM is added; with KenLM enabled, $K{=}20$ and $K{=}30$ are within 0.08 points at
++gate $\leq 12$.
++RRF damping $k{=}60$ is stable across conditions; $k{=}90$ slightly smooths outliers.
++Disabling the length gate raises mean gain (+3.22 vs.\ +2.57 points) but nearly doubles
++degradation (8.4\% vs.\ 5.2\%), motivating the gated main configuration.
++Under $\lambda{=}0$ vs.\ $\lambda{=}1$ at identical pool settings, KenLM contributes
++incremental rank information beyond beam+LLM fusion alone; no single source dominates
++the pre-run grid.
++
++\begin{table}[t]
++\centering
++\caption{Sensitivity rows from pre-run knob sweeps on LRS3-500 (medium compression).
++  Values from \texttt{reports\_pub/knobs/}; gate is beam-best length $\leq 12$ tokens.
++  Main bundled configs use $K{=}20$ (no LM) and $K{=}30$ (KenLM).}
++\label{tab:ablation_sensitivity}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcccc@{}}
++\toprule
++Setting & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
++\midrule
++\multicolumn{5}{l}{\emph{$K{=}30$, gate $\leq 12$ (fixed pool protocol)}} \\
++RRF $\lambda{=}0$ (no LM)   & 70.80 & +2.08 & 4.6 & 35.3 \\
++RRF+KenLM $\lambda{=}0.1$     & 70.86 & +2.14 & 4.6 & 36.8 \\
++RRF+KenLM $\lambda{=}1.0$     & 71.29 & +2.57 & 5.2 & 41.4 \\
++\addlinespace
++\multicolumn{5}{l}{\emph{$\lambda{=}1$, gate $\leq 12$ (Top-$K$ sweep)}} \\
++RRF+KenLM $K{=}20$            & 71.37 & +2.64 & 4.6 & 38.6 \\
++RRF+KenLM $K{=}30$            & 71.29 & +2.57 & 5.2 & 41.4 \\
++\addlinespace
++\multicolumn{5}{l}{\emph{$K{=}30$, $\lambda{=}1$ (gate ablation)}} \\
++gate $\leq 12$                & 71.29 & +2.57 & 5.2 & 41.4 \\
++gate off                      & 71.94 & +3.22 & 8.4 & 59.4 \\
++\bottomrule
++\end{tabular}
++\end{table}
+diff --git a/PAPER/submission/slt2026_latex/sections/07-limitations.tex b/PAPER/submission/slt2026_latex/sections/07-limitations.tex
+index d6a9dda..001bf68 100644
+--- a/PAPER/submission/slt2026_latex/sections/07-limitations.tex
++++ b/PAPER/submission/slt2026_latex/sections/07-limitations.tex
+@@ -6,7 +6,9 @@ This study evaluates a no-retrain decoding supplement on the medium-compression
+ characterize map-induced collision structure on reference phoneme strings but do not
+ establish neural recognizability of custom phoneme tokens. LLM scoring scales linearly
+ with reranked utterances; we use a cached, deterministic API call on phoneme strings only
+-(no video). RRF operates on ranks and ignores score magnitudes; calibrated fusion could
++(no video). We report KenLM per-phoneme latency ($<0.1$\,ms) but not wall-clock latency
++for the full beam--merge--LLM--RRF pipeline; deployment cost therefore remains partially
++characterized. RRF operates on ranks and ignores score magnitudes; calibrated fusion could
+ improve cases where one source is clearly dominant. The recoverability-to-gain connection
+ is structural and correlational: random-map profiling and budget sweeps identify
+ prerequisites for reranking but do not prove that changing map structure would causally

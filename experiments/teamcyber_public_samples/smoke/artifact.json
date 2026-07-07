@@ -1,0 +1,447 @@
+{
+  "source_repo": "CIBR-Okubo-Lab/speechBCI_2024",
+  "source_ref": "main",
+  "source_url": "https://github.com/CIBR-Okubo-Lab/speechBCI_2024",
+  "source_description": "Second-place Brain-to-Text Benchmark 2024 solution submitted by TeamCyber.",
+  "command": "tools/ingest_teamcyber_samples.py --max-examples 5 --out experiments/teamcyber_public_samples/smoke/artifact.json --report reports/teamcyber_public_samples/smoke_summary.md",
+  "summary": {
+    "test_examples": 5,
+    "competition_examples": 5,
+    "model1_test_wer": 0.12,
+    "model2_test_wer": 0.14857142857142858,
+    "oracle_best_of_two_test_wer": 0.12,
+    "llm_ensemble_reference_available": false,
+    "claim_scope": "Public TeamCyber participant evidence only; not this repository's neural result and not evidence for custom token maps."
+  },
+  "sources": [
+    {
+      "role": "competition_llama2chat_ensemble",
+      "path": "notebooks/samples/Llama2chat_ensemble.txt",
+      "url": "https://raw.githubusercontent.com/CIBR-Okubo-Lab/speechBCI_2024/main/notebooks/samples/Llama2chat_ensemble.txt",
+      "sha256": "9e6ceebc217ea987775b354be8310393594f51e381cab716590ba0933f315f43",
+      "line_count": 1200
+    },
+    {
+      "role": "competition_model1",
+      "path": "notebooks/samples/model1_competition.txt",
+      "url": "https://raw.githubusercontent.com/CIBR-Okubo-Lab/speechBCI_2024/main/notebooks/samples/model1_competition.txt",
+      "sha256": "9b4e4f63301b02afdbb927656ba3d54f326466c6e1e8d044c63fa6a331ce67db",
+      "line_count": 1200
+    },
+    {
+      "role": "competition_model2",
+      "path": "notebooks/samples/model2_competition.txt",
+      "url": "https://raw.githubusercontent.com/CIBR-Okubo-Lab/speechBCI_2024/main/notebooks/samples/model2_competition.txt",
+      "sha256": "12e3a6549ee3e64dcec9e76da152fb8916181fb5bdda0e12fdc3f8a021bd409f",
+      "line_count": 1200
+    },
+    {
+      "role": "test_model1",
+      "path": "notebooks/samples/model1_test.txt",
+      "url": "https://raw.githubusercontent.com/CIBR-Okubo-Lab/speechBCI_2024/main/notebooks/samples/model1_test.txt",
+      "sha256": "de6ddcc00d8de4b45dd56d1fbaff4eb5eb01e3b405a041ea70795f5a945a7bbc",
+      "line_count": 600
+    },
+    {
+      "role": "test_model2",
+      "path": "notebooks/samples/model2_test.txt",
+      "url": "https://raw.githubusercontent.com/CIBR-Okubo-Lab/speechBCI_2024/main/notebooks/samples/model2_test.txt",
+      "sha256": "68b9d70cdb22efb9c80c864a2b41012a622086b36b73b249882627d697c3d149",
+      "line_count": 600
+    },
+    {
+      "role": "test_reference",
+      "path": "notebooks/samples/target_test.txt",
+      "url": "https://raw.githubusercontent.com/CIBR-Okubo-Lab/speechBCI_2024/main/notebooks/samples/target_test.txt",
+      "sha256": "72b3c1be6921f2311e485ece6b2771c2c5c9f85679e4fe4418893f4c8005f6da",
+      "line_count": 600
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "teamcyber_test_0000",
+      "split": "test_sample",
+      "reference": "it's really hard to find something that works",
+      "candidate_outputs": {
+        "model1": {
+          "text": "it's really hard to find something that works",
+          "wer": 0.0,
+          "source_path": "notebooks/samples/model1_test.txt"
+        },
+        "model2": {
+          "text": "it's really hard to find something that works",
+          "wer": 0.0,
+          "source_path": "notebooks/samples/model2_test.txt"
+        }
+      },
+      "selected_output": {
+        "method": "oracle_best_of_public_model1_model2",
+        "model": "model1",
+        "text": "it's really hard to find something that works",
+        "wer": 0.0
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidate",
+          "description": "Public TeamCyber neural decoder output before external selection.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "candidate_selection_upper_bound",
+          "description": "Reference-aware best-of-two diagnostic; not a deployable LLM result.",
+          "outputs": [
+            "model1"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_test_0001",
+      "split": "test_sample",
+      "reference": "and i loved ths shining",
+      "candidate_outputs": {
+        "model1": {
+          "text": "and i love the signing",
+          "wer": 0.6,
+          "source_path": "notebooks/samples/model1_test.txt"
+        },
+        "model2": {
+          "text": "and i love the sign",
+          "wer": 0.6,
+          "source_path": "notebooks/samples/model2_test.txt"
+        }
+      },
+      "selected_output": {
+        "method": "oracle_best_of_public_model1_model2",
+        "model": "model1",
+        "text": "and i love the signing",
+        "wer": 0.6
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidate",
+          "description": "Public TeamCyber neural decoder output before external selection.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "candidate_selection_upper_bound",
+          "description": "Reference-aware best-of-two diagnostic; not a deployable LLM result.",
+          "outputs": [
+            "model1"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_test_0002",
+      "split": "test_sample",
+      "reference": "i do have a friend that ran",
+      "candidate_outputs": {
+        "model1": {
+          "text": "i do have a friend that ran",
+          "wer": 0.0,
+          "source_path": "notebooks/samples/model1_test.txt"
+        },
+        "model2": {
+          "text": "i do have a friend that one",
+          "wer": 0.14285714285714285,
+          "source_path": "notebooks/samples/model2_test.txt"
+        }
+      },
+      "selected_output": {
+        "method": "oracle_best_of_public_model1_model2",
+        "model": "model1",
+        "text": "i do have a friend that ran",
+        "wer": 0.0
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidate",
+          "description": "Public TeamCyber neural decoder output before external selection.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "candidate_selection_upper_bound",
+          "description": "Reference-aware best-of-two diagnostic; not a deployable LLM result.",
+          "outputs": [
+            "model1"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_test_0003",
+      "split": "test_sample",
+      "reference": "just way in the back",
+      "candidate_outputs": {
+        "model1": {
+          "text": "just way in the back",
+          "wer": 0.0,
+          "source_path": "notebooks/samples/model1_test.txt"
+        },
+        "model2": {
+          "text": "just way in the back",
+          "wer": 0.0,
+          "source_path": "notebooks/samples/model2_test.txt"
+        }
+      },
+      "selected_output": {
+        "method": "oracle_best_of_public_model1_model2",
+        "model": "model1",
+        "text": "just way in the back",
+        "wer": 0.0
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidate",
+          "description": "Public TeamCyber neural decoder output before external selection.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "candidate_selection_upper_bound",
+          "description": "Reference-aware best-of-two diagnostic; not a deployable LLM result.",
+          "outputs": [
+            "model1"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_test_0004",
+      "split": "test_sample",
+      "reference": "actually it makes sense to a certain extent",
+      "candidate_outputs": {
+        "model1": {
+          "text": "actually it makes sense to a certain extent",
+          "wer": 0.0,
+          "source_path": "notebooks/samples/model1_test.txt"
+        },
+        "model2": {
+          "text": "actually it makes sense to a certain extent",
+          "wer": 0.0,
+          "source_path": "notebooks/samples/model2_test.txt"
+        }
+      },
+      "selected_output": {
+        "method": "oracle_best_of_public_model1_model2",
+        "model": "model1",
+        "text": "actually it makes sense to a certain extent",
+        "wer": 0.0
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidate",
+          "description": "Public TeamCyber neural decoder output before external selection.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "candidate_selection_upper_bound",
+          "description": "Reference-aware best-of-two diagnostic; not a deployable LLM result.",
+          "outputs": [
+            "model1"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_competition_0000",
+      "split": "competition_sample",
+      "reference": null,
+      "candidate_outputs": {
+        "model1": {
+          "text": "i'm originally from colorado",
+          "source_path": "notebooks/samples/model1_competition.txt"
+        },
+        "model2": {
+          "text": "i'm only from colorado",
+          "source_path": "notebooks/samples/model2_competition.txt"
+        }
+      },
+      "selected_output": {
+        "method": "llama2chat_ensemble_public_sample",
+        "text": "i'm originally from colorado",
+        "source_path": "notebooks/samples/Llama2chat_ensemble.txt"
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidates",
+          "description": "Two public TeamCyber model outputs.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "llm_ensemble_selection",
+          "description": "Public Llama2-chat ensemble output supplied by TeamCyber.",
+          "outputs": [
+            "llama2chat_ensemble"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_competition_0001",
+      "split": "competition_sample",
+      "reference": null,
+      "candidate_outputs": {
+        "model1": {
+          "text": "if i had money i'd be have to make a non",
+          "source_path": "notebooks/samples/model1_competition.txt"
+        },
+        "model2": {
+          "text": "if i had money i'd be happy to buy a non",
+          "source_path": "notebooks/samples/model2_competition.txt"
+        }
+      },
+      "selected_output": {
+        "method": "llama2chat_ensemble_public_sample",
+        "text": "if i had money i'd be happy to buy a non",
+        "source_path": "notebooks/samples/Llama2chat_ensemble.txt"
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidates",
+          "description": "Two public TeamCyber model outputs.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "llm_ensemble_selection",
+          "description": "Public Llama2-chat ensemble output supplied by TeamCyber.",
+          "outputs": [
+            "llama2chat_ensemble"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_competition_0002",
+      "split": "competition_sample",
+      "reference": null,
+      "candidate_outputs": {
+        "model1": {
+          "text": "i read in luck",
+          "source_path": "notebooks/samples/model1_competition.txt"
+        },
+        "model2": {
+          "text": "raised in new york",
+          "source_path": "notebooks/samples/model2_competition.txt"
+        }
+      },
+      "selected_output": {
+        "method": "llama2chat_ensemble_public_sample",
+        "text": "raised in new york",
+        "source_path": "notebooks/samples/Llama2chat_ensemble.txt"
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidates",
+          "description": "Two public TeamCyber model outputs.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "llm_ensemble_selection",
+          "description": "Public Llama2-chat ensemble output supplied by TeamCyber.",
+          "outputs": [
+            "llama2chat_ensemble"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_competition_0003",
+      "split": "competition_sample",
+      "reference": null,
+      "candidate_outputs": {
+        "model1": {
+          "text": "i thought the topic was boring",
+          "source_path": "notebooks/samples/model1_competition.txt"
+        },
+        "model2": {
+          "text": "i thought the topic was boring",
+          "source_path": "notebooks/samples/model2_competition.txt"
+        }
+      },
+      "selected_output": {
+        "method": "llama2chat_ensemble_public_sample",
+        "text": "i thought the topic was boring",
+        "source_path": "notebooks/samples/Llama2chat_ensemble.txt"
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidates",
+          "description": "Two public TeamCyber model outputs.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "llm_ensemble_selection",
+          "description": "Public Llama2-chat ensemble output supplied by TeamCyber.",
+          "outputs": [
+            "llama2chat_ensemble"
+          ]
+        }
+      ]
+    },
+    {
+      "example_id": "teamcyber_competition_0004",
+      "split": "competition_sample",
+      "reference": null,
+      "candidate_outputs": {
+        "model1": {
+          "text": "what everybody drive up there",
+          "source_path": "notebooks/samples/model1_competition.txt"
+        },
+        "model2": {
+          "text": "what everybody drive up there",
+          "source_path": "notebooks/samples/model2_competition.txt"
+        }
+      },
+      "selected_output": {
+        "method": "llama2chat_ensemble_public_sample",
+        "text": "what everybody drive up there",
+        "source_path": "notebooks/samples/Llama2chat_ensemble.txt"
+      },
+      "stage_frame": [
+        {
+          "stage": "neural_model_candidates",
+          "description": "Two public TeamCyber model outputs.",
+          "outputs": [
+            "model1",
+            "model2"
+          ]
+        },
+        {
+          "stage": "llm_ensemble_selection",
+          "description": "Public Llama2-chat ensemble output supplied by TeamCyber.",
+          "outputs": [
+            "llama2chat_ensemble"
+          ]
+        }
+      ]
+    }
+  ]
+}

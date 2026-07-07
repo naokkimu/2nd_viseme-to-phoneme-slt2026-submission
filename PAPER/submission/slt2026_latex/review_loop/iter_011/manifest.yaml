@@ -1,0 +1,22 @@
+iteration: 11
+timestamp_utc: "2026-07-01T00:00:00Z"
+purpose: "Expand to 6 content pages; rerun auditable loop targeting all 5 reviewers >= 5/6; SLT format audit each pass"
+manuscript:
+  main: PAPER/submission/slt2026_latex/main.tex
+  hashes:
+    main_tex: "sha256:0ea82053e98e90d2cf55b370c765102b224e83755581948c4b697400ac08ae8b"
+user_exit_criterion: "all 5 reviewers score >= 5.0/6; 6 content pages filled"
+page_target_content: 6
+reviewers:
+  - slt_methodology_skeptic
+  - slt_systems_pragmatist
+  - slt_fit_advocate
+  - composite_writing_gate
+  - slt_meta_review
+format_audit:
+  path: PAPER/submission/slt2026_latex/slt_audit_artifacts/iter_011/SLT_FORMAT_AUDIT.md
+  verdict: PASS_with_advisories
+loop_control:
+  required: true
+  sentinel_prefix: AGENT_LOOP_WAKE_AUDITABLE_REVIEW
+  payload: "iter_011 six-page expansion and five-reviewer >=5 gate"

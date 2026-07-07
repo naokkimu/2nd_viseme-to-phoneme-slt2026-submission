@@ -1,0 +1,63 @@
+{
+  "item_name": "Candidate diversification and oracle headroom",
+  "bibliographic_identity": {
+    "short_name": "N-best diversity, beam variants, and oracle analysis",
+    "representative_sources": [
+      "CTC",
+      "KenLM",
+      "CTC decoder documentation",
+      "ProGRes"
+    ]
+  },
+  "task_and_units": "This object concerns how to generate, retain, and analyze diverse candidate sequences before reranking.",
+  "method_or_decoder": "Candidate diversification can come from beam-width changes, length penalties, alternative decoding parameters, exact or accelerated top-k search, and merged n-best lists. Oracle analysis measures whether better outputs are present before reranking.",
+  "language_model_or_prior": "Candidate generation may be LM-free or LM-constrained. The project's candidate pool is diversified first, then LLM and KenLM rankings are applied downstream.",
+  "dataset_and_metrics": "Relevant metrics include candidate count, oracle WER, oracle retention, lattice size, latency, and final WER or SeqAcc after reranking.",
+  "reported_results": "The literature supports the idea that stronger rescoring cannot help if the n-best list lacks a good hypothesis. CTC beam search, language-model constrained decoding, and prompted n-best rescoring all depend on exposing useful alternatives before final selection.",
+  "retraining_required": "Decoder changes usually do not require retraining, but exact or accelerated search may need implementation changes in the decoding stack.",
+  "cost_latency_reporting": "Candidate budget is a central cost driver. Larger n-best lists increase reranking opportunity and compute cost; exact or accelerated search tries to improve that tradeoff.",
+  "relation_to_project_claims": "This supports the project's merged n-best and oracle-headroom analysis. It also motivates reporting candidate budgets and latency next to accuracy gains.",
+  "limitations_or_risks": "Oracle headroom is not achieved performance. The paper should keep oracle WER as an upper-bound diagnostic rather than a claimed result.",
+  "citation_use": "Method motivation for candidate diversification and oracle reporting.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1145/1143844.1143891",
+      "title": "Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1145/1143844.1143891",
+      "authors": ["Alex Graves", "Santiago Fernandez", "Faustino Gomez", "Juergen Schmidhuber"],
+      "year": 2006,
+      "venue": "ICML"
+    },
+    {
+      "url": "https://aclanthology.org/W11-2123/",
+      "title": "KenLM: Faster and Smaller Language Model Queries",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": ["Kenneth Heafield"],
+      "year": 2011,
+      "venue": "WMT"
+    },
+    {
+      "url": "https://docs.pytorch.org/audio/main/tutorials/asr_inference_with_ctc_decoder_tutorial.html",
+      "title": "ASR inference with CTC decoder tutorial",
+      "retrieved_at": "2026-06-27",
+      "source_type": "documentation",
+      "authors": ["PyTorch Audio Team"],
+      "year": 2022,
+      "venue": "PyTorch documentation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.00217",
+      "title": "ProGRes: Prompted Generative Rescoring on ASR n-Best",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.2409.00217",
+      "authors": ["Ada Defne Tur", "Adel Moumen", "Mirco Ravanelli"],
+      "year": 2024,
+      "venue": "arXiv"
+    }
+  ],
+  "uncertain": []
+}

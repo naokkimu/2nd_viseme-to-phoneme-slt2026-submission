@@ -1,0 +1,19 @@
+reviewer_id: slt_methodology_skeptic
+skill: slt-review-simulation / methodology skeptic persona
+model: gpt-5.5-medium
+iteration: 10-final
+timestamp_utc: 2026-06-30T13:08:00Z
+manuscript_path: PAPER/submission/slt2026_latex/main.tex
+manuscript_hash: post-edit
+
+Review the current SLT manuscript independently as a methodology-skeptical reviewer. Do not inspect prior gate files or prior reviewer outputs. The manuscript has just been revised to clarify cache/cold-cache operating regimes, KenLM interpretation, recoverability notation, and evidence captions.
+
+Use only the current manuscript and these evidence artifacts:
+- PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.json
+- PAPER/submission/slt2026_latex/supplement/evidence/live_pipeline_summary.json
+- PAPER/submission/slt2026_latex/supplement/evidence/map_generalization.csv
+- PAPER/submission/slt2026_latex/supplement/evidence/compare_medium_compression1.csv
+- PAPER/submission/slt2026_latex/supplement/evidence/random_map_k8_distribution_summary.csv
+- PAPER/submission/slt2026_latex/supplement/evidence/budget_sweep_expanded_summary.csv
+
+Evaluate acceptability for SLT as a controlled decoding/recoverability paper, not a modern full VSR benchmark. Return Markdown with score out of 6, confidence out of 5, strengths, weaknesses, blocking issues, and whether score >4.

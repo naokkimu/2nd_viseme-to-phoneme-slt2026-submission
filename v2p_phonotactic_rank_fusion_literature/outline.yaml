@@ -1,0 +1,55 @@
+topic: "V2P phonotactic rank fusion literature positioning"
+time_range: "unlimited; explicitly check literature available through 2026-06-27"
+purpose: "Strengthen Related Work and positioning for no-retrain phonotactic rank fusion for viseme-to-phoneme decoding under strong compression."
+items:
+  - name: "Viseme ambiguity and phoneme-to-viseme mappings"
+    category: "Visual speech foundations"
+    description: "Foundational evidence for many-to-one phoneme-to-viseme ambiguity and mapping choices."
+  - name: "VSR and AVSR encoder baselines"
+    category: "Visual speech recognition"
+    description: "Representative end-to-end lipreading and audiovisual speech recognition systems used as context, not direct baselines."
+  - name: "Phoneme-target VSR and WFST or lexicon decoding"
+    category: "Decoding architecture"
+    description: "Systems that decode visual speech through phoneme or lexicon constrained intermediate representations."
+  - name: "CTC beam search, lexicon constraints, shallow fusion, and KenLM"
+    category: "Search and language modeling"
+    description: "Classical decoding machinery relevant to the project beam and phonotactic prior."
+  - name: "LLM and neural language-model n-best rescoring"
+    category: "Rescoring"
+    description: "Recent ASR/VSR rescoring work that motivates but also bounds LLM plausibility scoring."
+  - name: "ROVER, MBR, RRF, and rank or system combination"
+    category: "Fusion and combination"
+    description: "Rank and decision combination methods that motivate reciprocal rank fusion over heterogeneous signals."
+  - name: "Candidate diversification and oracle headroom"
+    category: "N-best analysis"
+    description: "Work on exposing more candidates, exact or accelerated search, and interpreting oracle gaps."
+  - name: "Compressed-token recoverability, noise robustness, and budget tradeoffs"
+    category: "Project-specific positioning"
+    description: "External framing for this repository's compressed token recoverability experiments."
+  - name: "Dataset and generalization constraints for LRS3-style reporting"
+    category: "Evaluation"
+    description: "Dataset, benchmark, and provenance constraints that keep paper claims auditable."
+execution:
+  batch_size: 4
+  items_per_agent: 1
+  output_dir: "./results"
+  validation:
+    require_all_fields: true
+    require_sources: true
+    min_sources: 3
+  bibliography:
+    format: bibtex
+    scope: papers
+    out_bib: "./references.bib"
+    out_json: "./references.json"
+    out_audit: "./references_audit.md"
+compatibility:
+  python: "python3"
+  validator: "./validate_results.py"
+  citation_export: "/Users/naokkimu/.codex/skills/research/citation_export.py"
+  bib_postprocess: "/Users/naokkimu/.codex/skills/research/bib_postprocess.py"
+guardrails:
+  - "Do not edit paper, code, existing survey files, or experiment artifacts."
+  - "Do not treat local smoke artifacts as external literature."
+  - "Use local project paths only in relation_to_project_claims, not as bibliographic sources."
+  - "All result field values must be English."

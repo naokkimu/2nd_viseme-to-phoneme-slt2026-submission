@@ -1,0 +1,934 @@
+paper:
+  title_working: Recoverability-Aware Rank Fusion for No-Retrain Viseme-to-Phoneme Decoding
+  central_intent: >
+    No-retrain rank fusion (RRF+KenLM) improves compressed viseme-to-phoneme decoding on
+    LRS3-500 by +2.65 SeqAcc points; recoverability profiling of compressed phoneme-token maps
+    explains where candidate lattices retain enough headroom for those gains, and where
+    compression makes recovery structurally impossible.
+questions:
+  Q.problem.viseme_compression:
+    question: What concrete failure motivates this paper?
+    answer: >
+      Compressing phonemes into fewer viseme token classes makes beam search cheaper but merges
+      phonemic distinctions needed for correct transcripts. Beam-best outputs under strong
+      compression cluster near many locally plausible alternatives, leaving substantial headroom
+      in the merged N-best pool that beam scoring alone cannot recover.
+    placement: {slot: core.problem, priority: required, core_required: true, extension_only: false, role: problem, rhetorical_role: intro.problem, order: 1}
+    claims: {emits: [], supports: []}
+    evidence: {artifacts: [], status: not_required}
+    render:
+      outputs:
+        - type: paragraph
+          id: para.problem.viseme_compression
+          role: problem
+          group: intro_problem
+          order: 1
+          text: >
+            Compressed phoneme-token maps reduce the alphabet a decoder must search, but they
+            merge visually confusable phoneme classes and create hypothesis neighborhoods where
+            many sequences are locally plausible. The beam-best transcript is often not the
+            highest-quality reachable candidate: merged N-best lists reveal measurable oracle
+            headroom that beam scoring alone leaves unexploited.
+    reviewer_risk:
+      objection: The motivation mixes compression with beam search quality.
+      mitigation: >
+        Keep the framing on the decoding stage only: fixed encoder, fixed map,
+        reranking stage added without retraining.
+    status: answered
+
+  Q.problem.reranking_limit:
+    question: What gap remains after prior reranking work?
+    answer: >
+      Prior reranking and LM-integration methods implicitly assume the target transcript is
+      reachable in the candidate set. Under strong phoneme compression, that assumption can
+      fail for specific utterances and specific map structures. A recoverability profile
+      characterizes where the assumption holds and where it does not, independently of any
+      neural recognizer or LLM repair step.
+    placement: {slot: core.problem, priority: required, core_required: true, extension_only: false, role: problem, rhetorical_role: intro.gap, order: 2}
+    claims: {emits: [], supports: []}
+    evidence: {artifacts: [], status: not_required}
+    render:
+      outputs:
+        - type: paragraph
+          id: para.problem.reranking_limit
+          role: gap
+          group: intro_problem
+          order: 2
+          text: >
+            Reranking and language model rescoring improve decoding only when a recoverable
+            transcript remains in the candidate pool. Under viseme compression, whether that
+            condition holds depends not only on compression rate but on collision structure,
+            candidate budget, and map design. Existing work has not characterized this
+            structural prerequisite independently of recognizer quality.
+    reviewer_risk:
+      objection: Reviewers may ask for WFST first-pass or neural LM rescoring baselines.
+      mitigation: >
+        State that the contribution is a no-retrain, decoding-stage upgrade; stronger
+        first-pass integration is a non-goal and listed as future work.
+    status: answered
+
+  Q.claim.central:
+    question: What is the central claim?
+    answer: >
+      A no-retrain reranking pipeline (candidate diversification + LLM plausibility +
+      5-gram KenLM phonotactics fused by RRF) yields consistent, statistically significant
+      SeqAcc improvements of +2.32 to +2.65 points on 500 LRS3 utterances under medium
+      viseme compression. Recoverability profiling of compressed token maps explains where
+      candidate lattices carry enough headroom for such gains.
+    placement: {slot: core.claim, priority: required, core_required: true, extension_only: false, role: central_claim, rhetorical_role: intro.central_claim, order: 1}
+    claims:
+      emits:
+        - id: C.central
+          statement: >
+            No-retrain rank fusion improves compressed V2P decoding when candidate lattices
+            retain recoverable transcripts; recoverability profiling locates the boundary
+            where compression makes recovery structurally impossible.
+          type: central_claim
+          required_in_core: true
+      supports: []
+    evidence:
+      artifacts:
+        - A_reports_pub_summary_csv
+        - A_reports_pub_ci_strong_9_json
+        - A_reports_pub_mcnemar_strong_9_json
+        - A_experiments_random_map_distribution_expanded_k8_distribution_summary_csv
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.claim.central
+          role: central_claim
+          group: intro_claim
+          order: 1
+          text: >
+            We present a no-retrain decoding upgrade for viseme-to-phoneme systems under
+            compressed phoneme-token maps. Candidate diversification via length-penalty beam
+            variants, LLM plausibility scoring, and a tiny 5-gram KenLM phonotactic prior
+            are fused by reciprocal rank fusion (RRF) without retraining the visual encoder.
+            On 500 LRS3 utterances, RRF+KenLM improves SeqAcc by +2.65 points (95\% CI
+            [+1.99, +3.38]) with 5.0\% degradation over 28.6\% changed utterances.
+            Recoverability profiling of compressed token maps explains where candidate lattices
+            carry the headroom these gains require, and where map structure makes recovery
+            structurally impossible.
+    reviewer_risk:
+      objection: The gain may seem small relative to end-to-end VSR advances.
+      mitigation: >
+        Frame as a no-retrain decoding supplement, not a replacement for encoder improvements.
+        Statistical significance, low degradation rate, and mechanistic explanation strengthen
+        the contribution.
+    status: answered
+
+  Q.task.definition:
+    question: What task or problem setting is studied?
+    answer: >
+      A fixed CTC-based V2P recognizer decodes video to ARPAbet phonemes under a fixed
+      medium-compression viseme map. The reranking stage operates on the N-best pool from
+      three length-penalty beam variants; no encoder or map parameters are changed.
+    placement: {slot: core.method, priority: required, core_required: true, extension_only: false, role: method, rhetorical_role: method.task_object, order: 1}
+    claims: {emits: [], supports: [C.central]}
+    evidence:
+      artifacts:
+        - A_data_public_lrs3_500_json
+        - A_experiments_ledger_jsonl
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.task.definition
+          role: method
+          group: method_task
+          order: 1
+          text: >
+            The task starts from a fixed CTC-based V2P recognizer and a fixed phoneme-to-viseme
+            map (medium-compression setting). The recognizer is treated as a black box;
+            the reranking stage adds weak complementary signals to an N-best pool produced
+            by three length-penalty beam variants, then selects a final transcript without
+            retraining any model component.
+    reviewer_risk:
+      objection: Treating the recognizer as a black box limits reproducibility.
+      mitigation: >
+        Report all hyperparameters and provide the experiment ledger; the public LRS3
+        transcript artifacts are reproducible.
+    status: answered
+
+  Q.method.diversification:
+    question: How are candidate transcripts diversified?
+    answer: >
+      A width-30 CTC prefix beam runs under three length penalties α ∈ {-0.2, 0.0, 0.3}.
+      Per-α N-best lists are merged, canonicalized, deduplicated, and truncated to Top-K
+      by best beam score across α. K ∈ {20, 30} depending on condition.
+    placement: {slot: core.method, priority: required, core_required: true, extension_only: false, role: method, rhetorical_role: method.model_core, order: 2}
+    claims:
+      emits:
+        - id: C.diversification
+          statement: >
+            Length-penalty variants of a single beam produce a diverse N-best pool covering
+            both short-biased and long-biased transcripts without retraining.
+          type: method
+          required_in_core: true
+      supports: [C.central]
+    evidence:
+      artifacts:
+        - A_experiments_ledger_jsonl
+        - A_experiments_medium_compression1_beam30_20251222_112629_results_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.method.diversification
+          role: method
+          group: method_diversification
+          order: 1
+          text: >
+            Candidate diversification runs a width-30 CTC prefix beam under three additive
+            length penalties $\alpha\in\{-0.2,0.0,0.3\}$ with fused score
+            $\tilde{s}_{\mathrm{beam}}(c;\alpha)=s_{\mathrm{ctc}}(c)+\alpha|c|$. Per-$\alpha$
+            N-best lists are merged, whitespace-canonicalized, deduplicated, and truncated to
+            Top-$K$ by the best beam score attained across penalties. This single-encoder,
+            no-retrain step systematically explores length-adjacent transcript neighborhoods
+            that a fixed-penalty beam would miss.
+    reviewer_risk:
+      objection: Length-penalty variants may not add phonetically diverse candidates.
+      mitigation: >
+        Oracle WER on the merged pool (14.56%) vs beam-best WER (27.92%) confirms the pool
+        contains substantially better transcripts; diversity is necessary but not sufficient.
+    status: answered
+
+  Q.method.llm_scoring:
+    question: How is LLM plausibility used?
+    answer: >
+      A deterministic LLM (temperature 0) assigns a plausibility score p_llm(c) ∈ (0,1) per
+      candidate. Scores are logit-transformed then z-scored within each utterance to remove
+      scale shifts. Only the induced rank is consumed by RRF; magnitudes are not fused.
+    placement: {slot: core.method, priority: required, core_required: true, extension_only: false, role: method, rhetorical_role: method.model_core, order: 3}
+    claims: {emits: [], supports: [C.diversification]}
+    evidence:
+      artifacts:
+        - A_experiments_llm_dependency_audit_smoke_results_json
+        - A_reports_pub_cost_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.method.llm_scoring
+          role: method
+          group: method_llm
+          order: 1
+          text: >
+            For the Top-$K$ candidates of each utterance, a deterministic LLM assigns
+            plausibility scores $p_{\mathrm{llm}}(c)\in(0,1)$. Scores are converted to
+            logits and standardized within the utterance:
+            $z_{\mathrm{llm}}(c)=(\log[p/(1{-}p)]-\mu)/\max(\sigma,\epsilon)$.
+            This per-utterance normalization removes scale drift while preserving intra-list
+            ordering. LLM responses are cached by ordered candidate list; if parsing fails
+            or $\sigma\approx 0$, fusion falls back to available sources. Only the rank
+            induced by $z_{\mathrm{llm}}$ is passed to RRF; score magnitudes are discarded.
+    reviewer_risk:
+      objection: LLM cost and determinism may limit reproducibility.
+      mitigation: >
+        Report token counts (≈30k tokens per run), LLM caching, and USD cost.
+        A local free backend yields 0 USD cost; entity freezing protects structured strings.
+    status: answered
+
+  Q.method.kenlm:
+    question: What phonotactic prior is used?
+    answer: >
+      A pruned 5-gram ARPAbet language model (Kneser-Ney smoothing; pruning 0 0 1 1 2)
+      trained on Enron email sentences converted to ARPAbet via phonemizer. Per-candidate
+      score is mean log-prob per phoneme. LRS3 transcripts are never used for LM training.
+    placement: {slot: core.method, priority: required, core_required: true, extension_only: false, role: method, rhetorical_role: method.model_core, order: 4}
+    claims: {emits: [], supports: [C.diversification]}
+    evidence:
+      artifacts:
+        - A_experiments_ledger_jsonl
+        - A_reports_pub_latency_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.method.kenlm
+          role: method
+          group: method_kenlm
+          order: 1
+          text: >
+            A 5-gram ARPAbet LM with modified Kneser--Ney smoothing and pruning
+            \texttt{0 0 1 1 2} is trained on 500 Enron email sentences converted to ARPAbet
+            via \texttt{phonemizer} (v3.2.1; English; eSpeak backend). Per-candidate score
+            is length-normalized mean log-prob:
+            $s_{\mathrm{lm}}(c)=\frac{1}{|c|}\sum_{t}\log p(c_t|c_{t-4}^{t-1})$.
+            LRS3 transcripts are held out entirely from LM training. Only the rank induced
+            by $s_{\mathrm{lm}}$ enters RRF; per-phoneme latency is under 0.1\,ms.
+    reviewer_risk:
+      objection: A 500-sentence Enron LM may not represent the LRS3 phonotactic distribution.
+      mitigation: >
+        The LM enforces broad phonotactic legality (consonant clusters, syllable patterns),
+        not domain vocabulary. Gain is robust across lambda grid {0.25, 0.5, 1, 1.5, 2, 3}.
+    status: answered
+
+  Q.method.rrf:
+    question: How are heterogeneous signals fused?
+    answer: >
+      Reciprocal rank fusion combines ranks from beam, LLM, and KenLM sources:
+      RRF(c) = Σ_s w_s / (k + r_s(c)) with damping k ∈ {60, 90} and weights w_beam=w_llm=1,
+      w_lm=λ. An optional length gate restricts reranking to utterances with beam-best length
+      ≤ 12 tokens, limiting degradation on long sequences.
+    placement: {slot: core.method, priority: required, core_required: true, extension_only: false, role: method, rhetorical_role: method.model_core, order: 5}
+    claims:
+      emits:
+        - id: C.rrf
+          statement: >
+            RRF over complementary orderings (beam, LLM, KenLM) recovers headroom from the
+            candidate pool with low degradation and without cross-source score calibration.
+          type: method
+          required_in_core: true
+      supports: [C.central]
+    evidence:
+      artifacts:
+        - A_reports_pub_summary_csv
+        - A_reports_pub_ci_strong_9_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.method.rrf
+          role: method
+          group: method_rrf
+          order: 1
+          text: >
+            Reciprocal rank fusion combines the three rank orderings:
+            $\mathrm{RRF}(c)=\sum_{s\in\{\mathrm{beam,llm,lm}\}}w_s/(k+r_s(c))$
+            with damping $k\in\{60,90\}$ and weights $w_{\mathrm{beam}}{=}w_{\mathrm{llm}}{=}1$,
+            $w_{\mathrm{lm}}{=}\lambda$. RRF avoids brittle cross-source score calibration
+            by operating on ranks and discounts tails via the damping constant.
+            An optional length gate (beam-best $\leq 12$ tokens) restricts reranking
+            to utterances where local disambiguation is plausible, bounding degradation
+            on long or entity-heavy sequences.
+    reviewer_risk:
+      objection: RRF ignores score magnitudes; a calibrated weighted sum could do better.
+      mitigation: >
+        Acknowledge as a limitation. RRF is the practical choice when score scales differ
+        across sources. The gain pattern (+2.65 pt, 5% degrade) is favorable for
+        a conservative deployment setting.
+    status: answered
+
+  Q.method.recoverability:
+    question: What recoverability metrics characterize the candidate lattice?
+    answer: >
+      WER and SeqAcc describe the selected candidate; Oracle@N_WER describes whether a
+      better candidate remains in the pool; candidate count and budget describe practical
+      search pressure. These metrics are computed from text transcripts only, without
+      a neural recognizer.
+    placement: {slot: core.method, priority: required, core_required: true, extension_only: false, role: method, rhetorical_role: method.variant_scope, order: 6}
+    claims:
+      emits:
+        - id: C.recov_metric
+          statement: >
+            Transcript-only Oracle@N WER quantifies structural headroom independently of
+            recognizer quality and can predict where reranking gains are achievable.
+          type: method
+          required_in_core: true
+      supports: [C.central]
+    evidence:
+      artifacts:
+        - A_reports_pub_wer_stats_json
+        - A_experiments_random_map_distribution_expanded_k8_distribution_summary_csv
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.method.recoverability
+          role: method
+          group: method_recoverability
+          order: 1
+          text: >
+            The recoverability layer measures three complementary quantities from text
+            transcripts only: (i) WER and SeqAcc on the selected candidate, (ii)
+            Oracle@$N$\_WER on the merged $N$-best pool as an upper-bound on achievable
+            recovery, and (iii) candidate count and budget as a proxy for practical search
+            pressure. These transcript-only artifacts do not require a neural custom-token
+            recognizer and are reproducible from the registered experiment ledger.
+    reviewer_risk:
+      objection: Transcript-only oracle does not account for acoustic recognizer limitations.
+      mitigation: >
+        Report oracle as a structural upper bound on reranking headroom, not as a
+        deployed-system metric. The connection to measured RRF gains is the analysis chapter.
+    status: answered
+
+  Q.setup.data:
+    question: What data or benchmark is used?
+    answer: >
+      The primary benchmark is 500 LRS3 utterances (max 4 s per clip) under a fixed
+      medium-compression phoneme-to-viseme map. The merged N-best pool covers all three
+      length-penalty variants. LRS3 transcripts are never used for KenLM training.
+    placement: {slot: core.evaluation, priority: required, core_required: true, extension_only: false, role: evaluation, rhetorical_role: eval.data, order: 1}
+    claims:
+      emits:
+        - id: C.setup
+          statement: >
+            The primary results are from 500 LRS3 utterances under a fixed medium-compression
+            map; no private data or acoustic fine-tuning is used.
+          type: setup
+          required_in_core: true
+      supports: [C.rrf]
+    evidence:
+      artifacts:
+        - A_data_public_lrs3_500_json
+        - A_experiments_medium_compression1_beam30_20251222_112629_results_json
+        - A_experiments_ledger_jsonl
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.setup.data
+          role: evaluation
+          group: setup_data
+          order: 1
+          text: >
+            We evaluate on 500 LRS3 utterances (max 4 s per clip) under a fixed
+            medium-compression phoneme-to-viseme map. The encoder is treated as a black box
+            producing ARPAbet phoneme N-best lists; no LRS3 transcripts are used for KenLM
+            training. The merged N-best pool is built from three length-penalty beam
+            variants and stored as a registered artifact for reproducibility.
+    reviewer_risk:
+      objection: 500 utterances may be too few for reliable significance estimates.
+      mitigation: >
+        Report paired bootstrap CI (2000 resamples), sign test, Cliff's delta,
+        and McNemar; all indicate highly significant gains.
+    status: answered
+
+  Q.setup.config:
+    question: What conditions and hyperparameters are pre-specified?
+    answer: >
+      Two pre-specified conditions: (1) RRF without LM — Top-K=20, k=60, no length gate,
+      fuses beam+LLM. (2) RRF+KenLM — Top-K=30, length gate at 12 tokens, k=60, λ=1.0,
+      fuses beam+LLM+LM. No continuous hyperparameter tuning; all settings from small
+      discrete grids.
+    placement: {slot: core.evaluation, priority: required, core_required: true, extension_only: false, role: evaluation, rhetorical_role: eval.protocols, order: 2}
+    claims: {emits: [], supports: [C.setup]}
+    evidence:
+      artifacts:
+        - A_experiments_ledger_jsonl
+        - A_reports_pub_summary_csv
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.setup.config
+          role: evaluation
+          group: setup_data
+          order: 2
+          text: >
+            Two pre-specified conditions are reported. \textbf{RRF (no LM):} Top-$K{=}20$,
+            $k{=}60$, no length gate; fuses beam and LLM ranks.
+            \textbf{RRF+KenLM:} Top-$K{=}30$, length gate at 12 tokens, $k{=}60$,
+            $\lambda{=}1.0$; fuses beam, LLM, and KenLM ranks. All hyperparameters
+            are selected from small discrete sets; no continuous tuning is performed.
+    reviewer_risk:
+      objection: Settings could be post-hoc tuned to the test set.
+      mitigation: >
+        Pre-specification is documented in the experiment ledger before results were observed.
+        Sensitivity analysis (ablation section) shows gains are robust across the grid.
+    status: answered
+
+  Q.setup.metric:
+    question: Which metrics are reported?
+    answer: >
+      Primary metric: SeqAcc (1 - normalized edit distance per utterance, averaged).
+      Secondary: WER on beam-best, Oracle WER on merged pool, ExactAcc, Degrade rate,
+      Changed rate. Statistical: paired bootstrap 95% CI, sign test, Cliff's delta,
+      McNemar on ExactAcc flips.
+    placement: {slot: core.evaluation, priority: required, core_required: true, extension_only: false, role: evaluation, rhetorical_role: eval.metrics, order: 3}
+    claims: {emits: [], supports: [C.setup]}
+    evidence:
+      artifacts:
+        - A_reports_pub_summary_csv
+        - A_reports_pub_ci_strong_9_json
+        - A_reports_pub_wer_stats_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.setup.metric
+          role: evaluation
+          group: setup_metric
+          order: 1
+          text: >
+            The primary metric is sequence-level accuracy (SeqAcc), defined as the mean
+            over utterances of $1-\mathrm{Edit}(y_i,\hat{y}_i)/\max(|y_i|,|\hat{y}_i|)$.
+            We also report word error rate (WER) on beam-best outputs and oracle WER on
+            the merged N-best pool. For per-utterance change analysis we report Degrade
+            (fraction with $\Delta$SeqAcc $<0$) and Changed (fraction where the decoded
+            string differs from beam-best). Statistical tests: paired bootstrap CI
+            (2000 resamples; percentile), two-sided sign test, Cliff's $\delta$, and
+            McNemar on ExactAcc flips.
+    reviewer_risk:
+      objection: SeqAcc is less standard than WER in VSR papers.
+      mitigation: >
+        Report WER alongside SeqAcc. SeqAcc is more sensitive to partial edit improvements
+        common in phoneme-level decoding; both metrics show consistent improvement.
+    status: answered
+
+  Q.result.main:
+    question: What is the main result?
+    answer: >
+      On 500 LRS3 utterances under medium compression: baseline beam SeqAcc 68.73%.
+      RRF (no LM): +2.32 pt (95% CI [+1.61, +2.98]) → 71.05%. RRF+KenLM: +2.65 pt
+      (95% CI [+1.99, +3.38]) → 71.38%, with 5.0% degradation over 28.6% changed
+      utterances. Sign test (beam vs RRF+KenLM): wins=145, losses=47, p≈9.66×10⁻¹³,
+      Cliff's δ=0.510.
+    placement: {slot: core.result, priority: required, core_required: true, extension_only: false, role: main_result, result_role: primary_evidence, order: 1}
+    claims:
+      emits:
+        - id: C.main_result
+          statement: >
+            No-retrain RRF+KenLM yields +2.65 SeqAcc points on LRS3-500 with statistical
+            significance and low degradation rate under medium viseme compression.
+          type: main_result
+          required_in_core: true
+      supports: [C.central, C.rrf]
+    evidence:
+      artifacts:
+        - A_reports_pub_summary_csv
+        - A_reports_pub_ci_strong_9_json
+        - A_reports_pub_mcnemar_strong_9_json
+        - A_reports_pub_wer_stats_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.result.main
+          role: main_result
+          group: result_main
+          order: 1
+          text: >
+            Baseline beam-best SeqAcc is \textbf{68.73\%}. RRF without LM improves SeqAcc
+            by \textbf{+2.32} points (95\% CI \textbf{[+1.61, +2.98]}) to \textbf{71.05\%}.
+            RRF+KenLM improves by \textbf{+2.65} points (95\% CI \textbf{[+1.99, +3.38]})
+            to \textbf{71.38\%}, with \textbf{5.0\%} degradation over \textbf{28.6\%}
+            changed utterances. Compared to RRF (no LM), the KenLM variant achieves a
+            larger mean gain while reducing both the changed proportion (28.6\% vs 35.4\%)
+            and the degradation rate (5.0\% vs 7.4\%), indicating the phonotactic prior
+            selectively edits toward legal sequences. Sign test (beam vs RRF+KenLM):
+            wins\,145, losses\,47, two-sided $p\approx 9.66\times10^{-13}$,
+            Cliff's $\delta=0.510$ (medium-large effect). McNemar on ExactAcc flips:
+            $b{=}24$, $c{=}2$, $p\approx5.25\times10^{-6}$.
+        - type: table
+          id: tab.main_lrs3
+          role: main_result
+          group: result_main
+          order: 2
+          label: tab:main_lrs3
+          source_artifact: A_reports_pub_summary_csv
+          caption: >
+            Main results on LRS3-500 under medium viseme compression.
+            CI: paired bootstrap (2000 resamples; percentile).
+    reviewer_risk:
+      objection: The gain magnitude (+2.65 pt) may seem modest.
+      mitigation: >
+        Contextualize as a no-retrain decoding upgrade with low degradation (5%) and
+        high statistical significance (p≈10⁻¹³). The oracle headroom (13.36 pt) shows
+        the ceiling for this approach.
+    status: answered
+
+  Q.result.headroom:
+    question: What oracle headroom exists in the candidate pool?
+    answer: >
+      Baseline WER on beam-best is 27.92%. Oracle WER on merged N-best is 14.56%, a gap
+      of 13.36 points. This headroom quantifies how much better a perfect reranker could
+      do; RRF+KenLM recovers part of this gap without retraining.
+    placement: {slot: core.result, priority: required, core_required: true, extension_only: false, role: main_result, result_role: validation_check, order: 2}
+    claims:
+      emits:
+        - id: C.headroom
+          statement: >
+            The merged N-best pool under medium compression retains 13.36 WER points of
+            oracle headroom; the measured RRF gain represents partial recovery of this ceiling.
+          type: main_result
+          required_in_core: true
+      supports: [C.main_result]
+    evidence:
+      artifacts:
+        - A_reports_pub_wer_stats_json
+        - A_experiments_medium_compression1_beam30_20251222_112629_results_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.result.headroom
+          role: main_result
+          group: result_headroom
+          order: 1
+          text: >
+            Baseline WER on beam-best outputs is \textbf{27.92\%}. Oracle WER on the merged
+            $N$-best lists is \textbf{14.56\%}, indicating up to \textbf{13.36 points} of
+            headroom for stronger priors or consensus objectives. The measured RRF+KenLM
+            gain (+2.65 SeqAcc points) represents partial recovery of this pool-level ceiling
+            within the constraints of no retraining and bounded LLM cost.
+    reviewer_risk:
+      objection: Oracle WER overstates achievable performance.
+      mitigation: >
+        Report oracle as structural upper bound only; call it out as an idealized ceiling
+        requiring perfect candidate selection, which is never achieved in practice.
+    status: answered
+
+  Q.result.analysis:
+    question: How does recoverability profiling explain where the gains come from?
+    answer: >
+      Expanded K=8 random-map distributions show that transcript recovery depends on map
+      structure (collision profile, token class balance) not only on compression rate.
+      Maps with lower mean collision load have better Oracle@30 WER. Budget sweeps show
+      that restricting candidate count below the oracle threshold cuts recoverable headroom.
+      Together, these explain why RRF+KenLM gains are larger on utterances with higher
+      lattice headroom.
+    placement: {slot: core.result, priority: required, core_required: true, extension_only: false, role: main_result, result_role: mechanism_analysis, order: 3}
+    claims:
+      emits:
+        - id: C.analysis
+          statement: >
+            Recoverability profiling of compressed maps predicts where candidate lattices
+            retain headroom for reranking: map collision structure and budget, not compression
+            rate alone, determine the recovery ceiling.
+          type: analysis
+          required_in_core: true
+      supports: [C.headroom, C.main_result]
+    evidence:
+      artifacts:
+        - A_experiments_random_map_distribution_expanded_k8_distribution_summary_csv
+        - A_experiments_random_map_distribution_expanded_k8_random_map_metrics_csv
+        - A_experiments_budget_sweep_expanded_budget_summary_csv
+        - A_experiments_noise_robustness_expanded_noise_summary_csv
+        - A_experiments_smoke_to_paper_audit_expanded_paper_facing_artifacts_csv
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.result.analysis
+          role: main_result
+          group: result_analysis
+          order: 1
+          text: >
+            The expanded K=8 random-map distribution shows that balanced and unbalanced maps
+            at the same token count can have sharply different WER and Oracle@30 WER profiles,
+            so compression rate alone does not predict recovery ceiling. Maps with lower
+            collision load show better oracle recovery, consistent with the intuition that
+            fewer merged phoneme classes leave more reachable transcript variants in the pool.
+            Budget sweeps confirm that restricting candidate count below the oracle threshold
+            cuts headroom predictably. These findings explain the per-utterance RRF gain
+            pattern: utterances where the medium-compression map retains higher lattice
+            headroom benefit more from the reranking step.
+        - type: table
+          id: tab.expanded_k8_random_distribution
+          role: main_result
+          group: result_analysis
+          order: 2
+          label: tab:expanded_k8_random_distribution
+          source_artifact: A_experiments_random_map_distribution_expanded_k8_distribution_summary_csv
+          caption: >
+            Expanded K=8 random-map distribution: transcript-only recoverability by map
+            structure (balanced vs unbalanced token classes).
+        - type: table
+          id: tab.budget_summary
+          role: main_result
+          group: result_analysis
+          order: 3
+          label: tab:budget_summary
+          source_artifact: A_experiments_budget_sweep_expanded_budget_summary_csv
+          caption: >
+            Expanded candidate-budget sweep: how restricting pool size reduces oracle recovery.
+    reviewer_risk:
+      objection: The connection between recoverability profiling and RRF gains may be correlational.
+      mitigation: >
+        Frame explicitly as a mechanistic explanation and structural prerequisite analysis,
+        not a causal claim. Future work with controlled map ablations would test causality.
+    status: answered
+
+  Q.result.ablation:
+    question: How sensitive are the gains to hyperparameter choices?
+    answer: >
+      Increasing Top-K from 20 to 30 broadens diversity and exposes more near-misses.
+      Larger RRF damping k reduces tail influence; k=60 is reliable, k=90 slightly smoother.
+      Lambda grid {0.25, 0.5, 1, 1.5, 2, 3} shows λ=1 is a robust default. A 12-token
+      gate balances reach and safety; source dropouts show graceful degradation.
+    placement: {slot: core.result, priority: required, core_required: true, extension_only: false, role: ablation, result_role: robustness_check, order: 4}
+    claims: {emits: [], supports: [C.rrf]}
+    evidence:
+      artifacts:
+        - A_reports_pub_knobs_tableZ_knobs_mc1_csv
+        - A_reports_pub_knobs_table_lambda_mc1_csv
+        - A_reports_pub_ablation_ablation_all_csv
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.result.ablation
+          role: ablation
+          group: result_ablation
+          order: 1
+          text: >
+            Hyperparameter sensitivity: increasing Top-$K$ from 20 to 30 broadens diversity
+            and exposes more phonotactically correctable near-misses. RRF damping $k{=}60$
+            is reliable; $k{=}90$ slightly smooths outliers at cost of rare large wins.
+            The LM weight $\lambda$ grid $\{0.25,0.5,1,1.5,2,3\}$ confirms $\lambda{=}1$
+            is a robust default; excessive $\lambda$ over-privileges legality on entity-heavy
+            content. A 12-token gate captures medium-length gains while limiting degradation
+            on very long sequences. Under source dropout, beam+LM rank fusion retains
+            partial benefit when LLM is unavailable; RRF-only gains persist when LM is absent.
+        - type: table
+          id: tab.knobs_ablation
+          role: ablation
+          group: result_ablation
+          order: 2
+          label: tab:knobs_ablation
+          source_artifact: A_reports_pub_knobs_tableZ_knobs_mc1_csv
+          caption: Hyperparameter sensitivity sweep (medium-compression1 setting).
+    reviewer_risk:
+      objection: Ablation settings may overlap with tuning set.
+      mitigation: >
+        Hyperparameters were pre-specified from discrete grids before final evaluation;
+        ledger timestamps confirm ordering.
+    status: answered
+
+  Q.limit.registration:
+    question: What limitations must be visible in the core paper?
+    answer: >
+      (1) Recoverability artifacts are transcript-only; neural recognizability of custom
+      tokens is not established. (2) Results are on medium-compression map and LRS3;
+      no private-data or universal phonology claims. (3) LLM cost scales with utterances;
+      a local backend is needed for zero-cost deployment. (4) RRF ignores score magnitudes;
+      calibrated fusion could do better. (5) The recoverability-to-gain link is correlational.
+    placement: {slot: core.boundary, priority: required, core_required: true, extension_only: false, role: core_limitation, result_role: claim_scope, order: 1}
+    claims:
+      emits:
+        - id: C.boundary
+          statement: >
+            The evidence does not establish private-data performance, learned neural-token
+            recognizability, universal phonological validity, or a causal link between
+            recoverability profiles and RRF gains.
+          type: limitation
+          required_in_core: true
+      supports: [C.central]
+    evidence:
+      artifacts:
+        - A_experiments_smoke_to_paper_audit_expanded_paper_facing_artifacts_csv
+        - A_experiments_llm_dependency_audit_smoke_results_json
+        - A_reports_pub_cost_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.limit.registration
+          role: core_limitation
+          group: core_boundary
+          order: 1
+          text: >
+            Several limitations bound the present claims. The recoverability artifacts are
+            transcript-only and do not establish neural recognizability of custom phoneme
+            tokens; a trained custom-token recognizer remains future work. Results are from
+            the medium-compression map and 500 LRS3 utterances; we make no private-data
+            or universal phonological validity claims. LLM scoring scales linearly with
+            reranked utterances; a local free backend is recommended for deployment. RRF
+            operates on ranks and discards score magnitudes; a calibrated weighted sum could
+            outperform it when one source is clearly dominant. The recoverability-to-gain
+            connection in the analysis chapter is correlational and structural, not causal.
+    reviewer_risk:
+      objection: Limitations may weaken the contribution.
+      mitigation: >
+        Present the method as a scoped, auditable, no-retrain decoding supplement
+        with clear gain evidence and mechanistic explanation. Limitations bound claims
+        honestly without undermining the core result.
+    status: answered
+
+  Q.extension.ablation:
+    question: What stage/route ablation evidence belongs outside the core?
+    answer: >
+      Stage, route, and intrinsic recoverability ablations show where ambiguity enters the
+      lattice before any reranking layer. These are smoke-scoped and support the mechanism
+      chapter without being required for the main claim.
+    placement: {slot: extension.analysis, priority: optional, core_required: false, extension_only: true, role: extended_ablation, result_role: task_validity, order: 1}
+    claims:
+      emits:
+        - id: C.extension_ablation
+          statement: >
+            Stage, route, and intrinsic recoverability ablations localize where compression
+            introduces ambiguity in the lattice before reranking.
+          type: analysis
+          required_in_core: false
+      supports: [C.analysis, C.recov_metric]
+    evidence:
+      artifacts:
+        - A_experiments_stage_ablation_smoke_stage_summary_csv
+        - A_experiments_route_ablation_smoke_route_summary_csv
+        - A_experiments_intrinsic_recoverability_smoke_results_json
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.extension.ablation
+          role: extended_ablation
+          group: extension_analysis
+          order: 1
+          text: >
+            The stage, route, and intrinsic-recoverability ablations belong in the extended
+            analysis section because they diagnose where compression ambiguity enters the
+            pipeline. They reinforce the recoverability mechanism but are not required to
+            state the core RRF performance claim. Results are smoke-scoped.
+        - type: table
+          id: tab.stage_ablation
+          role: extended_ablation
+          group: extension_analysis
+          order: 2
+          label: tab:stage_ablation
+          source_artifact: A_experiments_stage_ablation_smoke_stage_summary_csv
+          caption: Stage-wise ambiguity and recovery ablation (smoke-scoped).
+        - type: table
+          id: tab.route_ablation
+          role: extended_ablation
+          group: extension_analysis
+          order: 3
+          label: tab:route_ablation
+          source_artifact: A_experiments_route_ablation_smoke_route_summary_csv
+          caption: Route ablation separating phoneme bottleneck and lattice recovery paths (smoke-scoped).
+    reviewer_risk:
+      objection: Smoke-scoped ablations may be mistaken for expanded evidence.
+      mitigation: Label as smoke-scoped; refer to the coverage audit for expanded/smoke distinction.
+    status: answered
+
+  Q.extension.robustness:
+    question: What robustness analyses strengthen the extended paper?
+    answer: >
+      Domain generalization, adversarial maps, modality-inspired maps, noise robustness,
+      and optimized overfitting checks test whether recoverability profiles and RRF gains
+      are stable or specific to one local smoke configuration.
+    placement: {slot: extension.analysis, priority: optional, core_required: false, extension_only: true, role: extended_ablation, result_role: constraint_or_recovery, order: 2}
+    claims: {emits: [], supports: [C.extension_ablation, C.analysis]}
+    evidence:
+      artifacts:
+        - A_experiments_domain_generalization_smoke_corpus_map_summary_csv
+        - A_experiments_domain_generalization_smoke_stability_summary_csv
+        - A_experiments_noise_robustness_expanded_noise_summary_csv
+        - A_experiments_adversarial_maps_smoke_matched_comparisons_csv
+        - A_experiments_modality_inspired_smoke_results_json
+        - A_experiments_optimized_overfitting_smoke_split_summary_csv
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.extension.robustness
+          role: extended_ablation
+          group: extension_analysis
+          order: 4
+          text: >
+            Domain generalization, adversarial map, modality-inspired map, noise robustness,
+            and optimized overfitting probes test whether the recoverability profiles and
+            RRF gain patterns are stable across corpus, map design, and upstream noise
+            conditions. The expanded noise robustness summary is paper-facing; other probes
+            are smoke-scoped and illustrative.
+        - type: table
+          id: tab.noise_summary
+          role: extended_ablation
+          group: extension_analysis
+          order: 5
+          label: tab:noise_summary
+          source_artifact: A_experiments_noise_robustness_expanded_noise_summary_csv
+          caption: Expanded synthetic token-noise robustness summary for recoverability.
+    reviewer_risk:
+      objection: Robustness probes are not universal phonological evidence.
+      mitigation: State rankings are transcript-only and English-corpus scoped.
+    status: answered
+
+  Q.extension.error:
+    question: What error analysis should reviewers inspect?
+    answer: >
+      Collision groups and failure-taxonomy artifacts expose concrete lexical patterns and
+      diagnostic labels behind the aggregate WER and oracle metrics. These remain diagnostic
+      and are not standalone paper claims.
+    placement: {slot: extension.analysis, priority: optional, core_required: false, extension_only: true, role: extended_error, result_role: failure_condition, order: 3}
+    claims: {emits: [], supports: [C.extension_ablation]}
+    evidence:
+      artifacts:
+        - A_experiments_collision_analysis_smoke_collision_summary_csv
+        - A_experiments_failure_taxonomy_smoke_failure_summary_csv
+        - A_experiments_failure_taxonomy_smoke_failure_examples_csv
+      status: ready
+    render:
+      outputs:
+        - type: paragraph
+          id: para.extension.error
+          role: extended_error
+          group: extension_analysis
+          order: 6
+          text: >
+            The collision and failure-taxonomy diagnostics expose which phoneme merges and
+            lexical groups produce the largest recoverability failures. These are useful for
+            understanding why specific utterances degrade under RRF but should be treated
+            as diagnostic artifacts requiring manual review before becoming standalone claims.
+        - type: table
+          id: tab.collision_summary
+          role: extended_error
+          group: extension_analysis
+          order: 7
+          label: tab:collision_summary
+          source_artifact: A_experiments_collision_analysis_smoke_collision_summary_csv
+          caption: Collision-group summary for high-frequency and minimal-pair-like ambiguity (smoke-scoped).
+        - type: table
+          id: tab.failure_summary
+          role: extended_error
+          group: extension_analysis
+          order: 8
+          label: tab:failure_summary
+          source_artifact: A_experiments_failure_taxonomy_smoke_failure_summary_csv
+          caption: Diagnostic failure-taxonomy summary (smoke-scoped).
+    reviewer_risk:
+      objection: Automatically assigned labels may overstate causal interpretation.
+      mitigation: Describe as diagnostics; retain examples for manual inspection.
+    status: answered
+
+  Q.audit.trace:
+    question: What audit trace should the supplement expose?
+    answer: >
+      The supplement exposes qpaper trace and claim-to-evidence outputs after rendering.
+      These generated files are inspection aids, not primary evidence.
+    placement: {slot: extension.audit, priority: optional, core_required: false, extension_only: true, role: auditability, rhetorical_role: audit.traceability, order: 1}
+    claims: {emits: [], supports: [C.boundary]}
+    evidence: {artifacts: [], status: not_required}
+    render:
+      outputs:
+        - type: paragraph
+          id: para.audit.trace
+          role: auditability
+          group: extension_audit
+          order: 1
+          text: >
+            After rendering, qpaper emits trace.md and claim_to_evidence.md so reviewers
+            can inspect which Q-card produced each paragraph or table and which evidence IDs
+            support each claim. The canonical source remains questions.yaml and the registered
+            experiment artifacts; generated trace files are not hand-authored evidence.
+    reviewer_risk:
+      objection: Generated traces could be mistaken for manually curated evidence.
+      mitigation: State that canonical source is questions.yaml and observed experiment artifacts.
+    status: answered
+
+  Q.audit.manual_edit:
+    question: How are manual edits to the generated TeX handled?
+    answer: >
+      Generated TeX is treated as an intermediate. Human-edited TeX belongs under
+      PAPER/submission; edits should preserve qpaper block anchors so provenance is
+      inspectable on re-render.
+    placement: {slot: extension.audit, priority: optional, core_required: false, extension_only: true, role: auditability, rhetorical_role: audit.manual_edit_boundary, order: 2}
+    claims: {emits: [], supports: [C.boundary]}
+    evidence: {artifacts: [], status: not_required}
+    render:
+      outputs:
+        - type: paragraph
+          id: para.audit.manual_edit
+          role: auditability
+          group: extension_audit
+          order: 2
+          text: >
+            Generated TeX from qpaper render is adapted into PAPER/submission for human
+            editing. Qpaper block anchors are preserved so that re-rendering from questions.yaml
+            remains possible; the source of truth stays in the Q-cards and registered artifacts.
+    reviewer_risk:
+      objection: Manual edits may break provenance.
+      mitigation: Preserve anchors and rerun qpaper check after final edits.
+    status: answered

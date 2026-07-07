@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-07-01T17:12:15+09:00",
+  "file": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/writing_loop/iter_002/extracted.txt",
+  "tool_root": "/Users/naokkimu/Desktop/SLT_submission/extras/kimuras_word_distribution",
+  "text_stats": {
+    "chars": 28444,
+    "words": 1621,
+    "sentences": 80,
+    "avg_sentence_len": 20.26,
+    "sentence_len_var": 173.57,
+    "sentence_len_std": 13.17,
+    "long_sentences_over_40": 5
+  },
+  "rules": {
+    "high": [
+      {
+        "rule_id": "AI_SELF_REFERENCE",
+        "severity": "high",
+        "description": "Self-referential assistant language",
+        "suggestion": "Remove self-referential assistant language; describe the method, limitation, or requirement directly.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "AS_CHATGPT",
+        "severity": "high",
+        "description": "Assistant self-positioning using model name",
+        "suggestion": "Remove assistant self-positioning. State the claim or limitation directly without referring to the model as a speaker.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "BLOG_INTRO",
+        "severity": "high",
+        "description": "Blog-like intro framing",
+        "suggestion": "Replace blog framing with paper framing (problem → gap → approach → contributions).",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "CHAT_CLOSING",
+        "severity": "high",
+        "description": "Chatty closing / user-addressing phrases",
+        "suggestion": "Remove conversational closings; end with a concrete statement of contributions or findings.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "HYPE_MARKETING",
+        "severity": "high",
+        "description": "Marketing/hype phrasing",
+        "suggestion": "Replace hype with measurable, falsifiable claims (what improves, by how much, under what setting).",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "PROMPT_ARTIFACTS",
+        "severity": "high",
+        "description": "Conversation-style acknowledgements at paragraph start",
+        "suggestion": "Remove conversational acknowledgements. Start with the claim or the topic sentence.",
+        "count": 0,
+        "examples": []
+      }
+    ],
+    "medium": [
+      {
+        "rule_id": "EM_DASH",
+        "severity": "medium",
+        "description": "Em dash usage (—) can read chatty",
+        "suggestion": "Consider replacing em dashes with periods, commas, or parentheses for a more literal, translation-friendly style.",
+        "count": 1,
+        "examples": [
+          {
+            "match": "—",
+            "context": "anking is null on the pub500 fixed pool with this 500-sentence Enron LM (Table )—a null result specific to this under-resourced corpus, not a general claim about"
+          }
+        ]
+      },
+      {
+        "rule_id": "CLICHE_OPENINGS",
+        "severity": "medium",
+        "description": "Cliché background framing",
+        "suggestion": "Replace clichés with concrete context (what changed, when, and why it matters for this paper).",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "EMPTY_NOTING",
+        "severity": "medium",
+        "description": "Wordy meta-phrases (often deletable)",
+        "suggestion": "Often removable. State the fact directly.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "GENERIC_ADJECTIVES",
+        "severity": "medium",
+        "description": "Generic quality adjectives (often marketing-ish)",
+        "suggestion": "Define what 'robust/scalable' means (failure modes, scale, measurements).",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "METAPHOR_TRAVEL",
+        "severity": "medium",
+        "description": "Metaphor-like verbs (often bloggy)",
+        "suggestion": "Prefer literal verbs: 'analyze', 'evaluate', 'describe', 'define'.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "OVERCLAIMING_ADVERBS",
+        "severity": "medium",
+        "description": "Overconfident adverbs (require evidence)",
+        "suggestion": "Either justify with evidence/definition or remove the adverb.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "VAGUE_INTENSIFIERS",
+        "severity": "medium",
+        "description": "Vague intensifiers/adjectives",
+        "suggestion": "Prefer quantitative or specific descriptors; avoid intensifiers when not supported by evidence.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "VAGUE_SCOPE",
+        "severity": "medium",
+        "description": "Vague scope words",
+        "suggestion": "Prefer specifics (counts, categories, or explicit scope) over vague quantifiers.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "rule_id": "WORDY_IN_ORDER_TO",
+        "severity": "medium",
+        "description": "Wordy phrasing: in order to",
+        "suggestion": "Often removable: replace with 'to'.",
+        "count": 0,
+        "examples": []
+      }
+    ]
+  },
+  "repetition": {
+    "ngram_n": 4,
+    "min_count": 3,
+    "top": [
+      {
+        "ngram": "cached and cold cache",
+        "count": 3
+      },
+      {
+        "ngram": "kenlm matches llm only",
+        "count": 3
+      },
+      {
+        "ngram": "llm only on the",
+        "count": 3
+      },
+      {
+        "ngram": "matches llm only on",
+        "count": 3
+      },
+      {
+        "ngram": "null and rrf kenlm",
+        "count": 3
+      },
+      {
+        "ngram": "only on the anchor",
+        "count": 3
+      },
+      {
+        "ngram": "rrf kenlm matches llm",
+        "count": 3
+      }
+    ]
+  },
+  "kimura": {
+    "score": 65,
+    "grade": "B",
+    "grade_description": "良好 - 小さな改善点あり",
+    "issues": [
+      {
+        "type": "NOMINALIZATION_HIGH",
+        "message": "名詞化が多すぎます (71.1/1000語 > 目標31.5)",
+        "severity": "high",
+        "fix": "-tion/-ment形を動詞形に変換してください"
+      },
+      {
+        "type": "LONG_SENTENCES",
+        "message": "40語以上の長文が 5 個あります",
+        "severity": "high",
+        "fix": "セミコロンや関係節で分割してください"
+      }
+    ],
+    "warnings": [
+      {
+        "type": "AWL_LOW",
+        "message": "学術語彙が不足しています (2.6% < 目標10.9%)",
+        "severity": "low",
+        "fix": "use→utilize, show→demonstrate 等の学術語彙を適度に使用"
+      }
+    ],
+    "metrics": {
+      "sentence_length": 22.5,
+      "flesch_kincaid_grade": 12.2,
+      "flesch_reading_ease": 36.6,
+      "passive_ratio": 0.13,
+      "awl_coverage": 0.0259,
+      "hedge_per_1000": 14.7,
+      "nominalization_per_1000": 71.1
+    },
+    "total_words": 3276,
+    "total_sentences": 173,
+    "careful_words_per_1000": 0.6
+  }
+}

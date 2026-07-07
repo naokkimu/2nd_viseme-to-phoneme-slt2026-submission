@@ -1,0 +1,1100 @@
+{
+  "test_cases": [
+    {
+      "uid": "auto_6b18f36f81000e4b",
+      "source": "UNKNOWN",
+      "reference": "http www investorama com newsletter",
+      "hypotheses": [
+        {
+          "text": "http www investorama back newsletter",
+          "score": -79.91939947841068,
+          "per": 0.3,
+          "cer": 0.11428571428571428,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama got newsletter",
+          "score": -80.05844342244306,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama god newsletter",
+          "score": -80.1428838025358,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama top newsletter",
+          "score": -80.23040824648434,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama bad newsletter",
+          "score": -80.30286683373293,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama caught newsletter",
+          "score": -80.37703874951907,
+          "per": 0.1,
+          "cer": 0.14285714285714285,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama tom newsletter",
+          "score": -80.46540529997488,
+          "per": 0.1,
+          "cer": 0.02857142857142857,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama bought newsletter",
+          "score": -80.48896190710616,
+          "per": 0.2,
+          "cer": 0.14285714285714285,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama bag newsletter",
+          "score": -80.54649832159652,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama bob newsletter",
+          "score": -80.5562563544304,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama mad newsletter",
+          "score": -80.56131991602726,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama bomb newsletter",
+          "score": -80.57732845756196,
+          "per": 0.1,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama calm newsletter",
+          "score": -80.5829626329553,
+          "per": 0.0,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama pat newsletter",
+          "score": -80.5829626329553,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama damn newsletter",
+          "score": -80.60088506469324,
+          "per": 0.2,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama pot newsletter",
+          "score": -80.62759134321814,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama cap newsletter",
+          "score": -80.63486487205232,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama pack newsletter",
+          "score": -80.65025708027954,
+          "per": 0.3,
+          "cer": 0.11428571428571428,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama cat newsletter",
+          "score": -80.66693340206736,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama palm newsletter",
+          "score": -80.67582375458153,
+          "per": 0.1,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama doc newsletter",
+          "score": -80.69488579054239,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama bat newsletter",
+          "score": -80.71595789367396,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama cobb newsletter",
+          "score": -80.71595789367396,
+          "per": 0.1,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama tap newsletter",
+          "score": -80.71595789367396,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama gap newsletter",
+          "score": -80.72738957644194,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama cop newsletter",
+          "score": -80.75242220503274,
+          "per": 0.1,
+          "cer": 0.02857142857142857,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama dad newsletter",
+          "score": -80.75242220503274,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama dot newsletter",
+          "score": -80.78104237376088,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama map newsletter",
+          "score": -80.78104237376088,
+          "per": 0.3,
+          "cer": 0.08571428571428572,
+          "wer": 0.2
+        },
+        {
+          "text": "http www investorama cab newsletter",
+          "score": -80.79705091529559,
+          "per": 0.2,
+          "cer": 0.05714285714285714,
+          "wer": 0.2
+        }
+      ]
+    },
+    {
+      "uid": "auto_9dcef7b546af78fd",
+      "source": "UNKNOWN",
+      "reference": "please forward any questions or comments to the attached to enron in house",
+      "hypotheses": [
+        {
+          "text": "press forward any questions are patents to the attached to enron in choice",
+          "score": -207.68947987023682,
+          "per": 0.19607843137254902,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron an essay",
+          "score": -208.11945382728305,
+          "per": 0.23529411764705882,
+          "cer": 0.20270270270270271,
+          "wer": 0.38461538461538464
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in house",
+          "score": -210.29999873198972,
+          "per": 0.1568627450980392,
+          "cer": 0.12162162162162163,
+          "wer": 0.23076923076923078
+        },
+        {
+          "text": "trees forward any questions are patents to the attached to enron in choice",
+          "score": -210.46875353148397,
+          "per": 0.17647058823529413,
+          "cer": 0.17567567567567569,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions a patents to the attached to enron in choice",
+          "score": -210.50608917304822,
+          "per": 0.21568627450980393,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron on house",
+          "score": -210.5304456066,
+          "per": 0.17647058823529413,
+          "cer": 0.13513513513513514,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to for attached to enron in choice",
+          "score": -210.53585029912924,
+          "per": 0.2549019607843137,
+          "cer": 0.20270270270270271,
+          "wer": 0.38461538461538464
+        },
+        {
+          "text": "plus forward any questions are patents to the attached to enron in choice",
+          "score": -210.536444411049,
+          "per": 0.17647058823529413,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are comments to the attached to enron in choice",
+          "score": -210.53953269122934,
+          "per": 0.11764705882352941,
+          "cer": 0.10810810810810811,
+          "wer": 0.23076923076923078
+        },
+        {
+          "text": "dress forward any questions are patents to the attached to enron in choice",
+          "score": -210.55083911097404,
+          "per": 0.21568627450980393,
+          "cer": 0.17567567567567569,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "please forward any questions are patents to the attached to enron in choice",
+          "score": -210.5663507578432,
+          "per": 0.13725490196078433,
+          "cer": 0.12162162162162163,
+          "wer": 0.23076923076923078
+        },
+        {
+          "text": "cross forward any questions are patents to the attached to enron in choice",
+          "score": -210.59031099780572,
+          "per": 0.21568627450980393,
+          "cer": 0.1891891891891892,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "brush forward any questions are patents to the attached to enron in choice",
+          "score": -210.63493970806854,
+          "per": 0.21568627450980393,
+          "cer": 0.1891891891891892,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron an house",
+          "score": -210.648270140689,
+          "per": 0.17647058823529413,
+          "cer": 0.13513513513513514,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "blues forward any questions are patents to the attached to enron in choice",
+          "score": -210.77356914418056,
+          "per": 0.17647058823529413,
+          "cer": 0.17567567567567569,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in chose",
+          "score": -210.85417835294209,
+          "per": 0.21568627450980393,
+          "cer": 0.14864864864864866,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron on choice",
+          "score": -210.86133124633875,
+          "per": 0.21568627450980393,
+          "cer": 0.17567567567567569,
+          "wer": 0.38461538461538464
+        },
+        {
+          "text": "trees forward any questions are patents to the attached to enron an essay",
+          "score": -210.89872748853014,
+          "per": 0.21568627450980393,
+          "cer": 0.21621621621621623,
+          "wer": 0.38461538461538464
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in arise",
+          "score": -210.90992103343592,
+          "per": 0.21568627450980393,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in joyce",
+          "score": -210.96745744792628,
+          "per": 0.19607843137254902,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron an choice",
+          "score": -210.97915578042773,
+          "per": 0.21568627450980393,
+          "cer": 0.17567567567567569,
+          "wer": 0.38461538461538464
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in essay",
+          "score": -210.98747413963764,
+          "per": 0.21568627450980393,
+          "cer": 0.1891891891891892,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in arose",
+          "score": -210.9982875838917,
+          "per": 0.21568627450980393,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in chase",
+          "score": -210.9982875838917,
+          "per": 0.19607843137254902,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron on chose",
+          "score": -211.0846252275524,
+          "per": 0.23529411764705882,
+          "cer": 0.16216216216216217,
+          "wer": 0.38461538461538464
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in hose",
+          "score": -211.1369170200037,
+          "per": 0.19607843137254902,
+          "cer": 0.13513513513513514,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in how's",
+          "score": -211.1369170200037,
+          "per": 0.17647058823529413,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron on arise",
+          "score": -211.1403679080462,
+          "per": 0.23529411764705882,
+          "cer": 0.17567567567567569,
+          "wer": 0.38461538461538464
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in haze",
+          "score": -211.1871799056599,
+          "per": 0.19607843137254902,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        },
+        {
+          "text": "press forward any questions are patents to the attached to enron in joys",
+          "score": -211.1871799056599,
+          "per": 0.21568627450980393,
+          "cer": 0.16216216216216217,
+          "wer": 0.3076923076923077
+        }
+      ]
+    },
+    {
+      "uid": "auto_8730cb453ca94277",
+      "source": "UNKNOWN",
+      "reference": "massey said that agency's investigation of overcharges for january also",
+      "hypotheses": [
+        {
+          "text": "posse said that agencies investigation of overcharges the january also",
+          "score": -161.41364938240773,
+          "per": 0.09090909090909091,
+          "cer": 0.11267605633802817,
+          "wer": 0.3
+        },
+        {
+          "text": "pasha said that agencies investigation of overcharges the january also",
+          "score": -161.67350597923377,
+          "per": 0.12727272727272726,
+          "cer": 0.1267605633802817,
+          "wer": 0.3
+        },
+        {
+          "text": "bassi said that agencies investigation of overcharges the january also",
+          "score": -161.8932284369674,
+          "per": 0.07272727272727272,
+          "cer": 0.11267605633802817,
+          "wer": 0.3
+        },
+        {
+          "text": "gasser said that agencies investigation of overcharges the january also",
+          "score": -161.8932284369674,
+          "per": 0.09090909090909091,
+          "cer": 0.09859154929577464,
+          "wer": 0.3
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges for january also",
+          "score": -162.0211830640764,
+          "per": 0.03636363636363636,
+          "cer": 0.07042253521126761,
+          "wer": 0.2
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges the january allies",
+          "score": -162.1283056882803,
+          "per": 0.14545454545454545,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges the january allows",
+          "score": -162.21965736877945,
+          "per": 0.14545454545454545,
+          "cer": 0.15492957746478872,
+          "wer": 0.4
+        },
+        {
+          "text": "pasha said that agencies investigation of overcharges for january also",
+          "score": -162.28103966090245,
+          "per": 0.07272727272727272,
+          "cer": 0.08450704225352113,
+          "wer": 0.2
+        },
+        {
+          "text": "posse some that agencies investigation of overcharges the january also",
+          "score": -162.3683024826267,
+          "per": 0.12727272727272726,
+          "cer": 0.15492957746478872,
+          "wer": 0.4
+        },
+        {
+          "text": "pasha said that agencies investigation of overcharges the january allies",
+          "score": -162.38816228510638,
+          "per": 0.18181818181818182,
+          "cer": 0.18309859154929578,
+          "wer": 0.4
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges the january arrows",
+          "score": -162.45019327076713,
+          "per": 0.16363636363636364,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "pasha said that agencies investigation of overcharges the january allows",
+          "score": -162.47951396560552,
+          "per": 0.18181818181818182,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "bassi said that agencies investigation of overcharges for january also",
+          "score": -162.50076211863606,
+          "per": 0.01818181818181818,
+          "cer": 0.07042253521126761,
+          "wer": 0.2
+        },
+        {
+          "text": "gasser said that agencies investigation of overcharges for january also",
+          "score": -162.50076211863606,
+          "per": 0.03636363636363636,
+          "cer": 0.056338028169014086,
+          "wer": 0.2
+        },
+        {
+          "text": "posse seem that agencies investigation of overcharges the january also",
+          "score": -162.5830113019689,
+          "per": 0.12727272727272726,
+          "cer": 0.15492957746478872,
+          "wer": 0.4
+        },
+        {
+          "text": "bassi said that agencies investigation of overcharges the january allies",
+          "score": -162.60788474283999,
+          "per": 0.12727272727272726,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "gasser said that agencies investigation of overcharges the january allies",
+          "score": -162.60788474283999,
+          "per": 0.14545454545454545,
+          "cer": 0.15492957746478872,
+          "wer": 0.4
+        },
+        {
+          "text": "pasha some that agencies investigation of overcharges the january also",
+          "score": -162.62815907945276,
+          "per": 0.16363636363636364,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "bassi said that agencies investigation of overcharges the january allows",
+          "score": -162.69923642333913,
+          "per": 0.12727272727272726,
+          "cer": 0.15492957746478872,
+          "wer": 0.4
+        },
+        {
+          "text": "gasser said that agencies investigation of overcharges the january allows",
+          "score": -162.69923642333913,
+          "per": 0.14545454545454545,
+          "cer": 0.14084507042253522,
+          "wer": 0.4
+        },
+        {
+          "text": "pasha said that agencies investigation of overcharges the january arrows",
+          "score": -162.71004986759317,
+          "per": 0.2,
+          "cer": 0.18309859154929578,
+          "wer": 0.4
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges for january allies",
+          "score": -162.73583936994896,
+          "per": 0.09090909090909091,
+          "cer": 0.1267605633802817,
+          "wer": 0.3
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges the january eloise",
+          "score": -162.80854516461272,
+          "per": 0.14545454545454545,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges the january erase",
+          "score": -162.80854516461272,
+          "per": 0.16363636363636364,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges the january orso",
+          "score": -162.80854516461272,
+          "per": 0.10909090909090909,
+          "cer": 0.14084507042253522,
+          "wer": 0.4
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges for january allows",
+          "score": -162.8271910504481,
+          "per": 0.09090909090909091,
+          "cer": 0.11267605633802817,
+          "wer": 0.3
+        },
+        {
+          "text": "bassi said that agencies investigation of overcharges the january arrows",
+          "score": -162.9297723253268,
+          "per": 0.14545454545454545,
+          "cer": 0.16901408450704225,
+          "wer": 0.4
+        },
+        {
+          "text": "gasser said that agencies investigation of overcharges the january arrows",
+          "score": -162.9297723253268,
+          "per": 0.16363636363636364,
+          "cer": 0.15492957746478872,
+          "wer": 0.4
+        },
+        {
+          "text": "pasha said that agencies investigation of overcharges for january allies",
+          "score": -162.99569596677503,
+          "per": 0.12727272727272726,
+          "cer": 0.14084507042253522,
+          "wer": 0.3
+        },
+        {
+          "text": "posse said that agencies investigation of overcharges for january arrows",
+          "score": -163.0577269524358,
+          "per": 0.10909090909090909,
+          "cer": 0.1267605633802817,
+          "wer": 0.3
+        }
+      ]
+    },
+    {
+      "uid": "auto_cadc84351f29e22d",
+      "source": "UNKNOWN",
+      "reference": "all japanese power companies are looking abroad because the",
+      "hypotheses": [
+        {
+          "text": "or japanese power companies are written acute because the",
+          "score": -126.03972313700807,
+          "per": 0.2564102564102564,
+          "cer": 0.2542372881355932,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are looking acute because the",
+          "score": -126.0833984039855,
+          "per": 0.1282051282051282,
+          "cer": 0.13559322033898305,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are human acute because the",
+          "score": -126.1819121623749,
+          "per": 0.28205128205128205,
+          "cer": 0.23728813559322035,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are working acute because the",
+          "score": -126.19690537725761,
+          "per": 0.1794871794871795,
+          "cer": 0.1694915254237288,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are written acute because for",
+          "score": -132.36479632115015,
+          "per": 0.3333333333333333,
+          "cer": 0.3050847457627119,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "or japanese power companies are looking acute because for",
+          "score": -132.40847158812758,
+          "per": 0.20512820512820512,
+          "cer": 0.1864406779661017,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are human acute because for",
+          "score": -132.50698534651698,
+          "per": 0.358974358974359,
+          "cer": 0.288135593220339,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "or japanese power companies are working acute because for",
+          "score": -132.5219785613997,
+          "per": 0.2564102564102564,
+          "cer": 0.22033898305084745,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "or japanese power companies are written agreed because the",
+          "score": -133.19751029135546,
+          "per": 0.20512820512820512,
+          "cer": 0.22033898305084745,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are looking agreed because the",
+          "score": -133.24118555833292,
+          "per": 0.07692307692307693,
+          "cer": 0.1016949152542373,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are written abroad because the",
+          "score": -133.2900349957451,
+          "per": 0.15384615384615385,
+          "cer": 0.1694915254237288,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are written edward because the",
+          "score": -133.31506762433588,
+          "per": 0.2564102564102564,
+          "cer": 0.2542372881355932,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are looking abroad because the",
+          "score": -133.33371026272255,
+          "per": 0.02564102564102564,
+          "cer": 0.05084745762711865,
+          "wer": 0.1111111111111111
+        },
+        {
+          "text": "or japanese power companies are human agreed because the",
+          "score": -133.33969931672232,
+          "per": 0.23076923076923078,
+          "cer": 0.2033898305084746,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are working agreed because the",
+          "score": -133.354692531605,
+          "per": 0.1282051282051282,
+          "cer": 0.13559322033898305,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are looking edward because the",
+          "score": -133.35874289131334,
+          "per": 0.1282051282051282,
+          "cer": 0.13559322033898305,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are written upward because the",
+          "score": -133.4172327490891,
+          "per": 0.23076923076923078,
+          "cer": 0.2542372881355932,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are human abroad because the",
+          "score": -133.43222402111192,
+          "per": 0.1794871794871795,
+          "cer": 0.15254237288135594,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are working abroad because the",
+          "score": -133.44721723599463,
+          "per": 0.07692307692307693,
+          "cer": 0.0847457627118644,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are human edward because the",
+          "score": -133.45725664970274,
+          "per": 0.28205128205128205,
+          "cer": 0.23728813559322035,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are looking upward because the",
+          "score": -133.46090801606653,
+          "per": 0.10256410256410256,
+          "cer": 0.13559322033898305,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are working edward because the",
+          "score": -133.47224986458542,
+          "per": 0.1794871794871795,
+          "cer": 0.1694915254237288,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are reading agreed because the",
+          "score": -133.49003605332481,
+          "per": 0.15384615384615385,
+          "cer": 0.1694915254237288,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are human upward because the",
+          "score": -133.55942177445593,
+          "per": 0.2564102564102564,
+          "cer": 0.23728813559322035,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are working upward because the",
+          "score": -133.57441498933863,
+          "per": 0.15384615384615385,
+          "cer": 0.1694915254237288,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are reading abroad because the",
+          "score": -133.58256075771442,
+          "per": 0.10256410256410256,
+          "cer": 0.11864406779661017,
+          "wer": 0.2222222222222222
+        },
+        {
+          "text": "or japanese power companies are written awkward because the",
+          "score": -133.59682106773027,
+          "per": 0.2564102564102564,
+          "cer": 0.23728813559322035,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are reading edward because the",
+          "score": -133.60759338630524,
+          "per": 0.20512820512820512,
+          "cer": 0.2033898305084746,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are women agreed because the",
+          "score": -133.63313227385567,
+          "per": 0.20512820512820512,
+          "cer": 0.1864406779661017,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "or japanese power companies are looking awkward because the",
+          "score": -133.64049633470773,
+          "per": 0.1282051282051282,
+          "cer": 0.11864406779661017,
+          "wer": 0.2222222222222222
+        }
+      ]
+    },
+    {
+      "uid": "auto_8e127ad195cb63e5",
+      "source": "UNKNOWN",
+      "reference": "02 24 2000 11 25 am",
+      "hypotheses": [
+        {
+          "text": "02 24 2000 11 25 at",
+          "score": -94.63991643980495,
+          "per": 0.5,
+          "cer": 0.05263157894736842,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 said",
+          "score": -94.8414655860943,
+          "per": 1.5,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 some",
+          "score": -94.87991833180988,
+          "per": 1.0,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 should",
+          "score": -94.99991320273514,
+          "per": 1.5,
+          "cer": 0.3157894736842105,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 set",
+          "score": -95.15253435656851,
+          "per": 1.5,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 am",
+          "score": -95.26409552310653,
+          "per": 0.0,
+          "cer": 0.0,
+          "wer": 0.0
+        },
+        {
+          "text": "02 24 2000 11 25 seem",
+          "score": -95.27096315062272,
+          "per": 1.0,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 add",
+          "score": -95.46224018843793,
+          "per": 0.5,
+          "cer": 0.10526315789473684,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 ship",
+          "score": -95.47393942977425,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 seek",
+          "score": -95.51088625041412,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 she'd",
+          "score": -95.51380601029834,
+          "per": 1.5,
+          "cer": 0.2631578947368421,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 sit",
+          "score": -95.51676902745538,
+          "per": 1.5,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 shook",
+          "score": -95.54909729776665,
+          "per": 1.5,
+          "cer": 0.2631578947368421,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 sought",
+          "score": -95.55624091428707,
+          "per": 1.5,
+          "cer": 0.3157894736842105,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 seat",
+          "score": -95.55991074202072,
+          "per": 1.5,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 sick",
+          "score": -95.5713424247887,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 suit",
+          "score": -95.58346734915199,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 shut",
+          "score": -95.59197927203576,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 sheet",
+          "score": -95.5963750533795,
+          "per": 1.5,
+          "cer": 0.2631578947368421,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 sum",
+          "score": -95.5963750533795,
+          "per": 1.0,
+          "cer": 0.10526315789473684,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 odd",
+          "score": -95.60086962454992,
+          "per": 1.0,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 seed",
+          "score": -95.61499313799271,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 shirt",
+          "score": -95.6985401781327,
+          "per": 1.5,
+          "cer": 0.2631578947368421,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 shoot",
+          "score": -95.6985401781327,
+          "per": 1.5,
+          "cer": 0.2631578947368421,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 sheep",
+          "score": -95.73060870814774,
+          "per": 1.5,
+          "cer": 0.2631578947368421,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 aged",
+          "score": -95.77963319975433,
+          "per": 1.5,
+          "cer": 0.15789473684210525,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 soup",
+          "score": -95.80318980688561,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 ad",
+          "score": -95.86072622137597,
+          "per": 0.5,
+          "cer": 0.05263157894736842,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 shed",
+          "score": -95.87812849677388,
+          "per": 1.5,
+          "cer": 0.21052631578947367,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "02 24 2000 11 25 seam",
+          "score": -95.91826263586631,
+          "per": 1.0,
+          "cer": 0.10526315789473684,
+          "wer": 0.16666666666666666
+        }
+      ]
+    }
+  ],
+  "average_metrics": {
+    "per": 0.26867955573837926,
+    "cer": 0.13919855997377323,
+    "wer": 0.26153846153846155
+  },
+  "oracle_metrics": {
+    "per": 0.032293980529274645,
+    "cer": 0.04877300449513389,
+    "wer": 0.14837606837606837
+  },
+  "confusion_matrix": null
+}

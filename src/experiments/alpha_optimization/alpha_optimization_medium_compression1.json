@@ -1,0 +1,2570 @@
+{
+  "alpha_results": {
+    "0.1": {
+      "avg_improvement": 3.704545454545454,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -37.510610583908715,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -14.494899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where limits are granted to a business unit for a basket of",
+            "score": -20.205408028068533,
+            "match_ratio": 100.0
+          },
+          "improvement": 7.142857142857139
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -17.848065319927375,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -9.156977526905262,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -6.116828942343758,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -17.76605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -171.9259144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in stride",
+            "score": -13.8657302958542,
+            "match_ratio": 60.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical flows to take 18 394 732 074",
+            "score": -18.26874426660684,
+            "match_ratio": 90.9090909090909
+          },
+          "improvement": 9.09090909090908
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -11.361356194152178,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -9.194949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -38.96192798496044,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -15.300897491475888,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer across its approval of eaf into the electricity declaration",
+            "score": -15.542529697990565,
+            "match_ratio": 90.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -14.803860946243704,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -15.080781269835088,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -4.564597792818637,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "caught to report on anything away of which he is aware",
+            "score": -12.601660986812416,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past shaving",
+            "score": -22.238421622193247,
+            "match_ratio": 50.0
+          },
+          "improvement": -7.142857142857139
+        }
+      ]
+    },
+    "0.2": {
+      "avg_improvement": 3.347402597402597,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -75.22122116781743,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -29.18979913719195,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -40.94212893281393,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -35.89613063985475,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -18.513955053810523,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -12.900324551354181,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -35.732101003877844,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -344.0518289237622,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in stride",
+            "score": -28.4814605917084,
+            "match_ratio": 60.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical flows to take 18 394 732 074",
+            "score": -37.137488533213684,
+            "match_ratio": 90.9090909090909
+          },
+          "improvement": 9.09090909090908
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -22.922712388304355,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -18.589898572643573,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -78.92385596992088,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -31.046239427396223,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer across its approval of eaf into the electricity declaration",
+            "score": -32.08505939598113,
+            "match_ratio": 90.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -29.807721892487407,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -30.361562539670174,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -9.795862252303941,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -25.534295750606095,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past shaving",
+            "score": -44.87684324438649,
+            "match_ratio": 50.0
+          },
+          "improvement": -7.142857142857139
+        }
+      ]
+    },
+    "0.3": {
+      "avg_improvement": 3.347402597402597,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -112.93183175172615,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -43.884698705787926,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -61.64046612649362,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -53.944195959782114,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -27.87093258071578,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -19.683820160364604,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -53.69815150581675,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -516.1777433856432,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in stride",
+            "score": -43.097190887562604,
+            "match_ratio": 60.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical flows to take 18 394 732 074",
+            "score": -56.006232799820516,
+            "match_ratio": 90.9090909090909
+          },
+          "improvement": 9.09090909090908
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -34.48406858245653,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -27.98484785896536,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -118.8857839548813,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -46.79158136331655,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer across its approval of eaf into the electricity declaration",
+            "score": -48.62758909397169,
+            "match_ratio": 90.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -44.811582838731105,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -45.642343809505256,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -15.027126711789244,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -38.426443625909144,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past shaving",
+            "score": -67.51526486657973,
+            "match_ratio": 50.0
+          },
+          "improvement": -7.142857142857139
+        }
+      ]
+    },
+    "0.4": {
+      "avg_improvement": 2.847402597402597,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -150.64244233563485,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -58.579598274383905,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -82.33880332017333,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -71.9922612797095,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -37.22791010762105,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -26.46731576937503,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -71.66420200775568,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -688.3036578475244,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in stride",
+            "score": -57.7129211834168,
+            "match_ratio": 60.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical flows to take 18 394 732 074",
+            "score": -74.87497706642736,
+            "match_ratio": 90.9090909090909
+          },
+          "improvement": 9.09090909090908
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -46.04542477660871,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -37.37979714528715,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -158.84771193984176,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -62.53692329923689,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -64.89685747807616,
+            "match_ratio": 80.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -59.81544378497482,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -60.92312507934035,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -20.25839117127455,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -51.31859150121219,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past shaving",
+            "score": -90.15368648877299,
+            "match_ratio": 50.0
+          },
+          "improvement": -7.142857142857139
+        }
+      ]
+    },
+    "0.5": {
+      "avg_improvement": 2.75,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -188.3530529195436,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -73.27449784297988,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -103.037140513853,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -90.04032659963687,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -46.584887634526304,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -33.25081137838545,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -89.6302525096946,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -860.4295723094054,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in stride",
+            "score": -72.328651479271,
+            "match_ratio": 60.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -93.65516645944408,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -57.60678097076088,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -46.77474643160893,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -198.80963992480218,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -78.28226523515721,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -81.12107184759519,
+            "match_ratio": 80.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -74.81930473121852,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -76.20390634917544,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -25.489655630759852,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -64.21073937651524,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -112.76683181411668,
+            "match_ratio": 57.14285714285714
+          },
+          "improvement": 0.0
+        }
+      ]
+    },
+    "0.6": {
+      "avg_improvement": 2.75,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -226.0636635034523,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -87.96939741157586,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -123.7354777075327,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -108.08839191956423,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -55.941865161431565,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -40.03430698739587,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -107.59630301163351,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1032.5554867712865,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in stride",
+            "score": -86.94438177512521,
+            "match_ratio": 60.0
+          },
+          "improvement": 10.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -112.38619975133288,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -69.16813716491306,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -56.16969571793072,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -238.7715679097626,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -94.02760717107755,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -97.34528621711422,
+            "match_ratio": 80.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -89.82316567746221,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -91.48468761901051,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -30.720920090245155,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -77.10288725181829,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -135.36019817694,
+            "match_ratio": 57.14285714285714
+          },
+          "improvement": 0.0
+        }
+      ]
+    },
+    "0.7": {
+      "avg_improvement": 2.25,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -263.774274087361,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -102.66429698017183,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -144.4338149012124,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -126.1364572394916,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -65.29884268833682,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -46.817802596406295,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -125.56235351357242,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1204.6814012331677,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -101.51020670931773,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -131.1172330432217,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -80.72949335906523,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -65.5646450042525,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -278.73349589472303,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -109.77294910699787,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -113.56950058663325,
+            "match_ratio": 80.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -104.82702662370592,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -106.7654688888456,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -35.952184549730454,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -89.99503512712133,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -157.95356453976333,
+            "match_ratio": 57.14285714285714
+          },
+          "improvement": 0.0
+        }
+      ]
+    },
+    "0.8": {
+      "avg_improvement": 2.25,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -301.4848846712697,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -117.3591965487678,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -165.1321520948921,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -144.184522559419,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -74.65582021524209,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -53.601298205416725,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -143.52840401551137,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1376.8073156950488,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -116.01166481064884,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -149.84826633511054,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -92.29084955321741,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -74.95959429057429,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -318.6954238796835,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -125.51829104291822,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -129.79371495615231,
+            "match_ratio": 80.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -119.83088756994962,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -122.04625015868069,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -41.183449009215764,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -102.88718300242438,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -180.5469309025867,
+            "match_ratio": 57.14285714285714
+          },
+          "improvement": 0.0
+        }
+      ]
+    },
+    "0.9": {
+      "avg_improvement": 2.25,
+      "results": [
+        {
+          "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "beam_search": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -376.90610583908716,
+            "match_ratio": 65.21739130434783
+          },
+          "llm_reranking": {
+            "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+            "score": -339.19549525517846,
+            "match_ratio": 65.21739130434783
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "rating drops below investment grade according to company filings",
+          "beam_search": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -146.74899568595976,
+            "match_ratio": 44.44444444444444
+          },
+          "llm_reranking": {
+            "best_match": "writing blocks course investment great according to company failings",
+            "score": -132.05409611736377,
+            "match_ratio": 44.44444444444444
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "those instances where limits are granted to a business unit for a basket of",
+          "beam_search": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -206.52882648225147,
+            "match_ratio": 92.85714285714286
+          },
+          "llm_reranking": {
+            "best_match": "those instances where records are granted to a business unit for a basket of",
+            "score": -185.8304892885718,
+            "match_ratio": 92.85714285714286
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "beam_search": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -180.28065319927373,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+            "score": -162.23258787934634,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "375 rene periard gatineau p quebec",
+          "beam_search": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -93.36977526905261,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "375 once periard gatineau be treated",
+            "score": -84.01279774214736,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "variances detected in load schedule",
+          "beam_search": {
+            "best_match": "fulgencio detected in rhode schedule",
+            "score": -67.16828942343757,
+            "match_ratio": 60.0
+          },
+          "llm_reranking": {
+            "best_match": "variances detected in rhode schedule",
+            "score": -60.38479381442715,
+            "match_ratio": 80.0
+          },
+          "improvement": 20.0
+        },
+        {
+          "original": "challenging is begging a better word each of you to pledge a certain",
+          "beam_search": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -179.4605050193892,
+            "match_ratio": 53.84615384615385
+          },
+          "llm_reranking": {
+            "best_match": "challenging is putting a better what he of law to korea or certain",
+            "score": -161.49445451745027,
+            "match_ratio": 53.84615384615385
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+          "beam_search": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1721.059144618811,
+            "match_ratio": 62.65060240963856
+          },
+          "llm_reranking": {
+            "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+            "score": -1548.93323015693,
+            "match_ratio": 62.65060240963856
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "money managers are taking the grim profit tidings in stride",
+          "beam_search": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -145.01458101331104,
+            "match_ratio": 50.0
+          },
+          "llm_reranking": {
+            "best_match": "many managers are taking the group traffic guidance in straight",
+            "score": -130.51312291197993,
+            "match_ratio": 50.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "notional revenue from physical flows to date 18 394 732 074",
+          "beam_search": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -187.31033291888815,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "notional revenue from physical allies to make 18 394 732 074",
+            "score": -168.57929962699933,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "assistant tirana albania 6 98 9 98",
+          "beam_search": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -115.41356194152176,
+            "match_ratio": 85.71428571428571
+          },
+          "llm_reranking": {
+            "best_match": "assistant tijuana albania 6 98 9 98",
+            "score": -103.8522057473696,
+            "match_ratio": 85.71428571428571
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "to phil demoes corp enron enron",
+          "beam_search": {
+            "best_match": "to their demoes called enron enron",
+            "score": -93.74949286321787,
+            "match_ratio": 66.66666666666666
+          },
+          "llm_reranking": {
+            "best_match": "to their demoes called enron enron",
+            "score": -84.35454357689609,
+            "match_ratio": 66.66666666666666
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+          "beam_search": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -398.61927984960437,
+            "match_ratio": 80.95238095238095
+          },
+          "llm_reranking": {
+            "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+            "score": -358.65735186464394,
+            "match_ratio": 80.95238095238095
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "of conservation as well as the need to create new sources of energy",
+          "beam_search": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -157.00897491475888,
+            "match_ratio": 100.0
+          },
+          "llm_reranking": {
+            "best_match": "of conservation as well as the need to create new sources of energy",
+            "score": -141.26363297883856,
+            "match_ratio": 100.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "transfer across its approval of eaf under the electricity declaration",
+          "beam_search": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -162.24214369519038,
+            "match_ratio": 80.0
+          },
+          "llm_reranking": {
+            "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+            "score": -146.01792932567133,
+            "match_ratio": 80.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "subject utilities electric deregulation as power prices rise businesses",
+          "beam_search": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -149.83860946243703,
+            "match_ratio": 88.88888888888889
+          },
+          "llm_reranking": {
+            "best_match": "subject utilities electric deregulation as power prices rose businesses",
+            "score": -134.83474851619332,
+            "match_ratio": 88.88888888888889
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "window to industry financial and risk management tools available from",
+          "beam_search": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -152.60781269835087,
+            "match_ratio": 70.0
+          },
+          "llm_reranking": {
+            "best_match": "wants to industry financial and used management course available from",
+            "score": -137.32703142851577,
+            "match_ratio": 70.0
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "independent energy producers association",
+          "beam_search": {
+            "best_match": "independent energy produces association",
+            "score": -51.58490159827613,
+            "match_ratio": 75.0
+          },
+          "llm_reranking": {
+            "best_match": "independent energy producers association",
+            "score": -46.414713468701066,
+            "match_ratio": 100.0
+          },
+          "improvement": 25.0
+        },
+        {
+          "original": "matt to report on anything else of which he is aware",
+          "beam_search": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -128.67147875303047,
+            "match_ratio": 81.81818181818183
+          },
+          "llm_reranking": {
+            "best_match": "back to report on anything away of which he is aware",
+            "score": -115.77933087772742,
+            "match_ratio": 81.81818181818183
+          },
+          "improvement": 0.0
+        },
+        {
+          "original": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+          "beam_search": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -225.73366362823336,
+            "match_ratio": 57.14285714285714
+          },
+          "llm_reranking": {
+            "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+            "score": -203.14029726541003,
+            "match_ratio": 57.14285714285714
+          },
+          "improvement": 0.0
+        }
+      ]
+    }
+  },
+  "test_sentences_count": 20
+}

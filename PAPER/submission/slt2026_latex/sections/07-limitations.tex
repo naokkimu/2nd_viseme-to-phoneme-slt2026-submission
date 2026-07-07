@@ -1,0 +1,56 @@
+\needspace{11\baselineskip}
+\section{Limitations}
+\label{sec:limits}
+
+\subsection{Limitations and Threats to Validity}
+
+\paragraph{Scope and deployment.}
+Reviewers may expect end-to-end lipreading accuracy or user-facing deployment evidence.
+We isolate stored-pool decoding with a fixed visual encoder (Sections~\ref{sec:setup}--\ref{sec:results}) and report latency accounting only (Table~\ref{tab:deploy}).
+Residual uncertainty: real-time usability, privacy policies, and user-perceived accuracy remain untested.
+
+\paragraph{Speaker and session generalization.}
+pub500 clip IDs lack speaker metadata, so clip-ID five-fold checks (Table~\ref{tab:cv5}) test repeatability, not speaker-held-out transfer.
+Section~\ref{sec:review_evidence} reports fold means only as a stability probe.
+Residual uncertainty: gains may not transfer across speakers or recording sessions without relinked LRS3 speaker partitions.
+
+\paragraph{Hyperparameter selection.}
+Headline $K$, gate, and $\lambda$ values were chosen from pre-run knob sweeps on the same pub500 pool (Table~\ref{tab:ablation_sensitivity}).
+This controls flip rate but does not provide a fully held-out selection split.
+Residual uncertainty: reported operating points may be optimistic relative to a fresh evaluation split.
+
+\paragraph{Modern VSR baselines.}
+Claims do not benchmark full lipreading pipelines against contemporary end-to-end VSR systems.
+Table~\ref{tab:vsr_context} lists published WER rows for orientation only; WER and SeqAcc are not commensurable.
+Residual uncertainty: absolute performance relative to state-of-the-art VSR remains unknown under matched budgets.
+
+\paragraph{KenLM phonotactic prior.}
+KenLM-only rescoring is null on pub500 with the 500-sentence Enron LM used here (Table~\ref{tab:component_isolation}).
+That null is corpus-specific and should not be read as a general claim about phonotactic LMs.
+Residual uncertainty: stronger or in-domain LMs might change the RRF+KenLM vs LLM-only comparison.
+
+\paragraph{LLM scoring and privacy.}
+LLM naturalness scoring uses a proprietary API on phoneme strings (Section~\ref{sec:method}).
+Prompt and model ablations on an 80-utterance subset (Table~\ref{tab:prompt_ablation}) bound sensitivity but not provider drift.
+Residual uncertainty: privacy-critical deployments require local open-weight rerankers not evaluated here.
+
+\paragraph{Latency and cost.}
+Cached stored-pool reranking adds negligible latency; uncached LLM API calls dominate wall time (Table~\ref{tab:deploy}).
+Our cold-cache bound combines a 40-clip probe with an 80-clip uncached subset (Section~\ref{sec:review_evidence}), not a full cold pub500 run.
+Residual uncertainty: provider pricing, cache miss rate, and beam width jointly determine operational cost.
+
+\paragraph{Recoverability vs.\ reranking causality.}
+Transcript-only Oracle@$N$ and budget-sweep tables (Section~\ref{sec:recov}; Tables~\ref{tab:recov_k8}, \ref{tab:budget}) characterize structural headroom independently of recognizer quality.
+Budget-sweep rows use single synthetic transcripts per setting and do not establish causal links to measured SeqAcc gains.
+Residual uncertainty: collision profiles predict where reranking \emph{could} help, not where it \emph{will} help on live decode.
+
+\paragraph{Map cross-map evaluation.}
+Map-generalization rows (Table~\ref{tab:map_gen_full}) reuse pre-built stored pools; identical anchor/\MapStrongNine{} entries indicate overlapping pools rather than independent visual re-decoding.
+RRF ignores score magnitudes; calibrated fusion can outperform RRF on flip rate at similar SeqAcc (Table~\ref{tab:component_isolation}).
+Residual uncertainty: recognizer-generated pool collisions and open-vocabulary maps remain future work.
+
+Supplementary material includes an anonymized zip
+(\texttt{put\_this\_zip\_to\_your\_agent\_or\_llm\_chat.zip}; upload the entire archive to a
+coding agent or LLM session) mapping headline results to split definitions and tabulated
+artifacts for assisted verification; the main text remains self-contained if the supplement
+is not consulted.

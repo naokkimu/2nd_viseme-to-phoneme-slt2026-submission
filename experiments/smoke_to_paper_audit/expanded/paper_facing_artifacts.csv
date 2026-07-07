@@ -1,0 +1,7 @@
+exists,guardrail,paper_use_status,row_count,run_scale,source_artifact
+True,Do not promote smoke-only rows as final paper quantitative evidence.,eligible_for_smoke_claims_only,5,smoke,experiments/recoverability_landscape/smoke/results.json
+True,Do not promote smoke-only rows as final paper quantitative evidence.,eligible_for_smoke_claims_only,6,smoke,experiments/random_map_distribution/smoke/results.json
+True,Do not promote smoke-only rows as final paper quantitative evidence.,expanded_evidence,6,expanded,experiments/random_map_distribution/expanded/k8/results.json
+True,Do not promote smoke-only rows as final paper quantitative evidence.,expanded_evidence,50,expanded,experiments/budget_sweep/expanded/results.json
+True,Do not promote smoke-only rows as final paper quantitative evidence.,expanded_evidence,40,expanded,experiments/noise_robustness/expanded/results.json
+True,Do not promote smoke-only rows as final paper quantitative evidence.,eligible_for_smoke_claims_only,0,smoke,experiments/pareto_frontier/smoke/results.json

@@ -1,0 +1,34 @@
+iteration: 10
+edits:
+  - issue_id: I010-METHOD-RECOV-EVIDENCE
+    action: add_existing_evidence
+    status: fixed
+    target_file: PAPER/submission/slt2026_latex/sections/05-recoverability.tex
+    evidence:
+      - PAPER/submission/slt2026_latex/supplement/evidence/random_map_k8_distribution_summary.csv
+      - PAPER/submission/slt2026_latex/supplement/evidence/budget_sweep_expanded_summary.csv
+  - issue_id: I010-WRITE-K-NOTATION
+    action: edit_text
+    status: fixed
+    target_files:
+      - PAPER/submission/slt2026_latex/sections/02-method.tex
+      - PAPER/submission/slt2026_latex/sections/03-experiments.tex
+      - PAPER/submission/slt2026_latex/sections/05-recoverability.tex
+      - PAPER/submission/slt2026_latex/sections/06-ablations.tex
+  - issue_id: I010-WRITE-KENLM-INTERPRETATION
+    action: edit_text
+    status: fixed
+    target_files:
+      - PAPER/submission/slt2026_latex/sections/00-abstract.tex
+      - PAPER/submission/slt2026_latex/sections/01-introduction.tex
+      - PAPER/submission/slt2026_latex/sections/06-ablations.tex
+  - issue_id: I010-SYSTEM-CACHE-REGIMES
+    action: edit_text
+    status: fixed
+    target_file: PAPER/submission/slt2026_latex/sections/03-experiments.tex
+  - issue_id: I010-AUDIT-SOURCE-PATHS
+    action: edit_text
+    status: fixed
+    target_files:
+      - PAPER/submission/slt2026_latex/sections/04-results.tex
+      - PAPER/submission/slt2026_latex/sections/06-ablations.tex

@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "map_id": "lexical_adversarial_k8",
+    "family": "lexical_adversarial",
+    "target_k": 8,
+    "n_tokens": 8,
+    "objective": "maximize frequency-weighted lexical collision plus signature entropy on smoke train subset",
+    "objective_value": 194.0160124310035,
+    "split": "train-smoke"
+  },
+  "consonants": {
+    "weird_01": [
+      "AA",
+      "AH",
+      "AO",
+      "AY",
+      "B",
+      "D",
+      "DH",
+      "EH",
+      "EY",
+      "F",
+      "IH",
+      "IY",
+      "K",
+      "L",
+      "M",
+      "N",
+      "NG",
+      "OW",
+      "OY",
+      "P",
+      "R",
+      "S",
+      "SH",
+      "T",
+      "TH",
+      "UH",
+      "UW",
+      "V",
+      "W",
+      "Y",
+      "Z",
+      "ZH"
+    ],
+    "weird_04": [
+      "CH"
+    ],
+    "weird_06": [
+      "G"
+    ],
+    "weird_07": [
+      "HH"
+    ],
+    "weird_08": [
+      "JH"
+    ]
+  },
+  "vowels": {
+    "weird_02": [
+      "AE"
+    ],
+    "weird_03": [
+      "AW"
+    ],
+    "weird_05": [
+      "ER"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "uid": "line_0000",
+    "mapping": "lexical_adversarial_k8",
+    "K": 8,
+    "failure_type": "oracle_loss",
+    "reference": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+    "selected_hyp": "think i have a 0 1 sounded different when one of the people i think that the city and 2 16 01 and",
+    "WER": 0.6086956521739131,
+    "CER": 0.57,
+    "Oracle@30_WER": 0.6086956521739131,
+    "Oracle@100_WER": 0.6086956521739131,
+    "candidate_count": 100
+  },
+  {
+    "uid": "line_0001",
+    "mapping": "lexical_adversarial_k8",
+    "K": 8,
+    "failure_type": "oracle_loss",
+    "reference": "rating drops below investment grade according to company filings",
+    "selected_hyp": "local level from president great extent the united nations",
+    "WER": 1.0,
+    "CER": 0.6875,
+    "Oracle@30_WER": 1.0,
+    "Oracle@100_WER": 1.0,
+    "candidate_count": 100
+  },
+  {
+    "uid": "line_0002",
+    "mapping": "lexical_adversarial_k8",
+    "K": 8,
+    "failure_type": "oracle_loss",
+    "reference": "those instances where limits are granted to a business unit for a basket of",
+    "selected_hyp": "was completed and during the grandson of a special reason for a family of",
+    "WER": 0.7142857142857143,
+    "CER": 0.64,
+    "Oracle@30_WER": 0.7142857142857143,
+    "Oracle@100_WER": 0.7142857142857143,
+    "candidate_count": 100
+  },
+  {
+    "uid": "line_0000",
+    "mapping": "lexical_adversarial_k9",
+    "K": 9,
+    "failure_type": "oracle_loss",
+    "reference": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+    "selected_hyp": "think i have a 0 1 sounded different when one of the people i think that the city and 2 16 01 and",
+    "WER": 0.6086956521739131,
+    "CER": 0.57,
+    "Oracle@30_WER": 0.6086956521739131,
+    "Oracle@100_WER": 0.6086956521739131,
+    "candidate_count": 100
+  },
+  {
+    "uid": "line_0001",
+    "mapping": "lexical_adversarial_k9",
+    "K": 9,
+    "failure_type": "oracle_loss",
+    "reference": "rating drops below investment grade according to company filings",
+    "selected_hyp": "taken before being increasingly great extent the difference between",
+    "WER": 1.0,
+    "CER": 0.75,
+    "Oracle@30_WER": 0.8888888888888888,
+    "Oracle@100_WER": 0.8888888888888888,
+    "candidate_count": 100
+  },
+  {
+    "uid": "line_0002",
+    "mapping": "lexical_adversarial_k9",
+    "K": 9,
+    "failure_type": "oracle_loss",
+    "reference": "those instances where limits are granted to a business unit for a basket of",
+    "selected_hyp": "was completed and during the grandson of a special reason for a family of",
+    "WER": 0.7142857142857143,
+    "CER": 0.64,
+    "Oracle@30_WER": 0.7142857142857143,
+    "Oracle@100_WER": 0.7142857142857143,
+    "candidate_count": 100
+  }
+]

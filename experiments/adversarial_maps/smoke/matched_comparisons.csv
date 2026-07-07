@@ -1,0 +1,6 @@
+K,adversarial,control,control_family,WER_delta_adv_minus_control,Oracle@30_delta_adv_minus_control,Oracle@100_delta_adv_minus_control,candidate_count_delta_adv_minus_control
+8,lexical_adversarial_k8,lexicon_optimized_weird_k8,lexicon_optimized_weird,0.22337244076374518,0.2854842420059812,0.2999769956291697,0.0
+8,lexical_adversarial_k8,random_balanced_k8_seed7,random_balanced,0.6422820335863815,0.7598343685300208,0.7743271221532092,0.0
+8,lexical_adversarial_k8,random_unbalanced_k8_seed7,random_unbalanced,0.5234644582470671,0.5617667356797793,0.5988037727168163,0.0
+9,lexical_adversarial_k9,medium_compression1,designed_compressed,0.42040487692661616,0.5102369450195537,0.5102369450195537,0.0
+9,lexical_adversarial_k9,strong_9,designed_compressed,0.42040487692661616,0.5102369450195537,0.5102369450195537,0.0

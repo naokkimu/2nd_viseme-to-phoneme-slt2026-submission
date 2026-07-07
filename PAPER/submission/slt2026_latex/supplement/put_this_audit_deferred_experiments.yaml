@@ -1,0 +1,8 @@
+# Experiments explicitly NOT included in this submission.
+# Populate from paper/review_loop/deferred_issues.yaml or manual curation.
+
+deferred: []
+
+notes:
+  - "Deferred items are limitations, not hidden results."
+  - "Design supplement for initial review; rebuttal may not cite it (venue-dependent)."

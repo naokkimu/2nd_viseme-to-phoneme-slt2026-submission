@@ -1,0 +1,53 @@
+{
+  "item_name": "Phoneme-target VSR and WFST or lexicon decoding",
+  "bibliographic_identity": {
+    "short_name": "Phoneme-target and lexicon-constrained visual decoding",
+    "representative_sources": [
+      "Large-Scale Visual Speech Recognition",
+      "CTC",
+      "ASR CTC decoder documentation"
+    ]
+  },
+  "task_and_units": "This object covers systems that use phonemes or lexicon-constrained word decoding as an intermediate path from visual evidence to text.",
+  "method_or_decoder": "The central pattern is to combine acoustic or visual model scores with a lexicon and language model, often through WFST composition or a CTC decoder with lexicon constraints.",
+  "language_model_or_prior": "The prior is usually a word n-gram, character LM, or lexicon plus grammar graph. It constrains implausible output sequences before or during search rather than applying a post-hoc semantic edit.",
+  "dataset_and_metrics": "Large visual speech systems use in-the-wild video datasets and WER. Documentation examples often use LibriSpeech or ASR corpora but the decoder principle transfers to VSR.",
+  "reported_results": "Phoneme and lexicon-constrained decoding is a standard way to make a weak or ambiguous frame-level recognizer produce word sequences. It provides the closest classical analogue to this project's phonotactic KenLM component.",
+  "retraining_required": "A WFST or lexicon decoder can often be attached without retraining the encoder, but integrating it as the primary first-pass decoder can require engineering changes and matched tokenization.",
+  "cost_latency_reporting": "WFST and lexicon decoding can be efficient, but graph size, vocabulary, and beam width affect latency and memory. This project uses a lighter post-hoc rank fusion rather than full WFST first-pass integration.",
+  "relation_to_project_claims": "This literature supports the claim that language and lexicon constraints are legitimate decoding priors. It also sets a stronger future-work baseline: first-pass WFST or lexicon decoding may recover more than a post-hoc reranker.",
+  "limitations_or_risks": "A paper should not imply that post-hoc RRF+KenLM is equivalent to full WFST decoding. The comparison is methodological motivation, not a direct replacement.",
+  "citation_use": "Method motivation and future-work comparator.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1807.05162",
+      "title": "Large-Scale Visual Speech Recognition",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.1807.05162",
+      "authors": ["Brendan Shillingford", "Yannis Assael", "Matthew W. Hoffman", "Thomas Paine", "Cian Hughes"],
+      "year": 2018,
+      "venue": "arXiv"
+    },
+    {
+      "url": "https://doi.org/10.1145/1143844.1143891",
+      "title": "Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1145/1143844.1143891",
+      "authors": ["Alex Graves", "Santiago Fernandez", "Faustino Gomez", "Juergen Schmidhuber"],
+      "year": 2006,
+      "venue": "ICML"
+    },
+    {
+      "url": "https://docs.pytorch.org/audio/main/tutorials/asr_inference_with_ctc_decoder_tutorial.html",
+      "title": "ASR inference with CTC decoder tutorial",
+      "retrieved_at": "2026-06-27",
+      "source_type": "documentation",
+      "authors": ["PyTorch Audio Team"],
+      "year": 2022,
+      "venue": "PyTorch documentation"
+    }
+  ],
+  "uncertain": []
+}

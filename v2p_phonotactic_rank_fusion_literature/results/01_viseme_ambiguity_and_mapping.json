@@ -1,0 +1,53 @@
+{
+  "item_name": "Viseme ambiguity and phoneme-to-viseme mappings",
+  "bibliographic_identity": {
+    "short_name": "Viseme ambiguity and mapping taxonomies",
+    "representative_sources": [
+      "Bear et al. 2017",
+      "Chung and Zisserman 2017"
+    ]
+  },
+  "task_and_units": "This object concerns the many-to-one relation between spoken phonemes and visually distinguishable mouth shapes. It frames visemes as lossy visual units and phonemes as the hidden linguistic units that a decoder must recover.",
+  "method_or_decoder": "The literature mostly compares or defines mapping tables rather than proposing a decoder. The key methodological issue is that different phoneme-to-viseme groupings produce different ambiguity structures and therefore different recoverability profiles.",
+  "language_model_or_prior": "Mapping papers typically do not solve ambiguity with a language model. They motivate the need for lexical, phonotactic, or semantic priors after visual compression has merged multiple phonemes into the same visual class.",
+  "dataset_and_metrics": "Bear et al. analyze mapping quality and variability across English phoneme-to-viseme schemes. VSR benchmark papers such as Chung and Zisserman use sentence-level lipreading datasets and WER-like metrics, but generally do not isolate phoneme recoverability under fixed compression.",
+  "reported_results": "The stable takeaway is qualitative but central: viseme mappings are not unique, and some mappings preserve more recoverable structure than others. Exact numeric performance is mapping-, dataset-, and recognizer-dependent.",
+  "retraining_required": "Not applicable for mapping taxonomies. A fixed map can be used without retraining, but learned visual recognizers may be trained against particular output units.",
+  "cost_latency_reporting": "The mapping literature rarely reports decoding cost. The cost consequence is indirect: stronger compression reduces output classes but can increase downstream ambiguity and candidate search burden.",
+  "relation_to_project_claims": "This is the background basis for the project's claim that strong viseme compression creates a decoding bottleneck. It supports the paper's emphasis on recoverability, oracle headroom, and conservative no-retrain reranking rather than only encoder accuracy.",
+  "limitations_or_risks": "Do not imply that a single canonical viseme map exists. The project should state the exact map used and avoid universal phonological claims from one English transcript setup.",
+  "citation_use": "Background and motivation for viseme ambiguity.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.specom.2017.07.001",
+      "title": "Phoneme-to-viseme mappings: The good, the bad, and the ugly",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1016/j.specom.2017.07.001",
+      "authors": ["Helen L. Bear", "Richard Harvey"],
+      "year": 2017,
+      "venue": "Speech Communication"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Chung_Lip_Reading_Sentences_CVPR_2017_paper.html",
+      "title": "Lip Reading Sentences in the Wild",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1109/CVPR.2017.367",
+      "authors": ["Joon Son Chung", "Andrew Zisserman"],
+      "year": 2017,
+      "venue": "CVPR"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.00496",
+      "title": "LRS3-TED: a large-scale dataset for visual speech recognition",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.1809.00496",
+      "authors": ["Triantafyllos Afouras", "Joon Son Chung", "Andrew Zisserman"],
+      "year": 2018,
+      "venue": "arXiv"
+    }
+  ],
+  "uncertain": []
+}

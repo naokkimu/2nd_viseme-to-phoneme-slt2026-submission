@@ -1,0 +1,44 @@
+iteration: 10
+issues:
+  - id: I010-METHOD-RECOV-EVIDENCE
+    source_review: slt_methodology_skeptic_initial
+    severity: major
+    status: fixed
+    action: add_existing_evidence
+    problem: "Recoverability tables lacked supplied evidence artifacts in the review bundle."
+    resolution: "Copied random-map and budget CSVs to supplement/evidence and added captions/ledger entries."
+  - id: I010-WRITE-K-NOTATION
+    source_review: composite_writing_gate_initial
+    severity: major
+    status: fixed
+    action: edit_text
+    problem: "K/k/M notation conflated map token count, candidate budget, and RRF damping."
+    resolution: "Map class count is M, candidate pool size is K, RRF damping is kappa."
+  - id: I010-WRITE-KENLM-INTERPRETATION
+    source_review: composite_writing_gate_initial
+    severity: major
+    status: fixed
+    action: edit_text
+    problem: "KenLM/RRF contribution could be overread despite LLM-only matching RRF+KenLM."
+    resolution: "Abstract, introduction, results, and ablation prose now foreground LLM-driven gain and null KenLM-only."
+  - id: I010-SYSTEM-CACHE-REGIMES
+    source_review: slt_systems_pragmatist_initial
+    severity: major
+    status: fixed
+    action: edit_text
+    problem: "Stored, live cached, and cold-cache/API regimes were not separated enough."
+    resolution: "Deployment paragraph now separates the three operating regimes and states cold-cache call scaling."
+  - id: I010-AUDIT-SOURCE-PATHS
+    source_review: final_slt_fit_advocate
+    severity: minor
+    status: fixed
+    action: edit_text
+    problem: "Component table caption cited reports_pub path instead of supplement evidence path."
+    resolution: "Caption now cites supplement/evidence/compare_medium_compression1.csv."
+  - id: I010-MODERN-VSR-BASELINE
+    source_review: all_venue_reviewers
+    severity: major
+    status: deferred
+    action: defer_experiment
+    problem: "No modern full VSR baseline or encoder retraining comparison."
+    resolution: "Recorded as deferred; manuscript remains scoped to controlled decoding/recoverability."

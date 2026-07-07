@@ -1,0 +1,54 @@
+{
+  "item_name": "LLM and neural language-model n-best rescoring",
+  "bibliographic_identity": {
+    "short_name": "Neural and LLM rescoring for ASR n-best lists",
+    "representative_sources": [
+      "Deep AVSR shallow fusion",
+      "Conformer AVSR",
+      "ProGRes"
+    ]
+  },
+  "task_and_units": "This object covers rescoring of candidate transcripts or token sequences with neural language models or instruction-tuned LLMs.",
+  "method_or_decoder": "The common pattern is two-pass decoding: a first-pass decoder generates an n-best list, then a stronger language model, neural scorer, or LLM selects or reorders candidates.",
+  "language_model_or_prior": "The prior ranges from RNN and Transformer LMs to prompted generative LLMs. The project uses a deterministic LLM plausibility score and then converts scores to within-utterance ranks for RRF.",
+  "dataset_and_metrics": "Most sources report ASR or AVSR WER. The project's SeqAcc and degradation-rate reporting should be explained as task-specific diagnostics rather than a replacement for WER.",
+  "reported_results": "Neural and LLM rescoring can improve recognition, especially when the correct or better hypothesis already appears in the candidate set. The literature also shows that rescoring is bounded by oracle quality and candidate diversity.",
+  "retraining_required": "Prompted LLM rescoring may not require training, but it can require paid or hosted inference. Neural LM rescoring may require model training or domain adaptation.",
+  "cost_latency_reporting": "LLM rescoring adds per-utterance inference cost and latency. This is why the project reports token counts and supports length gates and candidate budgets.",
+  "relation_to_project_claims": "This literature justifies using an LLM as one weak signal but warns against relying on it alone. RRF+KenLM should be framed as conservative fusion that limits calibration and hallucination risks.",
+  "limitations_or_risks": "LLMs can over-regularize names, codes, or structured strings, and may produce confident but unsupported preferences. Entity freezing and fallback behavior should remain visible in the method.",
+  "citation_use": "Method motivation and limitation for LLM plausibility scoring.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2409.00217",
+      "title": "ProGRes: Prompted Generative Rescoring on ASR n-Best",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.2409.00217",
+      "authors": ["Ada Defne Tur", "Adel Moumen", "Mirco Ravanelli"],
+      "year": 2024,
+      "venue": "arXiv"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.02108",
+      "title": "Deep Audio-Visual Speech Recognition",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.1809.02108",
+      "authors": ["Triantafyllos Afouras", "Joon Son Chung", "Andrew Zisserman"],
+      "year": 2018,
+      "venue": "arXiv"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.06657",
+      "title": "End-to-End Audio-Visual Speech Recognition with Conformers",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.2102.06657",
+      "authors": ["Pingchuan Ma", "Stavros Petridis", "Maja Pantic"],
+      "year": 2021,
+      "venue": "ICASSP"
+    }
+  ],
+  "uncertain": []
+}

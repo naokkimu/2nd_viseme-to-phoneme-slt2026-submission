@@ -1,0 +1,39 @@
+{
+  "corpus_id": "harvard_ieee_sentence_smoke",
+  "domain": "phonetically_balanced_speech_test_sentences",
+  "provenance": "Small manually curated smoke subset from the standard Harvard/IEEE phonetically balanced sentence lists used in speech intelligibility testing.",
+  "filtering_rules": [
+    "Keep plain English sentence text only.",
+    "Remove punctuation only during evaluation normalization.",
+    "Use a fixed prefix subset for deterministic smoke runs.",
+    "Do not treat this as a train/dev/test split or as LRS3 evidence."
+  ],
+  "license_note": "Included as a small public speech-test text subset for transcript-only recoverability smoke evaluation.",
+  "test_cases": [
+    {
+      "uid": "harvard_0001",
+      "source": "harvard_ieee_sentence_smoke",
+      "text": "The birch canoe slid on the smooth planks"
+    },
+    {
+      "uid": "harvard_0002",
+      "source": "harvard_ieee_sentence_smoke",
+      "text": "Glue the sheet to the dark blue background"
+    },
+    {
+      "uid": "harvard_0003",
+      "source": "harvard_ieee_sentence_smoke",
+      "text": "It is easy to tell the depth of a well"
+    },
+    {
+      "uid": "harvard_0004",
+      "source": "harvard_ieee_sentence_smoke",
+      "text": "These days a chicken leg is a rare dish"
+    },
+    {
+      "uid": "harvard_0005",
+      "source": "harvard_ieee_sentence_smoke",
+      "text": "Rice is often served in round bowls"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-07-02T07:41:25+00:00",
+  "venue": "IEEE SLT 2026",
+  "title": "Stored-Pool LLM Reranking and Recoverability Analysis for Compressed Viseme-to-Phoneme Decoding",
+  "pack_dir": "/Volumes/lysd26/SLT_submission/stored-pool-llm-reranking-v2p-slt2026",
+  "files": {
+    "main_pdf": {
+      "path": "Stored-Pool LLM Reranking and.pdf",
+      "size_bytes": 258216,
+      "sha256": "6044eaac9cb1b64bc58658105415390b446af7440165d01258a93df8707f0b23"
+    },
+    "supplementary_material": {
+      "path": "put_this_zip_to_your_agent_or_llm_chat.zip",
+      "size_bytes": 77403,
+      "sha256": "9a8ddd8b57b333319351f42cc7b4323f425712d19de733192669b964de24172b"
+    },
+    "openreview_packet": {
+      "path": "openreview_packet.md",
+      "size_bytes": 2502,
+      "sha256": "6d4a79b4ed7033ffa6fa05f3162fd1fa8909f50a122267495dbf5dfe4968edd8"
+    }
+  },
+  "openreview_upload": {
+    "pdf_field": "Stored-Pool LLM Reranking and.pdf",
+    "supplementary_material_field": "put_this_zip_to_your_agent_or_llm_chat.zip"
+  }
+}

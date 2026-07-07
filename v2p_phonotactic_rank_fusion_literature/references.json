@@ -1,0 +1,646 @@
+{
+  "generated_at": "2026-06-27",
+  "scope": "papers",
+  "total_entries": 14,
+  "entries": [
+    {
+      "citekey": "afouras2018deep",
+      "bibtex_type": "article",
+      "title": "Deep Audio-Visual Speech Recognition",
+      "year": 2018,
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.1809.02108",
+      "url": "https://arxiv.org/abs/1809.02108",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "family": "Afouras",
+          "given": "Triantafyllos"
+        },
+        {
+          "family": "Chung",
+          "given": "Joon Son"
+        },
+        {
+          "family": "Senior",
+          "given": "Andrew"
+        },
+        {
+          "family": "Vinyals",
+          "given": "Oriol"
+        },
+        {
+          "family": "Zisserman",
+          "given": "Andrew"
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "02_vsr_avsr_encoder_baselines.json",
+        "04_ctc_lexicon_kenlm_shallow_fusion.json",
+        "05_llm_neural_lm_nbest_rescoring.json",
+        "09_dataset_generalization_lrs3_reporting.json"
+      ]
+    },
+    {
+      "citekey": "afouras2018lrs3",
+      "bibtex_type": "misc",
+      "title": "LRS3-TED: a large-scale dataset for visual speech recognition",
+      "year": 2018,
+      "venue": null,
+      "doi": "10.48550/arxiv.1809.00496",
+      "url": "https://arxiv.org/abs/1809.00496",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "family": "Afouras",
+          "given": "Triantafyllos"
+        },
+        {
+          "family": "Chung",
+          "given": "Joon Son"
+        },
+        {
+          "family": "Zisserman",
+          "given": "Andrew"
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "01_viseme_ambiguity_and_mapping.json",
+        "09_dataset_generalization_lrs3_reporting.json"
+      ]
+    },
+    {
+      "citekey": "assael2016lipnet",
+      "bibtex_type": "misc",
+      "title": "LipNet: End-to-End Sentence-level Lipreading",
+      "year": 2016,
+      "venue": null,
+      "doi": "10.48550/arxiv.1611.01599",
+      "url": "https://arxiv.org/abs/1611.01599",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "family": "Assael",
+          "given": "Yannis M."
+        },
+        {
+          "family": "Shillingford",
+          "given": "Brendan"
+        },
+        {
+          "family": "Whiteson",
+          "given": "Shimon"
+        },
+        {
+          "family": "de Freitas",
+          "given": "Nando"
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "02_vsr_avsr_encoder_baselines.json"
+      ]
+    },
+    {
+      "citekey": "bear2017phoneme",
+      "bibtex_type": "misc",
+      "title": "Phoneme-to-viseme mappings: the good, the bad, and the ugly",
+      "year": 2017,
+      "venue": "Speech Communication",
+      "doi": "10.1016/j.specom.2017.07.001",
+      "url": "https://doi.org/10.1016/j.specom.2017.07.001",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "given": "Helen L",
+          "family": "Bear",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Richard",
+          "family": "Harvey",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "01_viseme_ambiguity_and_mapping.json",
+        "08_compressed_token_recoverability_tradeoffs.json"
+      ]
+    },
+    {
+      "citekey": "chung2017lip",
+      "bibtex_type": "misc",
+      "title": "Lip Reading Sentences in the Wild",
+      "year": 2017,
+      "venue": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "doi": "10.1109/cvpr.2017.367",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Chung_Lip_Reading_Sentences_CVPR_2017_paper.html",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "given": "Joon Son",
+          "family": "Chung",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrew",
+          "family": "Senior",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Oriol",
+          "family": "Vinyals",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrew",
+          "family": "Zisserman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "01_viseme_ambiguity_and_mapping.json",
+        "02_vsr_avsr_encoder_baselines.json"
+      ]
+    },
+    {
+      "citekey": "cormack2009reciprocal",
+      "bibtex_type": "misc",
+      "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+      "year": 2009,
+      "venue": "Proceedings of the 32nd international ACM SIGIR conference on Research and development in information retrieval",
+      "doi": "10.1145/1571941.1572114",
+      "url": "https://doi.org/10.1145/1571941.1572114",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "given": "Gordon V.",
+          "family": "Cormack",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "University of Waterloo, Waterloo, ON, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Charles L A",
+          "family": "Clarke",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Waterloo, Waterloo, ON, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stefan",
+          "family": "Buettcher",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Google, Mountain View, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "06_rank_and_system_combination.json",
+        "08_compressed_token_recoverability_tradeoffs.json"
+      ]
+    },
+    {
+      "citekey": "goel2000minimum",
+      "bibtex_type": "misc",
+      "title": "Minimum Bayes-risk automatic speech recognition",
+      "year": 2000,
+      "venue": "Computer Speech &amp; Language",
+      "doi": "10.1006/csla.2000.0138",
+      "url": "https://doi.org/10.1006/csla.2000.0138",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "given": "Vaibhava",
+          "family": "Goel",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "William J",
+          "family": "Byrne",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "06_rank_and_system_combination.json"
+      ]
+    },
+    {
+      "citekey": "graves2006connectionist",
+      "bibtex_type": "misc",
+      "title": "Connectionist temporal classification",
+      "year": 2006,
+      "venue": "Proceedings of the 23rd international conference on Machine learning  - ICML '06",
+      "doi": "10.1145/1143844.1143891",
+      "url": "https://doi.org/10.1145/1143844.1143891",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "given": "Alex",
+          "family": "Graves",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Santiago",
+          "family": "Fernández",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Faustino",
+          "family": "Gomez",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jürgen",
+          "family": "Schmidhuber",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "03_phoneme_target_vsr_wfst_lexicon.json",
+        "04_ctc_lexicon_kenlm_shallow_fusion.json",
+        "07_candidate_diversification_oracle_headroom.json"
+      ]
+    },
+    {
+      "citekey": "jonathan1997a",
+      "bibtex_type": "misc",
+      "title": "A post-processing system to yield reduced word error rates: Recognizer Output Voting Error Reduction (ROVER)",
+      "year": 1997,
+      "venue": "ASRU",
+      "doi": null,
+      "url": "https://ieeexplore.ieee.org/document/659110",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        "Jonathan G. Fiscus"
+      ],
+      "verified": null,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "06_rank_and_system_combination.json"
+      ]
+    },
+    {
+      "citekey": "kenneth2011kenlm",
+      "bibtex_type": "misc",
+      "title": "KenLM: Faster and Smaller Language Model Queries",
+      "year": 2011,
+      "venue": "WMT",
+      "doi": null,
+      "url": "https://aclanthology.org/W11-2123/",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        "Kenneth Heafield"
+      ],
+      "verified": null,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "04_ctc_lexicon_kenlm_shallow_fusion.json",
+        "07_candidate_diversification_oracle_headroom.json",
+        "08_compressed_token_recoverability_tradeoffs.json"
+      ]
+    },
+    {
+      "citekey": "ma2021end",
+      "bibtex_type": "misc",
+      "title": "End-to-end Audio-visual Speech Recognition with Conformers",
+      "year": 2021,
+      "venue": null,
+      "doi": "10.48550/arxiv.2102.06657",
+      "url": "https://arxiv.org/abs/2102.06657",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "family": "Ma",
+          "given": "Pingchuan"
+        },
+        {
+          "family": "Petridis",
+          "given": "Stavros"
+        },
+        {
+          "family": "Pantic",
+          "given": "Maja"
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "02_vsr_avsr_encoder_baselines.json",
+        "05_llm_neural_lm_nbest_rescoring.json",
+        "09_dataset_generalization_lrs3_reporting.json"
+      ]
+    },
+    {
+      "citekey": "shi2022learning",
+      "bibtex_type": "misc",
+      "title": "Learning Audio-Visual Speech Representation by Masked Multimodal Cluster Prediction",
+      "year": 2022,
+      "venue": null,
+      "doi": "10.48550/arxiv.2201.02184",
+      "url": "https://arxiv.org/abs/2201.02184",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "family": "Shi",
+          "given": "Bowen"
+        },
+        {
+          "family": "Hsu",
+          "given": "Wei-Ning"
+        },
+        {
+          "family": "Lakhotia",
+          "given": "Kushal"
+        },
+        {
+          "family": "Mohamed",
+          "given": "Abdelrahman"
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "02_vsr_avsr_encoder_baselines.json",
+        "09_dataset_generalization_lrs3_reporting.json"
+      ]
+    },
+    {
+      "citekey": "shillingford2018large",
+      "bibtex_type": "misc",
+      "title": "Large-Scale Visual Speech Recognition",
+      "year": 2018,
+      "venue": null,
+      "doi": "10.48550/arxiv.1807.05162",
+      "url": "https://arxiv.org/abs/1807.05162",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "family": "Shillingford",
+          "given": "Brendan"
+        },
+        {
+          "family": "Assael",
+          "given": "Yannis"
+        },
+        {
+          "family": "Hoffman",
+          "given": "Matthew W."
+        },
+        {
+          "family": "Paine",
+          "given": "Thomas"
+        },
+        {
+          "family": "Hughes",
+          "given": "Cían"
+        },
+        {
+          "family": "Prabhu",
+          "given": "Utsav"
+        },
+        {
+          "family": "Liao",
+          "given": "Hank"
+        },
+        {
+          "family": "Sak",
+          "given": "Hasim"
+        },
+        {
+          "family": "Rao",
+          "given": "Kanishka"
+        },
+        {
+          "family": "Bennett",
+          "given": "Lorrayne"
+        },
+        {
+          "family": "Mulville",
+          "given": "Marie"
+        },
+        {
+          "family": "Coppin",
+          "given": "Ben"
+        },
+        {
+          "family": "Laurie",
+          "given": "Ben"
+        },
+        {
+          "family": "Senior",
+          "given": "Andrew"
+        },
+        {
+          "family": "de Freitas",
+          "given": "Nando"
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "03_phoneme_target_vsr_wfst_lexicon.json"
+      ]
+    },
+    {
+      "citekey": "tur2024progres",
+      "bibtex_type": "misc",
+      "title": "ProGRes: Prompted Generative Rescoring on ASR n-Best",
+      "year": 2024,
+      "venue": null,
+      "doi": "10.48550/arxiv.2409.00217",
+      "url": "https://arxiv.org/abs/2409.00217",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": [
+        {
+          "family": "Tur",
+          "given": "Ada Defne"
+        },
+        {
+          "family": "Moumen",
+          "given": "Adel"
+        },
+        {
+          "family": "Ravanelli",
+          "given": "Mirco"
+        }
+      ],
+      "verified": true,
+      "verification_error": null,
+      "url_accessible": null,
+      "url_status": null,
+      "from_items": [
+        "05_llm_neural_lm_nbest_rescoring.json",
+        "07_candidate_diversification_oracle_headroom.json",
+        "08_compressed_token_recoverability_tradeoffs.json"
+      ]
+    }
+  ],
+  "warnings": []
+}

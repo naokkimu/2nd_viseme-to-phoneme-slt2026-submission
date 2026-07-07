@@ -1,0 +1,206 @@
+{
+  "command": "tools/audit_smoke_to_paper_evidence.py --out experiments/smoke_to_paper_audit/expanded/results.json --coverage-csv experiments/smoke_to_paper_audit/expanded/coverage_matrix.csv --paper-csv experiments/smoke_to_paper_audit/expanded/paper_facing_artifacts.csv --report experiments/smoke_to_paper_audit/expanded/report.md",
+  "run_scale": "expanded",
+  "planned_random_K": [
+    4,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20
+  ],
+  "planned_noise_rates": [
+    0,
+    5,
+    10,
+    20,
+    30
+  ],
+  "planned_budget_beams": [
+    30,
+    100
+  ],
+  "planned_nbest_budgets": [
+    10,
+    30,
+    100,
+    300,
+    1000
+  ],
+  "coverage_matrix": [
+    {
+      "area": "random_map_distribution",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/random_map_distribution/expanded/k4/results.json",
+      "planned_field": "K",
+      "planned_value": 4,
+      "observed": true,
+      "observed_seed_count": 3,
+      "observed_map_count": 6,
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "random_map_distribution",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/random_map_distribution/expanded/k6/results.json",
+      "planned_field": "K",
+      "planned_value": 6,
+      "observed": true,
+      "observed_seed_count": 3,
+      "observed_map_count": 6,
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "random_map_distribution",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/random_map_distribution/expanded/k8/results.json",
+      "planned_field": "K",
+      "planned_value": 8,
+      "observed": true,
+      "observed_seed_count": 3,
+      "observed_map_count": 6,
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "random_map_distribution",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/random_map_distribution/expanded/k10/results.json",
+      "planned_field": "K",
+      "planned_value": 10,
+      "observed": true,
+      "observed_seed_count": 3,
+      "observed_map_count": 6,
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "random_map_distribution",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/random_map_distribution/expanded/k12/results.json",
+      "planned_field": "K",
+      "planned_value": 12,
+      "observed": true,
+      "observed_seed_count": 3,
+      "observed_map_count": 6,
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "random_map_distribution",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/random_map_distribution/expanded/k15/results.json",
+      "planned_field": "K",
+      "planned_value": 15,
+      "observed": true,
+      "observed_seed_count": 3,
+      "observed_map_count": 6,
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "random_map_distribution",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/random_map_distribution/expanded/k20/results.json",
+      "planned_field": "K",
+      "planned_value": 20,
+      "observed": true,
+      "observed_seed_count": 3,
+      "observed_map_count": 6,
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "budget_sweep",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/budget_sweep/expanded/results.json",
+      "planned_field": "beam_widths",
+      "planned_value": "30,100",
+      "observed": true,
+      "observed_values": "30,100",
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "budget_sweep",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/budget_sweep/expanded/results.json",
+      "planned_field": "nbest_budgets",
+      "planned_value": "10,30,100,300,1000",
+      "observed": true,
+      "observed_values": "10,30,100,300,1000",
+      "status": "complete",
+      "blocker": ""
+    },
+    {
+      "area": "noise_robustness",
+      "run_scale": "expanded",
+      "source_artifact": "experiments/noise_robustness/expanded/results.json",
+      "planned_field": "noise_rates",
+      "planned_value": "0,5,10,20,30",
+      "observed": true,
+      "observed_values": "0,5,10,20,30",
+      "observed_noise_types": "substitution,dropout",
+      "status": "complete",
+      "blocker": ""
+    }
+  ],
+  "paper_facing_artifacts": [
+    {
+      "source_artifact": "experiments/recoverability_landscape/smoke/results.json",
+      "run_scale": "smoke",
+      "exists": true,
+      "row_count": 5,
+      "paper_use_status": "eligible_for_smoke_claims_only",
+      "guardrail": "Do not promote smoke-only rows as final paper quantitative evidence."
+    },
+    {
+      "source_artifact": "experiments/random_map_distribution/smoke/results.json",
+      "run_scale": "smoke",
+      "exists": true,
+      "row_count": 6,
+      "paper_use_status": "eligible_for_smoke_claims_only",
+      "guardrail": "Do not promote smoke-only rows as final paper quantitative evidence."
+    },
+    {
+      "source_artifact": "experiments/random_map_distribution/expanded/k8/results.json",
+      "run_scale": "expanded",
+      "exists": true,
+      "row_count": 6,
+      "paper_use_status": "expanded_evidence",
+      "guardrail": "Do not promote smoke-only rows as final paper quantitative evidence."
+    },
+    {
+      "source_artifact": "experiments/budget_sweep/expanded/results.json",
+      "run_scale": "expanded",
+      "exists": true,
+      "row_count": 50,
+      "paper_use_status": "expanded_evidence",
+      "guardrail": "Do not promote smoke-only rows as final paper quantitative evidence."
+    },
+    {
+      "source_artifact": "experiments/noise_robustness/expanded/results.json",
+      "run_scale": "expanded",
+      "exists": true,
+      "row_count": 40,
+      "paper_use_status": "expanded_evidence",
+      "guardrail": "Do not promote smoke-only rows as final paper quantitative evidence."
+    },
+    {
+      "source_artifact": "experiments/pareto_frontier/smoke/results.json",
+      "run_scale": "smoke",
+      "exists": true,
+      "row_count": 0,
+      "paper_use_status": "eligible_for_smoke_claims_only",
+      "guardrail": "Do not promote smoke-only rows as final paper quantitative evidence."
+    }
+  ],
+  "notes": [
+    "Smoke artifacts are preserved and not overwritten.",
+    "Expanded artifacts are separate from full evidence.",
+    "Missing settings are represented as blockers rather than invented metrics."
+  ]
+}

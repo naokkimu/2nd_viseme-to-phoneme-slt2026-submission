@@ -1,0 +1,31 @@
+iteration: 9
+parent: iter_008
+trigger: deployment_evidence_loop_plan
+experiments:
+  - id: A_deployment_profile
+    script: tools/run_deployment_profile.py
+    artifacts:
+      - /Users/naokkimu/viseme_deployment_evidence/deployment/deployment_summary.json
+      - PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.json
+  - id: C_live_pipeline
+    script: tools/run_live_pipeline.py
+    artifacts:
+      - /Users/naokkimu/viseme_deployment_evidence/deployment/live_pipeline_summary.json
+      - PAPER/submission/slt2026_latex/supplement/evidence/live_pipeline_summary.json
+  - id: B_map_generalization
+    script: tools/run_map_generalization.py
+    artifacts:
+      - /Users/naokkimu/viseme_deployment_evidence/map_generalization.csv
+      - PAPER/submission/slt2026_latex/supplement/evidence/map_generalization.csv
+manuscript_edits:
+  - sections/03-experiments.tex
+  - sections/04-results.tex
+  - sections/06-ablations.tex
+  - sections/07-limitations.tex
+  - macros.tex
+reviewers:
+  - slt_methodology_skeptic
+  - slt_systems_pragmatist
+  - slt_slt_fit_advocate
+  - composite_writing_review
+  - slt_meta_review

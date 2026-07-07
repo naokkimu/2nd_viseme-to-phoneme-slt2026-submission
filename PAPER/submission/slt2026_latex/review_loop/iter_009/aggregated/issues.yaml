@@ -1,0 +1,18 @@
+issues:
+  - id: I-deploy-latency-incomplete
+    severity: major
+    status: resolved
+    source: iter_008_blocker
+    resolution: deployment_summary.json + tab:deploy updated with KenLM/RRF/cached/uncached/live timings
+  - id: I-no-live-path
+    severity: major
+    status: resolved
+    resolution: live_pipeline_summary.json; live SeqAcc 71.22% (+2.48 pt) within 0.1 pt of stored pool
+  - id: I-single-map-only
+    severity: major
+    status: resolved
+    resolution: map_generalization.csv across medium_12, light_15, strong_9
+  - id: I-modern-vsr-baseline
+    severity: major
+    status: deferred
+    resolution: acknowledged in limitations; out of scope for controlled decoding study

@@ -1,0 +1,21 @@
+workspace_key: 2nd_viseme-to-phoneme
+repo: naokkimu/2nd_viseme-to-phoneme
+archive_repo: naokkimu/2nd_viseme-to-phoneme-slt2026-submission
+base_branch: main
+mode: frozen_post_submission
+frozen_at: 2026-07-07
+freeze_tag: slt2026-submission-20260707
+snapshot_dir: SNAPSHOTS/slt2026-submission-20260707
+ready_label: ready
+blocked_label: blocked
+in_progress_label: in-progress
+needs_contract_label: needs-contract
+needs_human_label: needs-human
+no_autopilot_label: no-autopilot
+safety_profile: real-data-only / no PR / direct base_branch commit / no deploy unless issue explicitly permits
+max_issues_per_run: 1
+current_priority: SLT 2026 submitted; active repo resumes post-freeze backlog only
+state_files: current.txt / decisions.log / lessons.md
+ready_issue: none (unfreeze backlog manually when resuming P22+)
+backlog_range: P22-P26 registered as GitHub Issues #23-#27
+promotion_rule: do not promote ready issues until user explicitly resumes post-submission work

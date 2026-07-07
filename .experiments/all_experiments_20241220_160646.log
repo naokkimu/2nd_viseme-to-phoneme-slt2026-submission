@@ -1,0 +1,641 @@
+2024-12-20 16:06:46,895 - INFO - Found 4 mapping files: ['mappings/viseme_mapping_high_compression.json', 'mappings/1.json', 'mappings/2.json', 'mappings/3.json']
+2024-12-20 16:06:46,895 - INFO - Running experiment with mapping: mappings/viseme_mapping_high_compression.json
+2024-12-20 16:06:46,895 - INFO - Command: python test_evaluation.py --mapping-file mappings/viseme_mapping_high_compression.json --beam-width 15 --output-dir experiments/viseme_mapping_high_compression
+2024-12-20 16:07:02,256 - INFO - Experiment completed successfully: mappings/viseme_mapping_high_compression.json
+2024-12-20 16:07:02,256 - INFO - 
+Results for README update:
+| 15 | 11.61 | 10.98 | 34.60 | 26.55 | Beam width 15, 5 test cases |
+
+2024-12-20 16:07:02,256 - WARNING - Warnings/Errors:
+INFO:root:Starting experiment with:
+INFO:root:- Beam width: 15
+INFO:root:- Mapping file: mappings/viseme_mapping_high_compression.json
+INFO:root:- Test file: test_sentences_debug.json
+INFO:root:- N-best: 5
+INFO:root:- Output directory: experiments/viseme_mapping_high_compression
+INFO:__main__:Created experiment directory: experiments/viseme_mapping_high_compression/beam15_20241220_160655
+INFO:__main__:Starting evaluation with beam width: 15
+INFO:__main__:
+Processing test case 1/5: Can we schedule a meeting to discuss the details?
+INFO:beam_search_viseme:
+Processing sentence: Can we schedule a meeting to discuss the details?
+INFO:beam_search_viseme:
+Processing word: can
+INFO:beam_search_viseme:Found 56 candidates for 'can'
+INFO:beam_search_viseme:Beam size after processing word 1/9: 15
+INFO:beam_search_viseme:
+Processing word: we
+INFO:beam_search_viseme:Found 21 candidates for 'we'
+INFO:beam_search_viseme:Beam size after processing word 2/9: 15
+INFO:beam_search_viseme:
+Processing word: schedule
+INFO:beam_search_viseme:Found 1 candidates for 'schedule'
+INFO:beam_search_viseme:Beam size after processing word 3/9: 15
+INFO:beam_search_viseme:
+Processing word: a
+INFO:beam_search_viseme:Found 12 candidates for 'a'
+INFO:beam_search_viseme:Beam size after processing word 4/9: 15
+INFO:beam_search_viseme:
+Processing word: meeting
+INFO:beam_search_viseme:Found 55 candidates for 'meeting'
+INFO:beam_search_viseme:Beam size after processing word 5/9: 15
+INFO:beam_search_viseme:
+Processing word: to
+INFO:beam_search_viseme:Found 74 candidates for 'to'
+INFO:beam_search_viseme:Beam size after processing word 6/9: 15
+INFO:beam_search_viseme:
+Processing word: discuss
+INFO:beam_search_viseme:Found 10 candidates for 'discuss'
+INFO:beam_search_viseme:Beam size after processing word 7/9: 15
+INFO:beam_search_viseme:
+Processing word: the
+INFO:beam_search_viseme:Found 35 candidates for 'the'
+INFO:beam_search_viseme:Beam size after processing word 8/9: 15
+INFO:beam_search_viseme:
+Processing word: details?
+WARNING:beam_search_viseme:Word 'details?' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 15
+INFO:__main__:
+Rank 1 (score: -89.4430):
+INFO:__main__:Hypothesis: can you schedule are getting to discuss the details?
+INFO:__main__:PER: 0.2222, CER: 0.1633, WER: 0.4444
+INFO:__main__:
+Rank 2 (score: -89.5930):
+INFO:__main__:Hypothesis: can we schedule are getting to discuss the details?
+INFO:__main__:PER: 0.1481, CER: 0.1020, WER: 0.3333
+INFO:__main__:
+Rank 3 (score: -90.3478):
+INFO:__main__:Hypothesis: man you schedule are getting to discuss the details?
+INFO:__main__:PER: 0.2593, CER: 0.1633, WER: 0.4444
+INFO:__main__:
+Rank 4 (score: -90.4116):
+INFO:__main__:Hypothesis: man we schedule are getting to discuss the details?
+INFO:__main__:PER: 0.1852, CER: 0.1020, WER: 0.3333
+INFO:__main__:
+Rank 5 (score: -94.1988):
+INFO:__main__:Hypothesis: can you schedule are getting to discuss for details?
+INFO:__main__:PER: 0.3333, CER: 0.2245, WER: 0.5556
+INFO:__main__:
+Processing test case 2/5: I have reviewed it and added my comments.
+INFO:beam_search_viseme:
+Processing sentence: I have reviewed it and added my comments.
+INFO:beam_search_viseme:
+Processing word: i
+INFO:beam_search_viseme:Found 24 candidates for 'i'
+INFO:beam_search_viseme:Beam size after processing word 1/8: 15
+INFO:beam_search_viseme:
+Processing word: have
+INFO:beam_search_viseme:Found 46 candidates for 'have'
+INFO:beam_search_viseme:Beam size after processing word 2/8: 15
+INFO:beam_search_viseme:
+Processing word: reviewed
+INFO:beam_search_viseme:Found 2 candidates for 'reviewed'
+INFO:beam_search_viseme:Beam size after processing word 3/8: 15
+INFO:beam_search_viseme:
+Processing word: it
+INFO:beam_search_viseme:Found 16 candidates for 'it'
+INFO:beam_search_viseme:Beam size after processing word 4/8: 15
+INFO:beam_search_viseme:
+Processing word: and
+INFO:beam_search_viseme:Found 9 candidates for 'and'
+INFO:beam_search_viseme:Beam size after processing word 5/8: 15
+INFO:beam_search_viseme:
+Processing word: added
+INFO:beam_search_viseme:Found 18 candidates for 'added'
+INFO:beam_search_viseme:Beam size after processing word 6/8: 15
+INFO:beam_search_viseme:
+Processing word: my
+INFO:beam_search_viseme:Found 122 candidates for 'my'
+INFO:beam_search_viseme:Beam size after processing word 7/8: 15
+INFO:beam_search_viseme:
+Processing word: comments.
+WARNING:beam_search_viseme:Word 'comments.' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 15
+INFO:__main__:
+Rank 1 (score: -76.8886):
+INFO:__main__:Hypothesis: a has reviewed it and added by comments.
+INFO:__main__:PER: 0.1429, CER: 0.0976, WER: 0.3750
+INFO:__main__:
+Rank 2 (score: -78.8779):
+INFO:__main__:Hypothesis: i have reviewed it and added by comments.
+INFO:__main__:PER: 0.0476, CER: 0.0488, WER: 0.2500
+INFO:__main__:
+Rank 3 (score: -80.2660):
+INFO:__main__:Hypothesis: a half reviewed it and added by comments.
+INFO:__main__:PER: 0.1429, CER: 0.0976, WER: 0.3750
+INFO:__main__:
+Rank 4 (score: -80.3112):
+INFO:__main__:Hypothesis: a has reviewed him and added by comments.
+INFO:__main__:PER: 0.2381, CER: 0.1463, WER: 0.5000
+INFO:__main__:
+Rank 5 (score: -80.5538):
+INFO:__main__:Hypothesis: a has reviewed it and added may comments.
+INFO:__main__:PER: 0.1429, CER: 0.0976, WER: 0.3750
+INFO:__main__:
+Processing test case 3/5: Let's review the test results before deployment.
+INFO:beam_search_viseme:
+Processing sentence: Let's review the test results before deployment.
+INFO:beam_search_viseme:
+Processing word: let's
+INFO:beam_search_viseme:Found 36 candidates for 'let's'
+INFO:beam_search_viseme:Beam size after processing word 1/7: 15
+INFO:beam_search_viseme:
+Processing word: review
+INFO:beam_search_viseme:Found 2 candidates for 'review'
+INFO:beam_search_viseme:Beam size after processing word 2/7: 15
+INFO:beam_search_viseme:
+Processing word: the
+INFO:beam_search_viseme:Found 35 candidates for 'the'
+INFO:beam_search_viseme:Beam size after processing word 3/7: 15
+INFO:beam_search_viseme:
+Processing word: test
+INFO:beam_search_viseme:Found 63 candidates for 'test'
+INFO:beam_search_viseme:Beam size after processing word 4/7: 15
+INFO:beam_search_viseme:
+Processing word: results
+INFO:beam_search_viseme:Found 5 candidates for 'results'
+INFO:beam_search_viseme:Beam size after processing word 5/7: 15
+INFO:beam_search_viseme:
+Processing word: before
+INFO:beam_search_viseme:Found 40 candidates for 'before'
+INFO:beam_search_viseme:Beam size after processing word 6/7: 15
+INFO:beam_search_viseme:
+Processing word: deployment.
+WARNING:beam_search_viseme:Word 'deployment.' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 15
+INFO:__main__:
+Rank 1 (score: -79.8189):
+INFO:__main__:Hypothesis: let's review the best results before deployment.
+INFO:__main__:PER: 0.0370, CER: 0.0417, WER: 0.2857
+INFO:__main__:
+Rank 2 (score: -79.8395):
+INFO:__main__:Hypothesis: legs review the best results before deployment.
+INFO:__main__:PER: 0.1111, CER: 0.0833, WER: 0.2857
+INFO:__main__:
+Rank 3 (score: -81.3272):
+INFO:__main__:Hypothesis: logs review the best results before deployment.
+INFO:__main__:PER: 0.1481, CER: 0.1042, WER: 0.2857
+INFO:__main__:
+Rank 4 (score: -81.6562):
+INFO:__main__:Hypothesis: lets review the best results before deployment.
+INFO:__main__:PER: 0.0370, CER: 0.0625, WER: 0.2857
+INFO:__main__:
+Rank 5 (score: -81.6562):
+INFO:__main__:Hypothesis: rex review the best results before deployment.
+INFO:__main__:PER: 0.1111, CER: 0.1042, WER: 0.2857
+INFO:__main__:
+Processing test case 4/5: I've attached a detailed proposal for your review.
+INFO:beam_search_viseme:
+Processing sentence: I've attached a detailed proposal for your review.
+INFO:beam_search_viseme:
+Processing word: i've
+INFO:beam_search_viseme:Found 30 candidates for 'i've'
+INFO:beam_search_viseme:Beam size after processing word 1/8: 15
+INFO:beam_search_viseme:
+Processing word: attached
+INFO:beam_search_viseme:Found 1 candidates for 'attached'
+INFO:beam_search_viseme:Beam size after processing word 2/8: 15
+INFO:beam_search_viseme:
+Processing word: a
+INFO:beam_search_viseme:Found 12 candidates for 'a'
+INFO:beam_search_viseme:Beam size after processing word 3/8: 15
+INFO:beam_search_viseme:
+Processing word: detailed
+INFO:beam_search_viseme:Found 4 candidates for 'detailed'
+INFO:beam_search_viseme:Beam size after processing word 4/8: 15
+INFO:beam_search_viseme:
+Processing word: proposal
+INFO:beam_search_viseme:Found 1 candidates for 'proposal'
+INFO:beam_search_viseme:Beam size after processing word 5/8: 15
+INFO:beam_search_viseme:
+Processing word: for
+INFO:beam_search_viseme:Found 85 candidates for 'for'
+INFO:beam_search_viseme:Beam size after processing word 6/8: 15
+INFO:beam_search_viseme:
+Processing word: your
+INFO:beam_search_viseme:Found 26 candidates for 'your'
+INFO:beam_search_viseme:Beam size after processing word 7/8: 15
+INFO:beam_search_viseme:
+Processing word: review.
+WARNING:beam_search_viseme:Word 'review.' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 15
+INFO:__main__:
+Rank 1 (score: -92.6723):
+INFO:__main__:Hypothesis: eyes attached a detailed proposal for your review.
+INFO:__main__:PER: 0.0357, CER: 0.0800, WER: 0.1250
+INFO:__main__:
+Rank 2 (score: -93.4882):
+INFO:__main__:Hypothesis: i've attached a detailed proposal for your review.
+INFO:__main__:PER: 0.0000, CER: 0.0200, WER: 0.1250
+INFO:__main__:
+Rank 3 (score: -93.7480):
+INFO:__main__:Hypothesis: eyes attached a detailed proposal for war review.
+INFO:__main__:PER: 0.0714, CER: 0.1400, WER: 0.2500
+INFO:__main__:
+Rank 4 (score: -94.2034):
+INFO:__main__:Hypothesis: ice attached a detailed proposal for your review.
+INFO:__main__:PER: 0.0357, CER: 0.0600, WER: 0.1250
+INFO:__main__:
+Rank 5 (score: -94.3074):
+INFO:__main__:Hypothesis: eyes attached or detailed proposal for your review.
+INFO:__main__:PER: 0.1071, CER: 0.1200, WER: 0.2500
+INFO:__main__:
+Processing test case 5/5: Can everyone share their current progress?
+INFO:beam_search_viseme:
+Processing sentence: Can everyone share their current progress?
+INFO:beam_search_viseme:
+Processing word: can
+INFO:beam_search_viseme:Found 56 candidates for 'can'
+INFO:beam_search_viseme:Beam size after processing word 1/6: 15
+INFO:beam_search_viseme:
+Processing word: everyone
+INFO:beam_search_viseme:Found 1 candidates for 'everyone'
+INFO:beam_search_viseme:Beam size after processing word 2/6: 15
+INFO:beam_search_viseme:
+Processing word: share
+INFO:beam_search_viseme:Found 85 candidates for 'share'
+INFO:beam_search_viseme:Beam size after processing word 3/6: 15
+INFO:beam_search_viseme:
+Processing word: their
+INFO:beam_search_viseme:Found 85 candidates for 'their'
+INFO:beam_search_viseme:Beam size after processing word 4/6: 15
+INFO:beam_search_viseme:
+Processing word: current
+INFO:beam_search_viseme:Found 1 candidates for 'current'
+INFO:beam_search_viseme:Beam size after processing word 5/6: 15
+INFO:beam_search_viseme:
+Processing word: progress?
+WARNING:beam_search_viseme:Word 'progress?' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 15
+INFO:__main__:
+Rank 1 (score: -69.6198):
+INFO:__main__:Hypothesis: can everyone there for current progress?
+INFO:__main__:PER: 0.1429, CER: 0.1667, WER: 0.5000
+INFO:__main__:
+Rank 2 (score: -69.8886):
+INFO:__main__:Hypothesis: man everyone there for current progress?
+INFO:__main__:PER: 0.1905, CER: 0.1667, WER: 0.5000
+INFO:__main__:
+Rank 3 (score: -71.4533):
+INFO:__main__:Hypothesis: can everyone four for current progress?
+INFO:__main__:PER: 0.1905, CER: 0.2143, WER: 0.5000
+INFO:__main__:
+Rank 4 (score: -71.7221):
+INFO:__main__:Hypothesis: man everyone four for current progress?
+INFO:__main__:PER: 0.2381, CER: 0.2143, WER: 0.5000
+INFO:__main__:
+Rank 5 (score: -71.8504):
+INFO:__main__:Hypothesis: can everyone for their current progress?
+INFO:__main__:PER: 0.0952, CER: 0.1190, WER: 0.3333
+INFO:__main__:
+Evaluation Results (Best Hypothesis):
+INFO:__main__:Average PER: 0.1161
+INFO:__main__:Average CER: 0.1098
+INFO:__main__:Average WER: 0.3460
+INFO:__main__:
+Oracle Performance (Best possible from N-best):
+INFO:__main__:Oracle PER: 0.0656
+INFO:__main__:Oracle CER: 0.0663
+INFO:__main__:Oracle WER: 0.2655
+INFO:__main__:Confusion matrix saved to experiments/viseme_mapping_high_compression/confusion_matrix_confusion_matrix_(beam_width_15).png
+INFO:__main__:
+Top Phoneme Confusions:
+INFO:__main__:V -> Z: 2 times
+INFO:__main__:AH -> AA: 1 times
+INFO:__main__:AH -> DH: 1 times
+INFO:__main__:AH -> K: 1 times
+INFO:__main__:AY -> AH: 1 times
+INFO:__main__:D -> UW: 1 times
+INFO:__main__:DH -> F: 1 times
+INFO:__main__:DH -> S: 1 times
+INFO:__main__:EH -> AO: 1 times
+INFO:__main__:IH -> D: 1 times
+INFO:__main__:
+Detailed results saved to experiments/viseme_mapping_high_compression/beam15_20241220_160655/results.json
+
+2024-12-20 16:07:02,257 - INFO - Running experiment with mapping: mappings/viseme_mapping_high_compression.json
+2024-12-20 16:07:02,257 - INFO - Command: python test_evaluation.py --mapping-file mappings/viseme_mapping_high_compression.json --beam-width 30 --output-dir experiments/viseme_mapping_high_compression
+2024-12-20 16:07:14,038 - INFO - Experiment completed successfully: mappings/viseme_mapping_high_compression.json
+2024-12-20 16:07:14,038 - INFO - 
+Results for README update:
+| 30 | 11.61 | 10.98 | 34.60 | 26.55 | Beam width 30, 5 test cases |
+
+2024-12-20 16:07:14,038 - WARNING - Warnings/Errors:
+INFO:root:Starting experiment with:
+INFO:root:- Beam width: 30
+INFO:root:- Mapping file: mappings/viseme_mapping_high_compression.json
+INFO:root:- Test file: test_sentences_debug.json
+INFO:root:- N-best: 5
+INFO:root:- Output directory: experiments/viseme_mapping_high_compression
+INFO:__main__:Created experiment directory: experiments/viseme_mapping_high_compression/beam30_20241220_160707
+INFO:__main__:Starting evaluation with beam width: 30
+INFO:__main__:
+Processing test case 1/5: Can we schedule a meeting to discuss the details?
+INFO:beam_search_viseme:
+Processing sentence: Can we schedule a meeting to discuss the details?
+INFO:beam_search_viseme:
+Processing word: can
+INFO:beam_search_viseme:Found 56 candidates for 'can'
+INFO:beam_search_viseme:Beam size after processing word 1/9: 30
+INFO:beam_search_viseme:
+Processing word: we
+INFO:beam_search_viseme:Found 21 candidates for 'we'
+INFO:beam_search_viseme:Beam size after processing word 2/9: 30
+INFO:beam_search_viseme:
+Processing word: schedule
+INFO:beam_search_viseme:Found 1 candidates for 'schedule'
+INFO:beam_search_viseme:Beam size after processing word 3/9: 30
+INFO:beam_search_viseme:
+Processing word: a
+INFO:beam_search_viseme:Found 12 candidates for 'a'
+INFO:beam_search_viseme:Beam size after processing word 4/9: 30
+INFO:beam_search_viseme:
+Processing word: meeting
+INFO:beam_search_viseme:Found 55 candidates for 'meeting'
+INFO:beam_search_viseme:Beam size after processing word 5/9: 30
+INFO:beam_search_viseme:
+Processing word: to
+INFO:beam_search_viseme:Found 74 candidates for 'to'
+INFO:beam_search_viseme:Beam size after processing word 6/9: 30
+INFO:beam_search_viseme:
+Processing word: discuss
+INFO:beam_search_viseme:Found 10 candidates for 'discuss'
+INFO:beam_search_viseme:Beam size after processing word 7/9: 30
+INFO:beam_search_viseme:
+Processing word: the
+INFO:beam_search_viseme:Found 35 candidates for 'the'
+INFO:beam_search_viseme:Beam size after processing word 8/9: 30
+INFO:beam_search_viseme:
+Processing word: details?
+WARNING:beam_search_viseme:Word 'details?' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 30
+INFO:__main__:
+Rank 1 (score: -89.4430):
+INFO:__main__:Hypothesis: can you schedule are getting to discuss the details?
+INFO:__main__:PER: 0.2222, CER: 0.1633, WER: 0.4444
+INFO:__main__:
+Rank 2 (score: -89.5930):
+INFO:__main__:Hypothesis: can we schedule are getting to discuss the details?
+INFO:__main__:PER: 0.1481, CER: 0.1020, WER: 0.3333
+INFO:__main__:
+Rank 3 (score: -90.3478):
+INFO:__main__:Hypothesis: man you schedule are getting to discuss the details?
+INFO:__main__:PER: 0.2593, CER: 0.1633, WER: 0.4444
+INFO:__main__:
+Rank 4 (score: -90.4116):
+INFO:__main__:Hypothesis: man we schedule are getting to discuss the details?
+INFO:__main__:PER: 0.1852, CER: 0.1020, WER: 0.3333
+INFO:__main__:
+Rank 5 (score: -92.8662):
+INFO:__main__:Hypothesis: can you schedule or getting to discuss the details?
+INFO:__main__:PER: 0.2222, CER: 0.1633, WER: 0.4444
+INFO:__main__:
+Processing test case 2/5: I have reviewed it and added my comments.
+INFO:beam_search_viseme:
+Processing sentence: I have reviewed it and added my comments.
+INFO:beam_search_viseme:
+Processing word: i
+INFO:beam_search_viseme:Found 24 candidates for 'i'
+INFO:beam_search_viseme:Beam size after processing word 1/8: 24
+INFO:beam_search_viseme:
+Processing word: have
+INFO:beam_search_viseme:Found 46 candidates for 'have'
+INFO:beam_search_viseme:Beam size after processing word 2/8: 30
+INFO:beam_search_viseme:
+Processing word: reviewed
+INFO:beam_search_viseme:Found 2 candidates for 'reviewed'
+INFO:beam_search_viseme:Beam size after processing word 3/8: 30
+INFO:beam_search_viseme:
+Processing word: it
+INFO:beam_search_viseme:Found 16 candidates for 'it'
+INFO:beam_search_viseme:Beam size after processing word 4/8: 30
+INFO:beam_search_viseme:
+Processing word: and
+INFO:beam_search_viseme:Found 9 candidates for 'and'
+INFO:beam_search_viseme:Beam size after processing word 5/8: 30
+INFO:beam_search_viseme:
+Processing word: added
+INFO:beam_search_viseme:Found 18 candidates for 'added'
+INFO:beam_search_viseme:Beam size after processing word 6/8: 30
+INFO:beam_search_viseme:
+Processing word: my
+INFO:beam_search_viseme:Found 122 candidates for 'my'
+INFO:beam_search_viseme:Beam size after processing word 7/8: 30
+INFO:beam_search_viseme:
+Processing word: comments.
+WARNING:beam_search_viseme:Word 'comments.' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 30
+INFO:__main__:
+Rank 1 (score: -76.8886):
+INFO:__main__:Hypothesis: a has reviewed it and added by comments.
+INFO:__main__:PER: 0.1429, CER: 0.0976, WER: 0.3750
+INFO:__main__:
+Rank 2 (score: -78.8779):
+INFO:__main__:Hypothesis: i have reviewed it and added by comments.
+INFO:__main__:PER: 0.0476, CER: 0.0488, WER: 0.2500
+INFO:__main__:
+Rank 3 (score: -80.2660):
+INFO:__main__:Hypothesis: a half reviewed it and added by comments.
+INFO:__main__:PER: 0.1429, CER: 0.0976, WER: 0.3750
+INFO:__main__:
+Rank 4 (score: -80.3112):
+INFO:__main__:Hypothesis: a has reviewed him and added by comments.
+INFO:__main__:PER: 0.2381, CER: 0.1463, WER: 0.5000
+INFO:__main__:
+Rank 5 (score: -80.5538):
+INFO:__main__:Hypothesis: a has reviewed it and added may comments.
+INFO:__main__:PER: 0.1429, CER: 0.0976, WER: 0.3750
+INFO:__main__:
+Processing test case 3/5: Let's review the test results before deployment.
+INFO:beam_search_viseme:
+Processing sentence: Let's review the test results before deployment.
+INFO:beam_search_viseme:
+Processing word: let's
+INFO:beam_search_viseme:Found 36 candidates for 'let's'
+INFO:beam_search_viseme:Beam size after processing word 1/7: 30
+INFO:beam_search_viseme:
+Processing word: review
+INFO:beam_search_viseme:Found 2 candidates for 'review'
+INFO:beam_search_viseme:Beam size after processing word 2/7: 30
+INFO:beam_search_viseme:
+Processing word: the
+INFO:beam_search_viseme:Found 35 candidates for 'the'
+INFO:beam_search_viseme:Beam size after processing word 3/7: 30
+INFO:beam_search_viseme:
+Processing word: test
+INFO:beam_search_viseme:Found 63 candidates for 'test'
+INFO:beam_search_viseme:Beam size after processing word 4/7: 30
+INFO:beam_search_viseme:
+Processing word: results
+INFO:beam_search_viseme:Found 5 candidates for 'results'
+INFO:beam_search_viseme:Beam size after processing word 5/7: 30
+INFO:beam_search_viseme:
+Processing word: before
+INFO:beam_search_viseme:Found 40 candidates for 'before'
+INFO:beam_search_viseme:Beam size after processing word 6/7: 30
+INFO:beam_search_viseme:
+Processing word: deployment.
+WARNING:beam_search_viseme:Word 'deployment.' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 30
+INFO:__main__:
+Rank 1 (score: -79.8189):
+INFO:__main__:Hypothesis: let's review the best results before deployment.
+INFO:__main__:PER: 0.0370, CER: 0.0417, WER: 0.2857
+INFO:__main__:
+Rank 2 (score: -79.8395):
+INFO:__main__:Hypothesis: legs review the best results before deployment.
+INFO:__main__:PER: 0.1111, CER: 0.0833, WER: 0.2857
+INFO:__main__:
+Rank 3 (score: -81.3272):
+INFO:__main__:Hypothesis: logs review the best results before deployment.
+INFO:__main__:PER: 0.1481, CER: 0.1042, WER: 0.2857
+INFO:__main__:
+Rank 4 (score: -81.6562):
+INFO:__main__:Hypothesis: lets review the best results before deployment.
+INFO:__main__:PER: 0.0370, CER: 0.0625, WER: 0.2857
+INFO:__main__:
+Rank 5 (score: -81.6562):
+INFO:__main__:Hypothesis: rex review the best results before deployment.
+INFO:__main__:PER: 0.1111, CER: 0.1042, WER: 0.2857
+INFO:__main__:
+Processing test case 4/5: I've attached a detailed proposal for your review.
+INFO:beam_search_viseme:
+Processing sentence: I've attached a detailed proposal for your review.
+INFO:beam_search_viseme:
+Processing word: i've
+INFO:beam_search_viseme:Found 30 candidates for 'i've'
+INFO:beam_search_viseme:Beam size after processing word 1/8: 30
+INFO:beam_search_viseme:
+Processing word: attached
+INFO:beam_search_viseme:Found 1 candidates for 'attached'
+INFO:beam_search_viseme:Beam size after processing word 2/8: 30
+INFO:beam_search_viseme:
+Processing word: a
+INFO:beam_search_viseme:Found 12 candidates for 'a'
+INFO:beam_search_viseme:Beam size after processing word 3/8: 30
+INFO:beam_search_viseme:
+Processing word: detailed
+INFO:beam_search_viseme:Found 4 candidates for 'detailed'
+INFO:beam_search_viseme:Beam size after processing word 4/8: 30
+INFO:beam_search_viseme:
+Processing word: proposal
+INFO:beam_search_viseme:Found 1 candidates for 'proposal'
+INFO:beam_search_viseme:Beam size after processing word 5/8: 30
+INFO:beam_search_viseme:
+Processing word: for
+INFO:beam_search_viseme:Found 85 candidates for 'for'
+INFO:beam_search_viseme:Beam size after processing word 6/8: 30
+INFO:beam_search_viseme:
+Processing word: your
+INFO:beam_search_viseme:Found 26 candidates for 'your'
+INFO:beam_search_viseme:Beam size after processing word 7/8: 30
+INFO:beam_search_viseme:
+Processing word: review.
+WARNING:beam_search_viseme:Word 'review.' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 30
+INFO:__main__:
+Rank 1 (score: -92.6723):
+INFO:__main__:Hypothesis: eyes attached a detailed proposal for your review.
+INFO:__main__:PER: 0.0357, CER: 0.0800, WER: 0.1250
+INFO:__main__:
+Rank 2 (score: -93.4882):
+INFO:__main__:Hypothesis: i've attached a detailed proposal for your review.
+INFO:__main__:PER: 0.0000, CER: 0.0200, WER: 0.1250
+INFO:__main__:
+Rank 3 (score: -93.7480):
+INFO:__main__:Hypothesis: eyes attached a detailed proposal for war review.
+INFO:__main__:PER: 0.0714, CER: 0.1400, WER: 0.2500
+INFO:__main__:
+Rank 4 (score: -94.2034):
+INFO:__main__:Hypothesis: ice attached a detailed proposal for your review.
+INFO:__main__:PER: 0.0357, CER: 0.0600, WER: 0.1250
+INFO:__main__:
+Rank 5 (score: -94.3074):
+INFO:__main__:Hypothesis: eyes attached or detailed proposal for your review.
+INFO:__main__:PER: 0.1071, CER: 0.1200, WER: 0.2500
+INFO:__main__:
+Processing test case 5/5: Can everyone share their current progress?
+INFO:beam_search_viseme:
+Processing sentence: Can everyone share their current progress?
+INFO:beam_search_viseme:
+Processing word: can
+INFO:beam_search_viseme:Found 56 candidates for 'can'
+INFO:beam_search_viseme:Beam size after processing word 1/6: 30
+INFO:beam_search_viseme:
+Processing word: everyone
+INFO:beam_search_viseme:Found 1 candidates for 'everyone'
+INFO:beam_search_viseme:Beam size after processing word 2/6: 30
+INFO:beam_search_viseme:
+Processing word: share
+INFO:beam_search_viseme:Found 85 candidates for 'share'
+INFO:beam_search_viseme:Beam size after processing word 3/6: 30
+INFO:beam_search_viseme:
+Processing word: their
+INFO:beam_search_viseme:Found 85 candidates for 'their'
+INFO:beam_search_viseme:Beam size after processing word 4/6: 30
+INFO:beam_search_viseme:
+Processing word: current
+INFO:beam_search_viseme:Found 1 candidates for 'current'
+INFO:beam_search_viseme:Beam size after processing word 5/6: 30
+INFO:beam_search_viseme:
+Processing word: progress?
+WARNING:beam_search_viseme:Word 'progress?' not found in dictionary, keeping as is
+INFO:beam_search_viseme:
+Final unique results: 30
+INFO:__main__:
+Rank 1 (score: -69.6198):
+INFO:__main__:Hypothesis: can everyone there for current progress?
+INFO:__main__:PER: 0.1429, CER: 0.1667, WER: 0.5000
+INFO:__main__:
+Rank 2 (score: -69.8886):
+INFO:__main__:Hypothesis: man everyone there for current progress?
+INFO:__main__:PER: 0.1905, CER: 0.1667, WER: 0.5000
+INFO:__main__:
+Rank 3 (score: -71.4533):
+INFO:__main__:Hypothesis: can everyone four for current progress?
+INFO:__main__:PER: 0.1905, CER: 0.2143, WER: 0.5000
+INFO:__main__:
+Rank 4 (score: -71.7221):
+INFO:__main__:Hypothesis: man everyone four for current progress?
+INFO:__main__:PER: 0.2381, CER: 0.2143, WER: 0.5000
+INFO:__main__:
+Rank 5 (score: -71.8504):
+INFO:__main__:Hypothesis: can everyone for their current progress?
+INFO:__main__:PER: 0.0952, CER: 0.1190, WER: 0.3333
+INFO:__main__:
+Evaluation Results (Best Hypothesis):
+INFO:__main__:Average PER: 0.1161
+INFO:__main__:Average CER: 0.1098
+INFO:__main__:Average WER: 0.3460
+INFO:__main__:
+Oracle Performance (Best possible from N-best):
+INFO:__main__:Oracle PER: 0.0656
+INFO:__main__:Oracle CER: 0.0663
+INFO:__main__:Oracle WER: 0.2655
+INFO:__main__:Confusion matrix saved to experiments/viseme_mapping_high_compression/confusion_matrix_confusion_matrix_(beam_width_30).png
+INFO:__main__:
+Top Phoneme Confusions:
+INFO:__main__:V -> Z: 2 times
+INFO:__main__:AH -> AA: 1 times
+INFO:__main__:AH -> DH: 1 times
+INFO:__main__:AH -> K: 1 times
+INFO:__main__:AY -> AH: 1 times
+INFO:__main__:D -> UW: 1 times
+INFO:__main__:DH -> F: 1 times
+INFO:__main__:DH -> S: 1 times
+INFO:__main__:EH -> AO: 1 times
+INFO:__main__:IH -> D: 1 times
+INFO:__main__:
+Detailed results saved to experiments/viseme_mapping_high_compression/beam30_20241220_160707/results.json
+
+2024-12-20 16:07:14,039 - INFO - Running experiment with mapping: mappings/viseme_mapping_high_compression.json
+2024-12-20 16:07:14,039 - INFO - Command: python test_evaluation.py --mapping-file mappings/viseme_mapping_high_compression.json --beam-width 200 --output-dir experiments/viseme_mapping_high_compression

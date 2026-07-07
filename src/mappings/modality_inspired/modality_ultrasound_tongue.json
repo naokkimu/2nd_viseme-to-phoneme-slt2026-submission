@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "map_id": "modality_ultrasound_tongue",
+    "family": "modality_inspired",
+    "modality": "ultrasound_tongue_shape",
+    "assumptions": [
+      "Groups emphasize tongue body/tip shape and backness.",
+      "Lip-only and laryngeal distinctions are intentionally coarse."
+    ],
+    "n_tokens": 8,
+    "generation": "deterministic hypothesis map; transcript-only recoverability profile, not neural separability evidence",
+    "claim_guardrail": "Do not claim modality-optimal tokenization without empirical recognizer evidence."
+  },
+  "consonants": {
+    "tongue_tip_coronal": [
+      "D",
+      "DH",
+      "L",
+      "N",
+      "R",
+      "S",
+      "T",
+      "TH",
+      "Z"
+    ],
+    "tongue_blade_postalveolar": [
+      "CH",
+      "JH",
+      "SH",
+      "Y",
+      "ZH"
+    ],
+    "tongue_dorsal": [
+      "G",
+      "K",
+      "NG"
+    ],
+    "non_tongue_labial_glottal": [
+      "B",
+      "F",
+      "HH",
+      "M",
+      "P",
+      "V",
+      "W"
+    ]
+  },
+  "vowels": {
+    "front_vowels": [
+      "AE",
+      "EH",
+      "EY",
+      "IH",
+      "IY"
+    ],
+    "central_vowels": [
+      "AH",
+      "ER"
+    ],
+    "back_vowels": [
+      "AA",
+      "AO",
+      "OW",
+      "UH",
+      "UW"
+    ],
+    "diphthongs": [
+      "AW",
+      "AY",
+      "OY"
+    ]
+  }
+}

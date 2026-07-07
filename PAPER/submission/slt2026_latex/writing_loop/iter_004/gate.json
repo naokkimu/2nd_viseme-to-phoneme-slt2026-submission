@@ -1,0 +1,21 @@
+{
+  "iteration": 4,
+  "loop_pass": true,
+  "gates": {
+    "writing_gate": {
+      "pass": true,
+      "readiness": "Pass",
+      "critical": 0,
+      "major": 0,
+      "fixes": [
+        "SEC-ORDER-01: Section 10 moved after Limitations",
+        "REP-HEAD-01: Canonical factorial in Results; deduped abstract/intro/discussion/conclusion/method",
+        "REP-DISC-01: Scope hub in Limitations; cross-refs elsewhere",
+        "DISC-REDUND-01: Discussion trimmed to trade-offs and RRF+KenLM rationale"
+      ]
+    },
+    "anti_gpt_gate": { "pass": true, "note": "not rerun; prior iter HIGH=0 MEDIUM=0" },
+    "kimura_gate": { "pass": false, "score": 65, "note": "Text shortened; 4 long sentences reappeared in scope block" },
+    "compile_gate": { "pass": true }
+  }
+}

@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "enron_0",
+    "reference": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+    "hypothesis": "steve i have a 0 1 winding problem will set up to fixed a form this new from your 2 16 01 file",
+    "score": -330.4308545749466,
+    "word_match_ratio": 0.6818181818181818,
+    "top_n": [
+      {
+        "text": "steve i have a 0 1 winding problem will set up to fixed a form this new from your 2 16 01 file",
+        "score": -330.4308545749466
+      },
+      {
+        "text": "steve i have a 0 1 rounding problem will set up to fixed a form this new from your 2 16 01 file",
+        "score": -330.54841190792706
+      },
+      {
+        "text": "steve i have a 0 1 lineman problem will set up to fixed a form this new from your 2 16 01 file",
+        "score": -330.87029949041386
+      },
+      {
+        "text": "steve i have a 0 1 rioting problem will set up to fixed a form this new from your 2 16 01 file",
+        "score": -330.87029949041386
+      },
+      {
+        "text": "steve i have a 0 1 winding problem will set up to fixed a form this new from year 2 16 01 file",
+        "score": -332.0819738333513
+      }
+    ]
+  },
+  {
+    "id": "enron_1",
+    "reference": "rating drops below investment grade according to company filings",
+    "hypothesis": "rating drops below investment grade according to company failings",
+    "score": -123.12287531487931,
+    "word_match_ratio": 0.8888888888888888,
+    "top_n": [
+      {
+        "text": "rating drops below investment grade according to company failings",
+        "score": -123.12287531487931
+      },
+      {
+        "text": "rating drops below investment grade according to company filings",
+        "score": -123.12287531487931
+      },
+      {
+        "text": "rating drops below investment grade according to company firings",
+        "score": -123.12287531487931
+      },
+      {
+        "text": "rating drops below investment grade according to company folger's",
+        "score": -123.12287531487931
+      },
+      {
+        "text": "rating drops below investment grade according to company folgers",
+        "score": -123.12287531487931
+      }
+    ]
+  },
+  {
+    "id": "enron_2",
+    "reference": "those instances where limits are granted to a business unit for a basket of",
+    "hypothesis": "those instances your records are granted to a business unit for a basket of",
+    "score": -182.70989574157986,
+    "word_match_ratio": 0.8461538461538461,
+    "top_n": [
+      {
+        "text": "those instances your records are granted to a business unit for a basket of",
+        "score": -182.70989574157986
+      },
+      {
+        "text": "face instances your records are granted to a business unit for a basket of",
+        "score": -182.87570259895523
+      },
+      {
+        "text": "those instances where records are granted to a business unit for a basket of",
+        "score": -183.02370073430754
+      },
+      {
+        "text": "those instances where limits are granted to a business unit for a basket of",
+        "score": -183.13691301832188
+      },
+      {
+        "text": "face instances where records are granted to a business unit for a basket of",
+        "score": -183.1895075916829
+      }
+    ]
+  },
+  {
+    "id": "enron_3",
+    "reference": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+    "hypothesis": "cps kids bna back up bna been nsf it a0a4y6f4v2_",
+    "score": -173.83220606269444,
+    "word_match_ratio": 0.3333333333333333,
+    "top_n": [
+      {
+        "text": "cps kids bna back up bna been nsf it a0a4y6f4v2_",
+        "score": -173.83220606269444
+      },
+      {
+        "text": "cps kids bna back up bna can nsf it a0a4y6f4v2_",
+        "score": -173.89878980017696
+      },
+      {
+        "text": "cps kids bna got it bna been nsf it a0a4y6f4v2_",
+        "score": -173.94292222304267
+      },
+      {
+        "text": "cps kids bna got it bna can nsf it a0a4y6f4v2_",
+        "score": -174.0095059605252
+      },
+      {
+        "text": "cps kids bna back up bna much nsf it a0a4y6f4v2_",
+        "score": -174.02622596996227
+      }
+    ]
+  },
+  {
+    "id": "enron_4",
+    "reference": "375 rene periard gatineau p quebec",
+    "hypothesis": "375 us periard gatineau to credit",
+    "score": -93.1551907690019,
+    "word_match_ratio": 0.5,
+    "top_n": [
+      {
+        "text": "375 us periard gatineau to credit",
+        "score": -93.1551907690019
+      },
+      {
+        "text": "375 once periard gatineau to credit",
+        "score": -93.21561208802609
+      },
+      {
+        "text": "375 us periard gatineau be treated",
+        "score": -93.3296270674805
+      },
+      {
+        "text": "375 once periard gatineau be treated",
+        "score": -93.3900483865047
+      },
+      {
+        "text": "375 ones periard gatineau to credit",
+        "score": -93.50741526895513
+      }
+    ]
+  },
+  {
+    "id": "enron_5",
+    "reference": "variances detected in load schedule",
+    "hypothesis": "variances detected in rate schedule",
+    "score": -53.54582974378817,
+    "word_match_ratio": 0.8,
+    "top_n": [
+      {
+        "text": "variances detected in rate schedule",
+        "score": -53.54582974378817
+      },
+      {
+        "text": "variances detected in load schedule",
+        "score": -54.526768518678765
+      },
+      {
+        "text": "variances detected in light schedule",
+        "score": -55.85170339115849
+      },
+      {
+        "text": "variances detected in late schedule",
+        "score": -56.09291401877964
+      },
+      {
+        "text": "variances detected in right schedule",
+        "score": -56.70708786337378
+      }
+    ]
+  },
+  {
+    "id": "enron_6",
+    "reference": "challenging is begging a better word each of you to pledge a certain",
+    "hypothesis": "challenging is getting a deeper league each of you to bring a second",
+    "score": -158.77394968648514,
+    "word_match_ratio": 0.5833333333333334,
+    "top_n": [
+      {
+        "text": "challenging is getting a deeper league each of you to bring a second",
+        "score": -158.77394968648514
+      },
+      {
+        "text": "challenging is getting a deeper league each of you to bring a certain",
+        "score": -159.0639396046813
+      },
+      {
+        "text": "challenging is getting a deeper league each of you to bring a summary",
+        "score": -159.36269641164046
+      },
+      {
+        "text": "challenging is getting a deeper league each of you to bring a sudden",
+        "score": -159.89650918368514
+      },
+      {
+        "text": "challenging is getting a deeper league each of you to bring a setting",
+        "score": -160.40962840934867
+      }
+    ]
+  },
+  {
+    "id": "enron_7",
+    "reference": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+    "hypothesis": "to call brassy atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy got was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to make great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at to david_thorn pcp to",
+    "score": -1702.893360146497,
+    "word_match_ratio": 0.7543859649122807,
+    "top_n": [
+      {
+        "text": "to call brassy atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy got was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to make great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at to david_thorn pcp to",
+        "score": -1702.893360146497
+      },
+      {
+        "text": "to call glassy atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy got was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to make great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at to david_thorn pcp to",
+        "score": -1702.893360146497
+      },
+      {
+        "text": "to call grassy atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy got was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to make great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at to david_thorn pcp to",
+        "score": -1702.893360146497
+      },
+      {
+        "text": "to call plaza atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy got was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to make great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at to david_thorn pcp to",
+        "score": -1702.893360146497
+      },
+      {
+        "text": "to call brassy atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy got was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to make great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at two david_thorn pcp to",
+        "score": -1702.9657653052245
+      }
+    ]
+  },
+  {
+    "id": "enron_8",
+    "reference": "money managers are taking the grim profit tidings in stride",
+    "hypothesis": "money managers are making the trip traffic tidings in stride",
+    "score": -131.62300553205148,
+    "word_match_ratio": 0.7,
+    "top_n": [
+      {
+        "text": "money managers are making the trip traffic tidings in stride",
+        "score": -131.62300553205148
+      },
+      {
+        "text": "money managers are making the trip profit tidings in stride",
+        "score": -131.80046617105165
+      },
+      {
+        "text": "money managers are making the trip traffic guidance on strike",
+        "score": -134.22124838768474
+      },
+      {
+        "text": "money managers are making the trip traffic guidance on straight",
+        "score": -134.2643574532595
+      },
+      {
+        "text": "money managers are making the trip traffic guidance in strike",
+        "score": -134.2996873382288
+      }
+    ]
+  },
+  {
+    "id": "enron_9",
+    "reference": "notional revenue from physical flows to date 18 394 732 074",
+    "hypothesis": "notional revenue from physical flows to date 18 394 732 074",
+    "score": -149.04742228859428,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "notional revenue from physical flows to date 18 394 732 074",
+        "score": -149.04742228859428
+      },
+      {
+        "text": "notional revenue from physical flows to take 18 394 732 074",
+        "score": -157.54597522745925
+      },
+      {
+        "text": "notional revenue from physical flows to make 18 394 732 074",
+        "score": -159.6157156871145
+      },
+      {
+        "text": "notional revenue from physical flows to boat 18 394 732 074",
+        "score": -160.04923895004373
+      },
+      {
+        "text": "notional revenue from physical flows to time 18 394 732 074",
+        "score": -160.44581012279474
+      }
+    ]
+  },
+  {
+    "id": "enron_10",
+    "reference": "assistant tirana albania 6 98 9 98",
+    "hypothesis": "assistant melvin albania 6 98 9 98",
+    "score": -107.65215603001715,
+    "word_match_ratio": 0.8333333333333334,
+    "top_n": [
+      {
+        "text": "assistant melvin albania 6 98 9 98",
+        "score": -107.65215603001715
+      },
+      {
+        "text": "assessment melvin albania 6 98 9 98",
+        "score": -107.74176097452255
+      },
+      {
+        "text": "assistant delving albania 6 98 9 98",
+        "score": -107.79078546612914
+      },
+      {
+        "text": "assessment delving albania 6 98 9 98",
+        "score": -107.88039041063453
+      },
+      {
+        "text": "assistant delvin albania 6 98 9 98",
+        "score": -107.92941490224113
+      }
+    ]
+  },
+  {
+    "id": "enron_11",
+    "reference": "to phil demoes corp enron enron",
+    "hypothesis": "to phil demoes called enron enron",
+    "score": -79.98147272425484,
+    "word_match_ratio": 0.8,
+    "top_n": [
+      {
+        "text": "to phil demoes called enron enron",
+        "score": -79.98147272425484
+      },
+      {
+        "text": "to phil demoes board enron enron",
+        "score": -80.17127692106538
+      },
+      {
+        "text": "to phil demoes court enron enron",
+        "score": -80.17895376966705
+      },
+      {
+        "text": "to phil demoes toward enron enron",
+        "score": -80.40498584415914
+      },
+      {
+        "text": "to phil demoes port enron enron",
+        "score": -80.50441745677719
+      }
+    ]
+  },
+  {
+    "id": "enron_12",
+    "reference": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+    "hypothesis": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+    "score": -206.7188315736733,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+        "score": -206.7188315736733
+      },
+      {
+        "text": "such 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+        "score": -215.79423121027543
+      },
+      {
+        "text": "seen 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+        "score": -216.10247376933614
+      },
+      {
+        "text": "soon 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+        "score": -216.1700551607555
+      },
+      {
+        "text": "son 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+        "score": -216.2075270309203
+      }
+    ]
+  },
+  {
+    "id": "enron_13",
+    "reference": "of conservation as well as the need to create new sources of energy",
+    "hypothesis": "of conservation as well as the need to create new sources of energy",
+    "score": -136.77625589656222,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "of conservation as well as the need to create new sources of energy",
+        "score": -136.77625589656222
+      },
+      {
+        "text": "if conservation as well as the need to create new sources of energy",
+        "score": -140.28366490228763
+      },
+      {
+        "text": "off conservation as well as the need to create new sources of energy",
+        "score": -140.53074463840485
+      },
+      {
+        "text": "earth conservation as well as the need to create new sources of energy",
+        "score": -140.8205984704611
+      },
+      {
+        "text": "f. conservation as well as the need to create new sources of energy",
+        "score": -141.0072180404992
+      }
+    ]
+  },
+  {
+    "id": "enron_14",
+    "reference": "transfer across its approval of eaf under the electricity declaration",
+    "hypothesis": "transfer across its approval of eaf into the electricity declaration",
+    "score": -149.26000889724054,
+    "word_match_ratio": 0.9,
+    "top_n": [
+      {
+        "text": "transfer across its approval of eaf into the electricity declaration",
+        "score": -149.26000889724054
+      },
+      {
+        "text": "transfer address its approval of eaf into the electricity declaration",
+        "score": -149.5196292270574
+      },
+      {
+        "text": "transfer abuse its approval of eaf into the electricity declaration",
+        "score": -149.81031595984894
+      },
+      {
+        "text": "transfer applause its approval of eaf into the electricity declaration",
+        "score": -149.8605788455051
+      },
+      {
+        "text": "transfer agrees its approval of eaf into the electricity declaration",
+        "score": -149.9088112568685
+      }
+    ]
+  },
+  {
+    "id": "enron_15",
+    "reference": "subject utilities electric deregulation as power prices rise businesses",
+    "hypothesis": "subject utilities electric deregulation as power prices rise businesses",
+    "score": -110.69449416913045,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "subject utilities electric deregulation as power prices rise businesses",
+        "score": -110.69449416913045
+      },
+      {
+        "text": "subject utilities electric deregulation they power prices rise businesses",
+        "score": -116.05962346970404
+      },
+      {
+        "text": "subject utilities electric deregulation as power prices rise businesses'",
+        "score": -119.24154041789348
+      },
+      {
+        "text": "subject utilities electric deregulation as power prices rise business's",
+        "score": -119.24154041789348
+      },
+      {
+        "text": "subject utilities electric deregulation as power prices rose businesses",
+        "score": -120.68756212555314
+      }
+    ]
+  },
+  {
+    "id": "enron_16",
+    "reference": "window to industry financial and risk management tools available from",
+    "hypothesis": "window to industry financial and risk management tools available from",
+    "score": -104.87610611562359,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "window to industry financial and risk management tools available from",
+        "score": -104.87610611562359
+      },
+      {
+        "text": "wants to industry financial and risk management tools available from",
+        "score": -107.6893952649809
+      },
+      {
+        "text": "links to industry financial and risk management tools available from",
+        "score": -108.65029006758182
+      },
+      {
+        "text": "winds to industry financial and risk management tools available from",
+        "score": -109.74140196558831
+      },
+      {
+        "text": "wounds to industry financial and risk management tools available from",
+        "score": -112.22118967038925
+      }
+    ]
+  },
+  {
+    "id": "enron_17",
+    "reference": "independent energy producers association",
+    "hypothesis": "independent energy producers association",
+    "score": -31.646048479793258,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "independent energy producers association",
+        "score": -31.646048479793258
+      },
+      {
+        "text": "independent energy producers' association",
+        "score": -46.55129407448503
+      },
+      {
+        "text": "independent energy produces association",
+        "score": -48.24917780424396
+      },
+      {
+        "text": "independent energy premises association",
+        "score": -48.422177291741285
+      },
+      {
+        "text": "independent energy propitious association",
+        "score": -48.69943616396526
+      }
+    ]
+  },
+  {
+    "id": "enron_18",
+    "reference": "matt to report on anything else of which he is aware",
+    "hypothesis": "back to report on anything else of which he is aware",
+    "score": -129.62097611468175,
+    "word_match_ratio": 0.9090909090909091,
+    "top_n": [
+      {
+        "text": "back to report on anything else of which he is aware",
+        "score": -129.62097611468175
+      },
+      {
+        "text": "got to report on anything else of which he is aware",
+        "score": -130.4072052672473
+      },
+      {
+        "text": "back to report on anything else of when she is aware",
+        "score": -131.19840677224153
+      },
+      {
+        "text": "god to report on anything else of which he is aware",
+        "score": -131.26400128988334
+      },
+      {
+        "text": "top to report on anything else of which he is aware",
+        "score": -131.4925268226056
+      }
+    ]
+  },
+  {
+    "id": "enron_19",
+    "reference": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+    "hypothesis": "tuesday june 19 at 10 a m houston time to discuss this cost saving",
+    "score": -154.81016206951898,
+    "word_match_ratio": 0.9285714285714286,
+    "top_n": [
+      {
+        "text": "tuesday june 19 at 10 a m houston time to discuss this cost saving",
+        "score": -154.81016206951898
+      },
+      {
+        "text": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+        "score": -156.3739136378312
+      },
+      {
+        "text": "tuesday june 19 at 10 a m houston time to discuss this past saving",
+        "score": -156.78871518478832
+      },
+      {
+        "text": "tuesday june 19 at 10 a m houston time to discuss this past haven",
+        "score": -156.91804061777333
+      },
+      {
+        "text": "tuesday june 19 at 10 a m houston time to discuss this past sophia",
+        "score": -157.00843764252195
+      }
+    ]
+  },
+  {
+    "id": "enron_20",
+    "reference": "to michael horning enron communications enron communications",
+    "hypothesis": "to michael horning enron communications enron communications",
+    "score": -76.8400606319029,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "to michael horning enron communications enron communications",
+        "score": -76.8400606319029
+      },
+      {
+        "text": "to michael schillinger enron communications enron communications",
+        "score": -87.04258268058459
+      },
+      {
+        "text": "to michael selena enron communications enron communications",
+        "score": -87.04258268058459
+      },
+      {
+        "text": "to total schillinger enron communications enron communications",
+        "score": -87.0856793785646
+      },
+      {
+        "text": "to total selena enron communications enron communications",
+        "score": -87.0856793785646
+      }
+    ]
+  },
+  {
+    "id": "enron_21",
+    "reference": "we understand that the commission will be obtaining trading data for",
+    "hypothesis": "we understand that the commission will be obtaining trading data for",
+    "score": -130.89158635704345,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "we understand that the commission will be obtaining trading data for",
+        "score": -130.89158635704345
+      },
+      {
+        "text": "we understand that the commission will be obtaining trading paper for",
+        "score": -131.13118626739742
+      },
+      {
+        "text": "we understand that the commission will be empowering trading data for",
+        "score": -131.3310312725107
+      },
+      {
+        "text": "we understand that the commission will be empowering trading paper for",
+        "score": -131.57063118286464
+      },
+      {
+        "text": "we understand that the commission will be obtaining trading data there",
+        "score": -132.43614568970645
+      }
+    ]
+  },
+  {
+    "id": "enron_22",
+    "reference": "br br br br",
+    "hypothesis": "br br br br",
+    "score": -40.31545077167751,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "br br br br",
+        "score": -40.31545077167751
+      }
+    ]
+  },
+  {
+    "id": "enron_23",
+    "reference": "pal parks loan paybacks not available",
+    "hypothesis": "pal parks loan paybacks not available",
+    "score": -66.24999736207562,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "pal parks loan paybacks not available",
+        "score": -66.24999736207562
+      },
+      {
+        "text": "pal parks loan paybacks job available",
+        "score": -77.82573297372605
+      },
+      {
+        "text": "pal parks loan paybacks jack available",
+        "score": -78.01582939305052
+      },
+      {
+        "text": "pal parks loan paybacks notte available",
+        "score": -78.32104065374955
+      },
+      {
+        "text": "pal parks loan paybacks knock available",
+        "score": -78.3785770682399
+      }
+    ]
+  },
+  {
+    "id": "enron_24",
+    "reference": "should you need to modify your account information go to",
+    "hypothesis": "should you need to modify your account information may be",
+    "score": -93.24839959263372,
+    "word_match_ratio": 0.8888888888888888,
+    "top_n": [
+      {
+        "text": "should you need to modify your account information may be",
+        "score": -93.24839959263372
+      },
+      {
+        "text": "said we need to modify your account information may be",
+        "score": -94.20470965497702
+      },
+      {
+        "text": "said you need to modify your account information may be",
+        "score": -95.08710937103282
+      },
+      {
+        "text": "sheet we need to modify your account information may be",
+        "score": -95.30382105988048
+      },
+      {
+        "text": "hit we need to modify your account information may be",
+        "score": -95.76796773193917
+      }
+    ]
+  },
+  {
+    "id": "enron_25",
+    "reference": "simply log on to www ashford com make your selection and enter your gift",
+    "hypothesis": "simply let the to www favored back take your selection and enter your gift",
+    "score": -208.88654109704294,
+    "word_match_ratio": 0.6153846153846154,
+    "top_n": [
+      {
+        "text": "simply let the to www favored back take your selection and enter your gift",
+        "score": -208.88654109704294
+      },
+      {
+        "text": "simply let the to www favored bad time your selection and enter your gift",
+        "score": -209.40698230513385
+      },
+      {
+        "text": "simply let the to www favored bob take your selection and enter your gift",
+        "score": -209.73134212723065
+      },
+      {
+        "text": "simply let the to www favored bought time your selection and enter your gift",
+        "score": -209.80102153267507
+      },
+      {
+        "text": "simply let the to www favored got paid your selection and enter your gift",
+        "score": -209.98300775047682
+      }
+    ]
+  },
+  {
+    "id": "enron_26",
+    "reference": "hartsoe corp enron enron mary hain hou ect ect pallen enron com",
+    "hypothesis": "hartsoe called enron enron mary asia he ect ect pallen enron tom",
+    "score": -199.56986612938903,
+    "word_match_ratio": 0.5555555555555556,
+    "top_n": [
+      {
+        "text": "hartsoe called enron enron mary asia he ect ect pallen enron tom",
+        "score": -199.56986612938903
+      },
+      {
+        "text": "hartsough called enron enron mary asia he ect ect pallen enron tom",
+        "score": -199.56986612938903
+      },
+      {
+        "text": "hartsoe called enron enron mary asia he ect ect pallen enron bob",
+        "score": -199.6996205308371
+      },
+      {
+        "text": "hartsough called enron enron mary asia he ect ect pallen enron bob",
+        "score": -199.6996205308371
+      },
+      {
+        "text": "hartsoe board enron enron mary asia he ect ect pallen enron tom",
+        "score": -199.7596703261996
+      }
+    ]
+  },
+  {
+    "id": "enron_27",
+    "reference": "next day payments for fx currently we are severely hampered because our",
+    "hypothesis": "next day payments for fx currently we are severely hampered because he",
+    "score": -180.38786687309624,
+    "word_match_ratio": 0.9166666666666666,
+    "top_n": [
+      {
+        "text": "next day payments for fx currently we are severely hampered because he",
+        "score": -180.38786687309624
+      },
+      {
+        "text": "next day payments for fx currently we are severely hapgood because he",
+        "score": -180.4689598947179
+      },
+      {
+        "text": "next day payments for fx currently we are severely hotbed because he",
+        "score": -180.60758933082988
+      },
+      {
+        "text": "next day payments for fx currently we are chivalry hampered because he",
+        "score": -180.80375518143222
+      },
+      {
+        "text": "next day payments for fx currently we are chivalry hapgood because he",
+        "score": -180.88484820305388
+      }
+    ]
+  },
+  {
+    "id": "enron_28",
+    "reference": "can you confirm that this is a complete list",
+    "hypothesis": "can you confirm that this is a complete list",
+    "score": -76.86875287721853,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "can you confirm that this is a complete list",
+        "score": -76.86875287721853
+      },
+      {
+        "text": "can you confirm that this is a complete risk",
+        "score": -79.67782249402244
+      },
+      {
+        "text": "can we confirm that this is a complete list",
+        "score": -83.18042956152536
+      },
+      {
+        "text": "man you confirm that this is a complete list",
+        "score": -84.18530001326532
+      },
+      {
+        "text": "catch you confirm that this is a complete list",
+        "score": -84.22840617184217
+      }
+    ]
+  },
+  {
+    "id": "enron_29",
+    "reference": "german law it would probably be very difficult to prove that he has acted",
+    "hypothesis": "cheating you it would probably be very difficult to prove that he has acted",
+    "score": -158.87580253971967,
+    "word_match_ratio": 0.8571428571428571,
+    "top_n": [
+      {
+        "text": "cheating you it would probably be very difficult to prove that he has acted",
+        "score": -158.87580253971967
+      },
+      {
+        "text": "india were it would probably be very difficult to prove that he has acted",
+        "score": -159.02471714650494
+      },
+      {
+        "text": "netting were it would probably be very difficult to prove that he has acted",
+        "score": -159.8368057486142
+      },
+      {
+        "text": "german you it would probably be very difficult to prove that he has acted",
+        "score": -160.27404381401385
+      },
+      {
+        "text": "india you it would probably be very difficult to prove that he has acted",
+        "score": -160.35048546320263
+      }
+    ]
+  },
+  {
+    "id": "enron_30",
+    "reference": "am sure the tape or whatever was not made in one sitting",
+    "hypothesis": "am sure the time or whatever was not paid in one sitting",
+    "score": -142.88965600963178,
+    "word_match_ratio": 0.8333333333333334,
+    "top_n": [
+      {
+        "text": "am sure the time or whatever was not paid in one sitting",
+        "score": -142.88965600963178
+      },
+      {
+        "text": "am sure the time or recover was not paid in one sitting",
+        "score": -144.38397289067666
+      },
+      {
+        "text": "am sure the time or whatever was not paid in one second",
+        "score": -146.06152992134685
+      },
+      {
+        "text": "am sure the time or whatever was not made in one sitting",
+        "score": -147.0375388793742
+      },
+      {
+        "text": "am sure the time or whatever was not paid in one shipping",
+        "score": -147.07284611777828
+      }
+    ]
+  },
+  {
+    "id": "enron_31",
+    "reference": "outage test dev maintenance for multiple servers",
+    "hypothesis": "open must give maintenance for multiple service",
+    "score": -99.13515991852915,
+    "word_match_ratio": 0.42857142857142855,
+    "top_n": [
+      {
+        "text": "open must give maintenance for multiple service",
+        "score": -99.13515991852915
+      },
+      {
+        "text": "open must move maintenance for multiple service",
+        "score": -99.17790354351988
+      },
+      {
+        "text": "idea must give maintenance for multiple service",
+        "score": -99.23297028337245
+      },
+      {
+        "text": "idea must move maintenance for multiple service",
+        "score": -99.27571390836316
+      },
+      {
+        "text": "open best move maintenance for multiple service",
+        "score": -99.38988059967645
+      }
+    ]
+  },
+  {
+    "id": "enron_32",
+    "reference": "here is a new file for 12 15",
+    "hypothesis": "here is a new file for 12 15",
+    "score": -81.38349669896355,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "here is a new file for 12 15",
+        "score": -81.38349669896355
+      },
+      {
+        "text": "here as a new file for 12 15",
+        "score": -85.37622486974541
+      },
+      {
+        "text": "hall is a new file for 12 15",
+        "score": -85.72482523424509
+      },
+      {
+        "text": "hair is a new file for 12 15",
+        "score": -86.00504610322378
+      },
+      {
+        "text": "sell as a new file for 12 15",
+        "score": -86.61653485043904
+      }
+    ]
+  },
+  {
+    "id": "enron_33",
+    "reference": "from jeff dasovich on 06 19 2001 05 49 pm cdt",
+    "hypothesis": "from jeff dasovich on 06 19 2001 05 49 pm cdt",
+    "score": -128.77821997916305,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "from jeff dasovich on 06 19 2001 05 49 pm cdt",
+        "score": -128.77821997916305
+      },
+      {
+        "text": "from jeff dasovich on 06 19 2001 05 49 didn't cdt",
+        "score": -139.6739497825742
+      },
+      {
+        "text": "from jeff dasovich on 06 19 2001 05 49 turned cdt",
+        "score": -139.71907786887675
+      },
+      {
+        "text": "from jeff dasovich on 06 19 2001 05 49 current cdt",
+        "score": -139.94386388820726
+      },
+      {
+        "text": "from jeff dasovich on 06 19 2001 05 49 meant cdt",
+        "score": -139.9517080308379
+      }
+    ]
+  },
+  {
+    "id": "enron_34",
+    "reference": "came from aggressive buying from a believed to be large northwestern",
+    "hypothesis": "made from aggressive going from a believed to be large northwestern",
+    "score": -153.97333458002817,
+    "word_match_ratio": 0.8,
+    "top_n": [
+      {
+        "text": "made from aggressive going from a believed to be large northwestern",
+        "score": -153.97333458002817
+      },
+      {
+        "text": "came from aggressive going from a believed to be large northwestern",
+        "score": -154.0379785513155
+      },
+      {
+        "text": "made from oppressive going from a believed to be large northwestern",
+        "score": -154.2627183766154
+      },
+      {
+        "text": "came from oppressive going from a believed to be large northwestern",
+        "score": -154.32736234790275
+      },
+      {
+        "text": "time from aggressive going from a believed to be large northwestern",
+        "score": -154.36691796970416
+      }
+    ]
+  },
+  {
+    "id": "enron_35",
+    "reference": "in demand ppv's kingpin player was already talking to affiliates about",
+    "hypothesis": "on demand ppv's pending plane was already begun to affiliates about",
+    "score": -170.943437974925,
+    "word_match_ratio": 0.6363636363636364,
+    "top_n": [
+      {
+        "text": "on demand ppv's pending plane was already begun to affiliates about",
+        "score": -170.943437974925
+      },
+      {
+        "text": "in demand ppv's pending plane was already begun to affiliates about",
+        "score": -171.0350743962535
+      },
+      {
+        "text": "on demand ppv's pending brown was already begun to affiliates about",
+        "score": -171.06452501976423
+      },
+      {
+        "text": "on demand ppv's bending plane was already begun to affiliates about",
+        "score": -171.08206741103697
+      },
+      {
+        "text": "in demand ppv's pending brown was already begun to affiliates about",
+        "score": -171.15616144109276
+      }
+    ]
+  },
+  {
+    "id": "enron_36",
+    "reference": "fax 213 624 0643",
+    "hypothesis": "that's 213 624 0643",
+    "score": -54.74423381586115,
+    "word_match_ratio": 0.75,
+    "top_n": [
+      {
+        "text": "that's 213 624 0643",
+        "score": -54.74423381586115
+      },
+      {
+        "text": "facts 213 624 0643",
+        "score": -54.897273915501145
+      },
+      {
+        "text": "fax 213 624 0643",
+        "score": -54.89997436695513
+      },
+      {
+        "text": "fats 213 624 0643",
+        "score": -55.20156774339878
+      },
+      {
+        "text": "fox 213 624 0643",
+        "score": -55.293474209274464
+      }
+    ]
+  },
+  {
+    "id": "enron_37",
+    "reference": "sent monday january 22 2001 11 12 am",
+    "hypothesis": "sent monday january 22 2001 11 12 am",
+    "score": -77.10499084348814,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "sent monday january 22 2001 11 12 am",
+        "score": -77.10499084348814
+      },
+      {
+        "text": "sent monday january 22 2001 11 12 at",
+        "score": -82.62680254192388
+      },
+      {
+        "text": "sent monday january 22 2001 11 12 add",
+        "score": -86.54831287647976
+      },
+      {
+        "text": "sent monday january 22 2001 11 12 odd",
+        "score": -86.68694231259174
+      },
+      {
+        "text": "sent monday january 22 2001 11 12 ad",
+        "score": -86.9467989094178
+      }
+    ]
+  },
+  {
+    "id": "enron_38",
+    "reference": "natural gas futures prices",
+    "hypothesis": "natural gas futures prices",
+    "score": -37.070563020328066,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "natural gas futures prices",
+        "score": -37.070563020328066
+      },
+      {
+        "text": "natural gas futures places",
+        "score": -39.741306655287566
+      },
+      {
+        "text": "natural gas futures crisis",
+        "score": -39.780996843032334
+      },
+      {
+        "text": "natural gas futures crises",
+        "score": -40.0534362049405
+      },
+      {
+        "text": "natural gas futures gracious",
+        "score": -40.22289577701794
+      }
+    ]
+  },
+  {
+    "id": "enron_39",
+    "reference": "fax 301 280 6601",
+    "hypothesis": "that's 301 280 6601",
+    "score": -54.60560437974916,
+    "word_match_ratio": 0.75,
+    "top_n": [
+      {
+        "text": "that's 301 280 6601",
+        "score": -54.60560437974916
+      },
+      {
+        "text": "facts 301 280 6601",
+        "score": -54.75864447938916
+      },
+      {
+        "text": "fats 301 280 6601",
+        "score": -55.062938307286785
+      },
+      {
+        "text": "fox 301 280 6601",
+        "score": -55.15484477316248
+      },
+      {
+        "text": "fogg's 301 280 6601",
+        "score": -55.43210364538646
+      }
+    ]
+  },
+  {
+    "id": "enron_40",
+    "reference": "delete all occurances of this email from your mail box immediately",
+    "hypothesis": "married or occurances of this email from your mail box immediately",
+    "score": -152.69852652594525,
+    "word_match_ratio": 0.8181818181818182,
+    "top_n": [
+      {
+        "text": "married or occurances of this email from your mail box immediately",
+        "score": -152.69852652594525
+      },
+      {
+        "text": "merit or occurances of this email from your mail box immediately",
+        "score": -153.16380358414744
+      },
+      {
+        "text": "buried or occurances of this email from your mail box immediately",
+        "score": -153.25918839856553
+      },
+      {
+        "text": "married or occurances of this email from your mail cox immediately",
+        "score": -153.2810344589065
+      },
+      {
+        "text": "derrick or occurances of this email from your mail box immediately",
+        "score": -153.40959613824316
+      }
+    ]
+  },
+  {
+    "id": "enron_41",
+    "reference": "for five year contracts or 69 for 10 year contracts the legislature also",
+    "hypothesis": "for five year contracts or 69 for 10 year contracts the legislature also",
+    "score": -174.42187011644373,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "for five year contracts or 69 for 10 year contracts the legislature also",
+        "score": -174.42187011644373
+      },
+      {
+        "text": "for five year contracts all 69 for 10 year contracts the legislature also",
+        "score": -175.54729157599303
+      },
+      {
+        "text": "for five year contracts or 69 for 10 year contracts for legislature also",
+        "score": -179.1677420366928
+      },
+      {
+        "text": "for five year contracts all 69 for 10 year contracts for legislature also",
+        "score": -180.29316349624207
+      },
+      {
+        "text": "for five year contracts or 69 for 10 year contracts the legislature allies",
+        "score": -182.16139604452923
+      }
+    ]
+  },
+  {
+    "id": "enron_42",
+    "reference": "units of ena ebs and enron investment partners additionally the enron",
+    "hypothesis": "units of any ebs and enron investment partners additionally the enron",
+    "score": -158.39759072645285,
+    "word_match_ratio": 0.9,
+    "top_n": [
+      {
+        "text": "units of any ebs and enron investment partners additionally the enron",
+        "score": -158.39759072645285
+      },
+      {
+        "text": "units if any ebs and enron investment partners additionally the enron",
+        "score": -159.8560105988132
+      },
+      {
+        "text": "units of any ebs and enron investment partners additionally an enron",
+        "score": -160.30474905923828
+      },
+      {
+        "text": "units off any ebs and enron investment partners additionally the enron",
+        "score": -160.8623700765854
+      },
+      {
+        "text": "units if any ebs and enron investment partners additionally an enron",
+        "score": -161.76316893159864
+      }
+    ]
+  },
+  {
+    "id": "enron_43",
+    "reference": "144 25 179 66 by gmgw01 oraclecorp com 8 8 8 sun 8 8 8 with esmtp id",
+    "hypothesis": "144 25 179 66 by gmgw01 oraclecorp top 8 8 8 sun 8 8 8 with esmtp it",
+    "score": -260.28920387035896,
+    "word_match_ratio": 0.8461538461538461,
+    "top_n": [
+      {
+        "text": "144 25 179 66 by gmgw01 oraclecorp top 8 8 8 sun 8 8 8 with esmtp it",
+        "score": -260.28920387035896
+      },
+      {
+        "text": "144 25 179 66 by gmgw01 oraclecorp top 8 8 8 sun 8 8 8 with esmtp him",
+        "score": -260.5306845382435
+      },
+      {
+        "text": "144 25 179 66 by gmgw01 oraclecorp top 8 8 8 sun 8 8 8 with esmtp up",
+        "score": -260.5959276855343
+      },
+      {
+        "text": "144 25 179 66 by gmgw01 oraclecorp doc 8 8 8 sun 8 8 8 with esmtp it",
+        "score": -260.6004337272872
+      },
+      {
+        "text": "144 25 179 66 by gmgw01 oraclecorp cap 8 8 8 sun 8 8 8 with esmtp it",
+        "score": -260.8153000283594
+      }
+    ]
+  },
+  {
+    "id": "enron_44",
+    "reference": "subject re time stamp on stock quotes",
+    "hypothesis": "subject re time stamp on stock quotes",
+    "score": -76.77286000919527,
+    "word_match_ratio": 1.0,
+    "top_n": [
+      {
+        "text": "subject re time stamp on stock quotes",
+        "score": -76.77286000919527
+      },
+      {
+        "text": "subject re time stamp the stock trades",
+        "score": -78.93111276006218
+      },
+      {
+        "text": "subject re time stamp the stock quotes",
+        "score": -79.24978615341135
+      },
+      {
+        "text": "subject re time stamp on stock trades",
+        "score": -80.51612743558643
+      },
+      {
+        "text": "subject re time stamp on stock breaks",
+        "score": -80.99611886186449
+      }
+    ]
+  },
+  {
+    "id": "enron_45",
+    "reference": "massey said that agency's investigation of overcharges for january also",
+    "hypothesis": "basu said that agencies investigation of overcharges for january also",
+    "score": -155.30750039541908,
+    "word_match_ratio": 0.8,
+    "top_n": [
+      {
+        "text": "basu said that agencies investigation of overcharges for january also",
+        "score": -155.30750039541908
+      },
+      {
+        "text": "posse said that agencies investigation of overcharges for january also",
+        "score": -155.51045835896835
+      },
+      {
+        "text": "basu said that agency's investigation of overcharges for january also",
+        "score": -155.65833440848715
+      },
+      {
+        "text": "pasha said that agencies investigation of overcharges for january also",
+        "score": -155.7703149557944
+      },
+      {
+        "text": "posse said that agency's investigation of overcharges for january also",
+        "score": -155.86129237203642
+      }
+    ]
+  },
+  {
+    "id": "enron_46",
+    "reference": "gasper hou ect ect john h harrison hou ect ect michael philips hou ect ect",
+    "hypothesis": "master he ect ect john h harrison he ect ect michael philips he ect ect",
+    "score": -234.98342939014918,
+    "word_match_ratio": 0.75,
+    "top_n": [
+      {
+        "text": "master he ect ect john h harrison he ect ect michael philips he ect ect",
+        "score": -234.98342939014918
+      },
+      {
+        "text": "master he ect ect john h harrison he ect ect michael philips her ect ect",
+        "score": -235.2125875599378
+      },
+      {
+        "text": "master he ect ect john h harrison her ect ect michael philips he ect ect",
+        "score": -235.2125875599378
+      },
+      {
+        "text": "master her ect ect john h harrison he ect ect michael philips he ect ect",
+        "score": -235.2125875599378
+      },
+      {
+        "text": "master he ect ect john h harrison she ect ect michael philips he ect ect",
+        "score": -235.22453140687813
+      }
+    ]
+  },
+  {
+    "id": "enron_47",
+    "reference": "payment agreement with st mary's production llc which provides for the",
+    "hypothesis": "moment agreement with split carries production llc which provides for the",
+    "score": -156.33308126250256,
+    "word_match_ratio": 0.7272727272727273,
+    "top_n": [
+      {
+        "text": "moment agreement with split carries production llc which provides for the",
+        "score": -156.33308126250256
+      },
+      {
+        "text": "payment agreement with split carries production llc which provides for the",
+        "score": -156.64008918697863
+      },
+      {
+        "text": "potent agreement with split carries production llc which provides for the",
+        "score": -156.99470265422178
+      },
+      {
+        "text": "diamond agreement with split carries production llc which provides for the",
+        "score": -157.01825926135308
+      },
+      {
+        "text": "tightened agreement with split carries production llc which provides for the",
+        "score": -157.07579567584344
+      }
+    ]
+  },
+  {
+    "id": "enron_48",
+    "reference": "he said annual contracts for physical baseload power for 2002 were trading daily up to 30 companies participated in the french market",
+    "hypothesis": "he said annual contracts for physical baseload power for 2002 you trading daily it to 30 companies participated in the future market",
+    "score": -336.77614681708167,
+    "word_match_ratio": 0.8571428571428571,
+    "top_n": [
+      {
+        "text": "he said annual contracts for physical baseload power for 2002 you trading daily it to 30 companies participated in the future market",
+        "score": -336.77614681708167
+      },
+      {
+        "text": "she said annual contracts for physical baseload power for 2002 you trading daily it to 30 companies participated in the future market",
+        "score": -337.5000802075408
+      },
+      {
+        "text": "he said filial contracts for physical baseload power for 2002 you trading daily it to 30 companies participated in the future market",
+        "score": -337.6826667157123
+      },
+      {
+        "text": "he should annual contracts for physical baseload power for 2002 you trading daily it to 30 companies participated in the future market",
+        "score": -337.8842369481648
+      },
+      {
+        "text": "who said annual contracts for physical baseload power for 2002 you trading daily it to 30 companies participated in the future market",
+        "score": -338.05993879808415
+      }
+    ]
+  },
+  {
+    "id": "enron_49",
+    "reference": "7 elimination of affiliate setoff pages 8 9",
+    "hypothesis": "7 elimination of affiliate setoff minus 8 9",
+    "score": -122.80181224966276,
+    "word_match_ratio": 0.875,
+    "top_n": [
+      {
+        "text": "7 elimination of affiliate setoff minus 8 9",
+        "score": -122.80181224966276
+      },
+      {
+        "text": "7 elimination of affiliate setoff counties 8 9",
+        "score": -125.00134662546105
+      },
+      {
+        "text": "7 elimination of affiliate setoff pages 8 9",
+        "score": -125.0256187968619
+      },
+      {
+        "text": "7 elimination of affiliate setoff painters 8 9",
+        "score": -125.19942636626662
+      },
+      {
+        "text": "7 elimination of affiliate setoff danish 8 9",
+        "score": -125.29652792942296
+      }
+    ]
+  }
+]

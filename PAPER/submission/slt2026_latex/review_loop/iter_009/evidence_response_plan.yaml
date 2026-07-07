@@ -1,0 +1,15 @@
+responses:
+  - issue: I-deploy-latency-incomplete
+    evidence:
+      - supplement/evidence/deployment_summary.json
+      - supplement/evidence/deployment_summary.csv
+    manuscript: Table~\ref{tab:deploy}, macros Deploy*
+  - issue: I-no-live-path
+    evidence:
+      - supplement/evidence/live_pipeline_summary.json
+      - supplement/evidence/live_pipeline_summary.csv
+    manuscript: Section~\ref{sec:results} live decode paragraph
+  - issue: I-single-map-only
+    evidence:
+      - supplement/evidence/map_generalization.csv
+    manuscript: Table~\ref{tab:map_gen}

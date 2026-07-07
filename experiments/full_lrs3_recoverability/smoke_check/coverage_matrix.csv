@@ -1,0 +1,3 @@
+area,planned_field,planned_value,observed,observed_value,run_scale,status,blocker
+random_map_distribution,K/family/seeds,K=4;family=random_balanced;seeds=1,True,1,full,complete,
+random_map_distribution,K/family/seeds,K=4;family=random_unbalanced;seeds=1,True,1,full,complete,

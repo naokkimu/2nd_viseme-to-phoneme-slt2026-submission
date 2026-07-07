@@ -1,0 +1,63 @@
+\documentclass{article}
+\usepackage{booktabs,graphicx,siunitx}
+\usepackage[margin=20mm]{geometry}
+\title{VSR/AVSR デコーディング調査サマリ}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{表A：手法×ベースライン比較（抜粋）}
+\begin{table}[h]
+\centering
+\begin{tabular}{lllc}
+\toprule
+研究 & データセット & 手法 & 結果 \\
+\midrule
+\cite{afouras_deepavsr2018a} & LRS2 & CTC + RNN-LM (shallow) & 65.0$\to$54.7 WER (V-only) \\
+\cite{afouras_deepavsr2018a} & LRS3 & CTC + RNN-LM (shallow) & 74.7$\to$66.3 WER (V-only) \\
+\cite{ma_conformer_avsr2021a} & LRS3 v0.4 & CTC/Attn + Transformer LM & V 43.3, A 2.3, AV 2.3 WER \\
+\cite{shillingford_lsvsr2018a} & LSVSR & Phoneme $\to$ WFST & V-only 40.9 WER \\
+\cite{shi_avhubert2022a} & LRS3 & CTC + (opt) LM & V-only 32.5$\to$26.9 WER \\
+\cite{burchi_avec2023a} & LRS2/LRS3 & AVEC + LM & 2.3 / 1.8 WER (AV) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{表B：データセット×指標×圧縮有無（抜粋）}
+\begin{table}[h]
+\centering
+\begin{tabular}{llll}
+\toprule
+研究 & データセット & 指標 & 圧縮(Viseme) \\
+\midrule
+\cite{assael_lipnet2016a} & GRID & Sentence Acc (95.2\%) & なし（文字） \\
+\cite{chung_wlas2017a} & LRS & WER/CER/BLEU & なし（文字） \\
+\cite{afouras_deepavsr2018a} & LRS2/LRS3 & WER & なし（文字） \\
+\cite{shillingford_lsvsr2018a} & LSVSR & WER & なし（音素→WFST） \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{表C：LM種別×統合様式（抜粋）}
+\begin{table}[h]
+\centering
+\begin{tabular}{lll}
+\toprule
+研究 & LM種別 & 統合様式 \\
+\midrule
+\cite{heafield_kenlm2011a} & n-gram (KenLM) & CTCビーム/辞書WFST \\
+\cite{afouras_deepavsr2018a} & RNN-LM (word) & Shallow fusion \\
+\cite{ma_conformer_avsr2021a} & Transformer LM (grapheme) & Shallow/Rescore \\
+\cite{pytorch_torchaudio_ctc2022a} & n-gram (KenLM) & CTC+Lexiconビーム \\
+\cite{icefall_shallowfusion2023a} & RNNLM / n-gram & Shallow fusion 指針 \\
+\cite{fiscus_rover1997a} & なし & ROVER (投票) \\
+\cite{goel_mbr2000a} & なし & MBR (期待損失最小) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\bibliographystyle{IEEEtran}
+\bibliography{survey_refs}
+\end{document}

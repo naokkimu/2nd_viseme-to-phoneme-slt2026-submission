@@ -1,0 +1,85 @@
+% Supplementary implementation, preprocessing, and reproducibility details
+% This file is intended to be included (e.g., via \input) into the main paper.
+
+\section{Additional Implementation, Preprocessing, and Reproducibility}
+\label{sec:addition}
+
+\subsection{Data and Preprocessing}
+\label{sec:addition:data}
+We fix a public subset of LRS3 with clip length \(\leq 4\,\mathrm{s}\), \(N{=}500\) utterances (deterministic sampling; seed 42), stored in \texttt{data/public\_lrs3\_500.json}. Text normalization follows the evaluation harness (see \texttt{src/test\_evaluation.py}): lowercasing, removal of punctuation except apostrophes, and whitespace canonicalization (single spaces). The three beam runs (length penalties \(\alpha\in\{-0.2,0.0,0.3\}\)) yield per-utterance $N$-best JSON files which we merge into a union and deduplicate by canonicalized hypothesis text; this produces an intersection size of 498 utterances after removing duplications/missing entries in the union (\texttt{experiments/nbest\_pub/merged\_pub.json}).
+
+\subsection{Candidate Union and Top-$K$ Selection}
+\label{sec:addition:union}
+We merge the three $N$-best lists using \texttt{tools/merge\_nbest.py}, which keeps the best beam score per unique candidate string across $\alpha$. For each utterance we then sort candidates by the best beam score attained over $\alpha$ and select Top-$K$ (we use $K\in\{20,30\}$ in our main conditions). Ties fall back to the stable input order from the merged JSON. All operations are deterministic.
+
+\subsection{LLM Scoring and Normalization}
+\label{sec:addition:llm}
+We use a deterministic chat LLM for per-utterance candidate plausibility scoring (\texttt{src/llm\_reranking.py}). Configuration: \texttt{model=gpt-4o}, \texttt{temperature=0}, \texttt{max\_tokens=1000}. The prompt requests a JSON object of scalar scores (0--10) for the presented candidates only, with no free-form text. API connectivity honors \texttt{OPENAI\_BASE\_URL} (corporate proxy) and \texttt{OPENAI\_TIMEOUT} (default 60\,s). Responses are cached in \texttt{llm\_cache.json} keyed by a sorted candidate list to guarantee idempotence. If the number of returned scores mismatches the number of inputs, we pad/truncate; if all scores are equal, we fall back to a uniform distribution. Scores are min--max normalized to \([0,1]\) and renormalized to sum to 1 per utterance. In fusion (\S\ref{sec:method}), only the \emph{rank ordering} induced by these scores is consumed (not magnitudes).
+
+\subsection{KenLM Phonotactics: Setup and Statistics}
+\label{sec:addition:kenlm}
+We use a pruned 5-gram ARPAbet LM (modified Kneser--Ney, pruning \texttt{0 0 1 1 2}) stored as \texttt{models/phoneme-5gram.klm}. Candidate strings are phonemized with \texttt{phonemizer} (\texttt{espeak} backend; fallback to token-level splitting if unavailable) and scored with average log-probability per token (Eq.~(\ref{eq:lmscore})). The corresponding \texttt{.arpa} reports the following $n$-gram counts:
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \caption{KenLM 5-gram (\texttt{phoneme-5gram.arpa}) statistics.}
+  \label{tab:kenlm_stats}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Order & 1 & 2 & 3 & 4 & 5 \\
+    \midrule
+    Count & 26 & 516 & 2979 & 4939 & 1862 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+Vocabulary is ARPAbet (26 types in this build); out-of-vocabulary tokens back off per KenLM defaults. The LM is memory-resident and queried $K$ times per reranked utterance.
+
+\subsection{RRF Configuration and Gating}
+\label{sec:addition:rrf}
+Ranks from \textsf{beam}, \textsf{llm}, and \textsf{lm} are fused by reciprocal rank fusion (Eq.~(\ref{eq:rrf})) with damping \(k{=}60\). We use \(w_{\textsf{beam}}{=}w_{\textsf{llm}}{=}1\) and \(w_{\textsf{lm}}{=}\lambda\) (default \(\lambda{=}1\)). To focus edits and bound LLM cost, we gate reranking to utterances with tokenized length \(\leq 12\) (outside the gate we return the beam-best).
+
+\subsection{Statistical Procedures, Tie Handling, and Sample Sizes}
+\label{sec:addition:stats}
+We compute 95\% CIs for mean $\Delta$SeqAcc via paired bootstrap (2000 resamples; percentile interval). Unless otherwise noted, statistics operate on the intersection of references and merged $N$-best by \texttt{original} (\(N{=}498\)). Sign tests discard ties. ExactAcc flips use McNemar with two-sided exact $p$.
+\begin{itemize}\itemsep0pt
+  \item Baseline SeqAcc on LRS3-500: \(\mathbf{0.6873}\) with 95\% CI \([0.6716,\,0.7031]\), \(N{=}500\) (\texttt{reports\_pub/ci.json}).
+  \item RRF (no LM): sign test wins \(=140\), losses \(=37\), effective \(N{=}177\); McNemar on ExactAcc flips: \(b{=}24\), \(c{=}2\), \(p\approx5.25\times10^{-6}\) (\texttt{reports\_pub/mcnemar.json}).
+  \item RRF+KenLM: sign test wins \(=145\), losses \(=47\), ties \(=306\) on \(N{=}498\) (public summary; same merged $N$-best pool).
+\end{itemize}
+All rounding is to two decimals unless exact values are shown in scientific notation.
+
+\subsection{Latency and Resource Footprint}
+\label{sec:addition:latency}
+We report per-utterance latencies on the 498-utterance intersection used for public summaries (\texttt{reports\_pub/latency.json}). Overall bookkeeping p50 is \(0.100\,\mathrm{ms}\) (p95 \(0.220\,\mathrm{ms}\)). Component breakdown is small compared to model inference and beam search:
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \caption{Per-utterance latency breakdown (ms).}
+  \label{tab:latency}
+  \begin{tabular}{lrr}
+    \toprule
+    Component & p50 & p95 \\
+    \midrule
+    KenLM & 0.032 & 0.080 \\
+    RRF   & 0.067 & 0.103 \\
+    Overall bookkeeping & 0.100 & 0.220 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+Token usage for the public run totals \(30{,}105\) tokens (prompt 26{,}641, completion 3{,}464); with a local/proxy backend, measured USD cost is 0.0 (\texttt{reports\_pub/cost.json}).
+
+\subsection{Determinism, Caching, and Fallbacks}
+\label{sec:addition:determinism}
+All steps are deterministic given the fixed public subset and seeds. LLM calls are temperature 0 with caching by sorted candidate lists; on score parsing failures we assign uniform scores, which reduces fusion to \textsf{beam} (and \textsf{lm} if available). The reranking harness logs per-source ranks and fused outputs for auditability. Data flow, artifact locations, and canonical commands are documented in \texttt{docs/DATA\_PROCESS\_FLOW.md}.
+
+\subsection{Reproducibility Pointers}
+\label{sec:addition:repro}
+Key scripts and artifacts:
+\begin{itemize}\itemsep0pt
+  \item Public subset: \texttt{tools/make\_public\_subset.py} \(\rightarrow\) \texttt{data/public\_lrs3\_500.json}.
+  \item $N$-best generation and union: \texttt{src/test\_evaluation.py} (three \(\alpha\)) and \texttt{tools/merge\_nbest.py}.
+  \item Reranking w/ RRF and KenLM: \texttt{src/test\_improved\_reranking.py} (\texttt{--rrf --topk 30 --max\_len 12 --rrf\_k 60 --kenlm\_lambda 1.0}).
+  \item Statistics: \texttt{tools/ci\_bootstrap.py}, \texttt{tools/mcnemar.py}, \texttt{tools/wer\_paired.py} \(\rightarrow\) \texttt{reports\_pub/*.json}.
+  \item Latency/cost: \texttt{tools/profile.py} \(\rightarrow\) \texttt{reports\_pub/latency.json}; \texttt{tools/cost\_from\_logs.py} \(\rightarrow\) \texttt{reports\_pub/cost.json}.
+\end{itemize}
+These details complement \S\ref{sec:method} and \S\ref{sec:setup} by making pipeline choices, gating, normalization, and artifacts explicit for replication.

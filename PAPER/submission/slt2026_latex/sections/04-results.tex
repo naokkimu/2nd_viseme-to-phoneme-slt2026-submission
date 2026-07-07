@@ -1,0 +1,129 @@
+\section{Main Results}
+\label{sec:results}
+
+All headline metrics use the pub500 merged pool ($N{=}\EvalN$).
+Baseline beam-best SeqAcc is \textbf{\SeqAccBase\%}.
+Results proceed from fixed-pool mechanism (component rows) through runtime cost to map and
+budget sweeps.
+
+\textbf{Bundled pre-selected configs.}
+RRF (no LM; $K{=}20$, no gate) reaches \textbf{\SeqAccRRF\%} (+\textbf{\DeltaRRF} points;
+95\% CI [\textbf{+\CIloRRF}, \textbf{+\CIhiRRF}]; \textbf{\DegradeRRF\%} degrade).
+This setup uses a narrower pool and omits KenLM; it establishes that beam+LLM RRF alone
+recovers most of the headline lift before adding phonotactic ranks or widening $K$.
+RRF+KenLM ($K{=}30$, gate $\leq 12$, $\lambda{=}1$) matches the fixed-pool row below:
+\textbf{\SeqAccRRFKenLM\%} (+\textbf{\DeltaRRFKenLM}; CI [\textbf{+\CIloKen}, \textbf{+\CIhiKen}];
+\textbf{\DegradeKenLM\%} degrade).
+Sign test (beam vs RRF+KenLM): wins\,\SignWins, losses\,\SignLoss,
+$p=\mathbf{\Psign}$, Cliff's $\delta=\CliffsDelta$.
+The bundled pair therefore spans a lower-flip-rate RRF-only point and a gated wide-pool
+operating point selected under the flip-rate cap in Section~\ref{sec:setup}.
+
+\textbf{Fixed-pool component and baseline rows} (Table~\ref{tab:component_isolation}):
+Top-$K{=}30$, gate $\leq 12$, identical stored pool per row.
+This table is the canonical factorial summary: LLM-only reranking explains the full
++2.57~pt gain; KenLM-only is null (+0.00~pt); RRF+KenLM \emph{matches} LLM-only exactly.
+RRF (beam+LLM) reaches +2.08~pt; score fusion reaches \SeqAccFusion\%
+(+\DeltaFusion~pt) with lower flip rate (\DegradeFusion\%).
+For runtime use under a flip-rate cap, score fusion offers similar SeqAcc with lower
+flip rate (Table~\ref{tab:component_isolation}).
+
+\begin{table}[t]
+\centering
+\caption{Component baselines on pub500 stored pool ($K{=}30$, gate $\leq 12$; $N{=}\EvalN$).}
+\label{tab:component_isolation}
+\scriptsize
+\setlength{\tabcolsep}{0pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+System & Acc [\%] & $\Delta$ & Deg [\%] & Chg [\%] \\
+\midrule
+Beam       & \SeqAccBase    & 0.00           & 0.0 & 0.0  \\
+KenLM      & \SeqAccBase    & 0.00           & 0.0 & 0.0  \\
+RRF+LLM    & 70.80          & +2.08          & 4.6 & 35.3 \\
+Scr.\ fus. & \SeqAccFusion  & +\DeltaFusion  & \DegradeFusion & 35.7 \\
+LLM-only   & \SeqAccLLM     & +\DeltaLLM     & \DegradeKenLM & \ChangedKenLM \\
+RRF+KenLM  & \SeqAccRRFKenLM& +\DeltaRRFKenLM& \DegradeKenLM & \ChangedKenLM \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Live decode path (no stored pool).}
+Regenerating beam hypotheses on-the-fly and reranking in one pass yields beam SeqAcc
+68.74\% and RRF+KenLM \LiveSeqAcc\% (+\LiveDelta~pt vs.\ live beam; $N{=}\EvalN$),
+within 0.1~pt of the stored-pool headline row.
+Median wall-clock is \LiveBeamMs\,ms/utt for beam and \LiveTotalMs\,ms/utt for cached
+RRF+KenLM (Table~\ref{tab:deploy}); uncached gated reranking on a 40-clip subset
+medians at \LiveUncachedTotalMs\,ms/utt end-to-end.
+Table~\ref{tab:live_stored} contrasts stored-pool and live regenerated metrics on the same
+protocol ($K{=}30$, gate $\leq 12$).
+Live RRF+KenLM reuses warm caches from prior stored-pool scoring (4/498 misses).
+
+\begin{table}[t]
+\centering
+\caption{Stored-pool vs.\ live regenerated decode ($K{=}30$, gate $\leq 12$; $N{=}\EvalN$).}
+\label{tab:live_stored}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Path & Beam [\%] & RRF+KenLM [\%] & $\Delta$ [pt] \\
+\midrule
+Stored pool  & 68.72 & 71.29 & +2.57 \\
+Live beam    & 68.74 & 71.22 & +2.48 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Map sensitivity.}
+Table~\ref{tab:map_gen_full} repeats the fixed-pool protocol on \MapMediumTwelve,
+\MapLightFifteen, and \MapStrongNine{} maps.
+RRF+KenLM gains range +2.15 to +3.14~pt; \MapMediumTwelve{} shows the largest lift
+(+3.14~pt) at similar flip rate (5.4\%).
+\MapStrongNine{} matches the anchor numerically, so we treat it as the same effective pool on
+pub500 rather than independent ninth-class redesign.
+\MapLightFifteen{} and \MapMediumTwelve{} shift absolute SeqAcc upward because their stored
+pools were built under different maps.
+Reranking deltas remain in the same +2--3~pt band.
+
+\begin{table}[t]
+\centering
+\caption{Map-generalization matrix ($K{=}30$, gate $\leq 12$; $N{=}\EvalN$).
+  \MapStrongNine{} duplicates anchor on pub500 and is omitted.}
+\label{tab:map_gen_full}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}l@{\hspace{2pt}}lcccc@{}}
+\toprule
+Map & System & Acc [\%] & $\Delta$ & Deg [\%] & Chg [\%] \\
+\midrule
+medium compression & Beam         & 68.72 & 0.00 & 0.0 & 0.0 \\
+                     & LLM-only     & 71.29 & 2.57 & 5.2 & 41.4 \\
+                     & Score fusion & 71.07 & 2.35 & 3.8 & 35.7 \\
+                     & RRF+KenLM    & 71.29 & 2.57 & 5.2 & 41.4 \\
+medium-12            & Beam         & 75.13 & 0.00 & 0.0 & 0.0 \\
+                     & LLM-only     & 78.26 & 3.14 & 5.4 & 43.2 \\
+                     & Score fusion & 77.89 & 2.76 & 5.2 & 39.2 \\
+                     & RRF+KenLM    & 78.26 & 3.14 & 5.4 & 43.2 \\
+light-15             & Beam         & 75.01 & 0.00 & 0.0 & 0.0 \\
+                     & LLM-only     & 77.21 & 2.20 & 6.0 & 37.8 \\
+                     & Score fusion & 77.03 & 2.03 & 4.6 & 32.1 \\
+                     & RRF+KenLM    & 77.16 & 2.15 & 6.0 & 37.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Statistical significance and flip structure.}
+The +2.57~pt SeqAcc gain is paired across clips: sign test wins\,\SignWins,
+losses\,\SignLoss ($p=\mathbf{\Psign}$), with Cliff's $\delta=\CliffsDelta$.
+McNemar on exact-match flips (\McNemarB{} improved vs.\ \McNemarC{} degraded;
+$p=\mathbf{\PMcN}$) confirms that improvements are not driven by a handful of outliers.
+The length gate opens on 352/498 clips (\LLMCallsGate{} LLM-scored), explaining why
+changed outputs (\ChangedKenLM\%) exceed degrade (\DegradeKenLM\%): many flips are neutral or
+positive under SeqAcc.
+
+\textbf{Oracle headroom (scoped).}
+The recovery tables below report transcript-only oracle headroom under controlled
+map and budget settings.
+For the anchor medium-compression map, a budget-30 transcript-only sweep reports beam WER
+0.435 and Oracle-30 WER 0.348 on the synthetic generator (Section~\ref{sec:recov}).
+Section~\ref{sec:limits} states how these ceilings relate to measured LRS3 SeqAcc.

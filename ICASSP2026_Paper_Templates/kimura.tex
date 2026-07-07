@@ -1,0 +1,273 @@
+% ICASSP Full Paper (anonymous, condensed ~5000 words)
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{spconf,amsmath,amssymb,graphicx,booktabs,siunitx,microtype,url}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[capitalise]{cleveref}
+\sisetup{round-mode=places,round-precision=2}
+\def\sectionautorefname{Section}
+\ninept
+
+% ==== Numbers (overwrite here if new values arrive) ====
+\newcommand{\SeqAccBase}{68.73}
+\newcommand{\SeqAccRRFTopTwenty}{71.05}  % 68.73 + 2.32 = 71.05
+\newcommand{\DeltaRRFTopTwenty}{2.32}
+\newcommand{\CIlo}{1.61}
+\newcommand{\CIhi}{2.98}
+\newcommand{\CliffsDelta}{0.58}
+\newcommand{\SignWins}{140}
+\newcommand{\SignLoss}{37}
+\newcommand{\SignN}{177}
+\newcommand{\Psign}{2.66\times10^{-15}}
+\newcommand{\McNemarB}{24}
+\newcommand{\McNemarC}{2}
+\newcommand{\PMcN}{5.25\times10^{-6}}
+
+\newcommand{\SeqAccRRFKenLM}{71.38}
+\newcommand{\DeltaRRFKenLM}{2.65}
+\newcommand{\DegradeKenLM}{5.0}
+\newcommand{\ChangedKenLM}{28.6}
+\newcommand{\CIloKen}{1.99}
+\newcommand{\CIhiKen}{3.38}
+
+\newcommand{\WERBase}{27.92}
+\newcommand{\WEROracle}{14.56}
+
+\title{NO-RETRAIN PHONOTACTIC RANK FUSION FOR VISEME-TO-PHONEME DECODING UNDER STRONG COMPRESSION}
+
+\name{Naoki Kimura}
+\address{LY Corporation Research, Tokyo, Japan\\naokkimu@lycorp.co.jp}
+
+\special{papersize=8.5in,11in}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a decoding-only upgrade for viseme-to-phoneme (V2P) systems that requires no retraining of the visual model. The method combines (i) candidate diversification via length-penalty sweeps of a CTC prefix beam, (ii) a plausibility score from a large language model (LLM) normalized per utterance, and (iii) a tiny 5-gram phoneme language model (LM) that encodes phonotactics. We fuse heterogeneous preferences using reciprocal rank fusion (RRF), which avoids brittle cross-source score calibration by operating on ranks. On 500 LRS3 utterances under a fixed, strongly compressed viseme map, RRF over beam+LLM improves sequence-level accuracy (SeqAcc; normalized edit-similarity) by \textbf{+\DeltaRRFTopTwenty} absolute points (95\% CI \textbf{[+\CIlo, +\CIhi]}). Adding a pruned 5-gram KenLM prior increases the mean gain to \textbf{+\DeltaRRFKenLM} with a \DegradeKenLM\% degradation rate over \ChangedKenLM\% changed utterances. A separate harness reports baseline WER \textbf{\WERBase}\% and oracle WER \textbf{\WEROracle}\% on merged $N$-best lists, quantifying up to 13.36 points headroom.
+\end{abstract}
+
+\begin{keywords}
+visual speech recognition, viseme-to-phoneme, phonotactics, reciprocal rank fusion
+\end{keywords}
+
+\section{Introduction and Related Work}
+\label{sec:intro}
+Visual Speech Recognition (VSR) maps lip motion to linguistic units. The core difficulty is \emph{viseme ambiguity}: several phonemes share indistinguishable lip shapes, creating a many-to-one mapping from phonemes to visemes \citep{Jeffers1971SeeWhatWeSay, Bear2017PhonemeToVisemeMappings}. As a result, powerful encoders still produce hypothesis neighborhoods with many locally plausible sequences. The remaining bottleneck is decoding: selecting the correct phoneme sequence from visually confusable alternatives with weak local evidence.
+
+Deep models established sentence-level lip-reading \citep{Assael2016LipNetEndToEnd}, scaled to in-the-wild data \citep{Chung2016LipReadingInTheWild, Afouras2018LRS3TEDALargeScale}, and improved encoders through Conformer-style blocks \citep{ma_conformer_avsr2021a, burchi_avec2023a} and self-supervision such as AV-HuBERT \citep{shi_avhubert2022a}. Yet ambiguity persists at decoding time. Classical remedies include stronger search (beam), external LMs, and two-pass rescoring; recent work uses LLMs for error correction or rescoring \citep{PyTorchAudioTeam2022ASRInference, Tur2024ProGResPromptedGenerative}. Minimum Bayes Risk decoding \citep{Goel2000MinimumBayesRisk}, system combination like ROVER \citep{Fiscus1997APostProcessingSystem}, and rank aggregation \citep{Cormack2009ReciprocalRankFusion} offer principled alternatives, but they often assume retraining or heavy infrastructure.
+
+\textbf{Contributions.} We show that a low-touch, no-retrain pipeline---candidate diversification + weak phonotactics + rank fusion---recovers measurable accuracy under strong viseme compression. Our design (i) merges $N$-best lists from simple length-penalty variants, (ii) augments with an LLM plausibility score normalized \emph{per utterance}, (iii) adds a tiny 5-gram phoneme LM (KenLM), and (iv) fuses preferences by reciprocal rank fusion. On 500 utterances, we obtain consistent, statistically significant gains with low degradation. The method is robust, implementation-light, and compatible with frozen models.
+
+\section{Method}
+\label{sec:method}
+Let $x_{1:T}$ be an input video. A fixed CTC-based V2P recognizer decodes to ARPAbet phonemes. We treat the recognizer as a black box and add a reranking stage.
+
+\subsection{Candidate diversification}
+We run a width-30 CTC prefix beam \citep{Graves2006ConnectionistTemporalClassification, Kharitonov2024FlexCTCFastPythonBased, Pobytov2024AcceleratingBeamSearch} under three length penalties $\alpha\in\{-0.2,0.0,0.3\}$ and rank by
+\begin{equation}
+\tilde s_{\textsf{beam}}(c;\alpha)=s_{\textsf{ctc}}(c)+\alpha\,|c|\!,
+\label{eq:lenpen}
+\end{equation}
+where $|c|$ is the phoneme length. This work uses the additive length penalty formulation (above). We dump per-$\alpha$ $N$-best lists, take the union, canonicalize strings (whitespace; optional stress markers removed), deduplicate, then select Top-$K$ by the \emph{best} $\tilde s_{\textsf{beam}}$ attained across $\alpha$. We use $K\in\{20,30\}$. Ties are broken by stable input order; all operations are deterministic.
+
+\paragraph*{LLM scoring and normalization}
+For the Top-$K$ candidates of an utterance, a deterministic LLM (gpt-4o; temperature 0; max tokens 1000; proxy via \texttt{OPENAI\_BASE\_URL}; timeout 60\,s) assigns plausibility scores $p_{\textsf{llm}}(c)\in(0,1)$. We map to logits and standardize within the utterance:
+\begin{equation}
+\ell_{\textsf{llm}}(c)=\log\frac{p_{\textsf{llm}}(c)}{1-p_{\textsf{llm}}(c)},\quad
+z_{\textsf{llm}}(c)=\frac{\ell_{\textsf{llm}}(c)-\mu}{\max(\sigma,\epsilon)}\!,
+\label{eq:llm_norm}
+\end{equation}
+with per-utterance mean $\mu$ and standard deviation $\sigma$. This removes utterance-level scale shifts while preserving intra-list ordering. We instruct the LLM to leave structured spans (URLs, emails, model numbers) unchanged to avoid over-regularization. Responses are cached by ordered candidate lists; if parsing fails or $\sigma\approx 0$, fusion falls back to available sources or the beam-best.
+
+\paragraph*{Ranking vs magnitudes.}
+We use $z_{\textsf{llm}}$ solely to induce a within-utterance ordering; the RRF stage consumes ranks $r_{\textsf{llm}}$ only. Magnitudes are not fused.
+
+\paragraph*{KenLM phonotactics}
+We train a pruned 5-gram ARPAbet LM with Kneser--Ney smoothing \citep{heafield_kenlm2011a}. For candidate $c=(c_1,\dots,c_{|c|})$, compute the length-normalized score
+\begin{equation}
+s_{\textsf{lm}}(c)=\frac{1}{|c|}\sum_{t=1}^{|c|}\log p(c_t\mid c_{t-4}^{t-1}).
+\label{eq:lmscore}
+\end{equation}
+Corpus: Enron Email Corpus sentences (train split; 500 sentences / 6,489 word tokens) converted to ARPAbet via \texttt{phonemizer} (v3.2.1; English; eSpeak backend). We apply no additional text normalization (URLs/emails/numbers are kept). We confirm that LRS3 transcripts are never used for LM training. Smoothing: modified Kneser--Ney; pruning: \texttt{0 0 1 1 2}; order: 5.
+Scoring uses per-phoneme mean logprob (Eq.~\ref{eq:lmscore}); vocabulary is ARPAbet; OOV is backed off. In our build, the \texttt{.arpa} reports $n$-gram counts 1$\,{=}\,$26, 2$\,{=}\,$516, 3$\,{=}\,$2979, 4$\,{=}\,$4939, 5$\,{=}\,$1862.
+We use the \emph{rank} induced by this score; magnitudes are not fused.
+
+\subsection{Reciprocal rank fusion (RRF)}
+We combine ranks from sources $s\in\{\textsf{beam},\textsf{llm},\textsf{lm}\}$. Let $r_s(c)$ be the 1-based rank of candidate $c$ for source $s$. The fused score is
+\begin{equation}
+\mathrm{RRF}(c)=\sum_{s} w_s\,\frac{1}{k+r_s(c)}\!,
+\label{eq:rrf}
+\end{equation}
+with damping $k\in\{60,90\}$ and weights $w_{\textsf{beam}}{=}w_{\textsf{llm}}{=}1$, $w_{\textsf{lm}}{=}\lambda$ ($\lambda\approx 1$ by default). We pick the top $\mathrm{RRF}(c)$ as output. RRF avoids cross-source calibration and discounts tails, which is useful when lists differ in dynamic range or noise \citep{Cormack2009ReciprocalRankFusion}.
+
+\paragraph*{Gating and fallbacks}
+To focus edits where they help most and to bound LLM cost, we optionally gate reranking to utterances with beam-best length $\leq 12$ tokens. When the gate is closed, we return the beam-best. If LLM scoring fails or returns near-constant values ($\sigma\approx 0$), fusion reduces to available sources or to the beam-best.
+
+\paragraph*{Why rank fusion works here}
+Under viseme compression, many hypotheses are locally plausible and beam scores alone do not cleanly separate them. The LLM provides global linguistic well-formedness; the 5-gram LM enforces local legality. RRF rewards hypotheses consistently preferred across these complementary signals while limiting damage when any single source is unreliable.
+
+\section{Experimental Setup}
+\label{sec:setup}
+\paragraph*{Viseme map.} A fixed phoneme$\to$viseme map (our \emph{medium-compression} setting) collapses visually confusable phonemes and remains constant across all runs. The exact groups are listed in \cref{tab:viseme-map}.
+
+\begin{table}[t]
+\centering
+\caption{Phoneme$\to$viseme groups used throughout (medium-compression setting).}
+\label{tab:viseme-map}
+\setlength{\tabcolsep}{2.5pt}
+\scriptsize
+\begin{minipage}{0.49\columnwidth}
+\centering
+\begin{tabular}{@{}r l@{}}
+\toprule
+\multicolumn{2}{c}{\textbf{Consonants}}\\[2pt]
+\midrule
+Group & Phonemes \\
+\midrule
+1 & F, V, TH, DH \\
+2 & S, Z, SH, ZH \\
+3 & HH, CH, JH \\
+4 & N, NG \\
+5 & L, R, W, Y \\
+6 & B, D, G, K, M, P, T \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}{0.49\columnwidth}
+\centering
+\begin{tabular}{@{}r l@{}}
+\toprule
+\multicolumn{2}{c}{\textbf{Vowels}}\\[2pt]
+\midrule
+Group & Phonemes \\
+\midrule
+1 & AE, AA \\
+2 & EY, AY, OY, AW, OW \\
+3 & AH, AO, EH, ER, IH, IY, UH, UW \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table}
+
+\paragraph*{Primary reranking harness.} We evaluate on 500 utterances from LRS3 (max 4 s per clip). The metric is sequence-level accuracy
+\begin{equation}
+\mathrm{SeqAcc}=1-\frac{1}{N}\sum_i\frac{\mathrm{Edit}(y_i,\hat y_i)}{\max(|y_i|,|\hat y_i|)}\,,
+\label{eq:seqacc}
+\end{equation}
+averaged over utterances. We also compute ExactAcc (exact string match).
+
+\paragraph*{Per-utterance change metrics.}
+\textit{Changed} is the proportion of utterances where the decoded string differs from the beam-best.
+\textit{Degrade} is the proportion where per-utterance SeqAcc decreases: $\Delta\mathrm{SeqAcc}_i<0$.
+
+\paragraph*{Ancillary WER harness.} We report baseline WER on beam-best outputs and oracle WER on merged $N$-best lists to quantify headroom.
+
+\paragraph*{Conditions.} Two pre-specified conditions:
+\begin{itemize}\itemsep0pt
+\item \textbf{RRF without LM:} Top-$K{=}20$, $k{=}60$, no length gate; fuses \textsf{beam} + \textsf{llm}.
+\item \textbf{RRF with KenLM:} Top-$K{=}30$, length gate at 12 tokens, $k{=}60$, $\lambda{=}1.0$; fuses \textsf{beam} + \textsf{llm} + \textsf{lm}.
+\end{itemize}
+
+\paragraph*{Statistical procedures.} We compute 95\% CIs for mean $\Delta$SeqAcc via paired bootstrap with 2000 resamples (percentile intervals). We run a two-sided sign test on per-utterance $\Delta$SeqAcc after discarding ties and report Cliff's $\delta$. For ExactAcc flips we report McNemar $(b,c)$ with two-sided exact $p$. Unless noted, statistics operate on the intersection by \texttt{original} ($N{=}498$).
+
+Numbers for McNemar $(b,c)$ and the two-sided exact $p$ are from our public summary of the ExactAcc flips.
+
+\paragraph*{Implementation notes.} Decoding uses width-30 CTC prefix beam. LLM inference is deterministic (temperature 0; max tokens 1000). Connectivity uses an enterprise proxy via \texttt{OPENAI\_BASE\_URL} with \texttt{OPENAI\_TIMEOUT}{=}60\,s. KenLM uses Kneser--Ney with pruning \texttt{0 0 1 1 2}. Tokenization is ARPAbet-consistent across components. We cache LLM responses per ordered candidate list. Entity freezing is enabled in prompts. All hyperparameters are selected from small discrete sets; no continuous tuning.
+
+\section{Results}
+\label{sec:results}
+\subsection{Headline}
+We report main LRS3-500 results. Baseline beam-best SeqAcc is \textbf{\SeqAccBase\%} with 95\% CI \textbf{[67.16, 70.31]} (paired bootstrap, 2000 resamples; percentile). 
+RRF without LM improves SeqAcc by \textbf{+\DeltaRRFTopTwenty} points (95\% CI \textbf{[+\CIlo, +\CIhi]}; percentile) to \textbf{\SeqAccRRFTopTwenty\%}. 
+RRF+KenLM improves by \textbf{+\DeltaRRFKenLM} points (95\% CI \textbf{[+\CIloKen, +\CIhiKen]}; percentile) to \textbf{\SeqAccRRFKenLM\%}, with \textbf{\DegradeKenLM\%} degradations over \textbf{\ChangedKenLM\%} changed utterances.
+ExactAcc flips yield McNemar $b{=}\McNemarB$, $c{=}\McNemarC$ with $p=\mathbf{\PMcN}$ (two-sided exact test).
+Compared to RRF (no LM), RRF+KenLM achieves a slightly larger mean gain (+2.65 vs +2.32 pt) while reducing the share of changed outputs (28.6\% vs 35.4\%) and degradations (5.0\% vs 7.4\%).
+
+\begin{table}[t]
+\centering
+\caption{Main results on LRS3-500 (same test and merged $N$-best pool). CI: paired bootstrap.}
+\label{tab:main_lrs3}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+System & SeqAcc [\%] & $\Delta$ [pt] & 95\% CI & Degrade [\%] & Changed [\%] \\
+\midrule
+Beam    & \SeqAccBase & --    & --                & --   & --   \\
+RRF (no LM)    & \SeqAccRRFTopTwenty & +\DeltaRRFTopTwenty & $[+\CIlo,+\CIhi]$ & 7.40 & 35.40 \\
+RRF+KenLM      & \SeqAccRRFKenLM & +\DeltaRRFKenLM & $[+\CIloKen,+\CIhiKen]$ & 5.00 & 28.60 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph*{Significance and effect sizes}
+We compare Beam vs RRF+KenLM. Sign test: wins $=145$, losses $=47$, ties $=306$ on $N{=}498$, two-sided $p \approx 9.66\times 10^{-13}$. 
+Paired Cliff's $\delta = (wins - losses)/(wins + losses) = \mathbf{0.510}$ (medium-large).
+
+\textbf{RRF without LM.} Mean $\Delta$SeqAcc is \textbf{+\DeltaRRFTopTwenty} with 95\% CI \textbf{[+\CIlo, +\CIhi]} (paired bootstrap, 2000 resamples). The sign test reports wins \SignWins, losses \SignLoss (total \SignN), $p=\mathbf{\Psign}$, and Cliff's $\delta=\CliffsDelta$. On ExactAcc flips, McNemar yields $b{=}\McNemarB$, $c{=}\McNemarC$ with $p=\mathbf{\PMcN}$.
+
+\textbf{RRF with KenLM.} With Top-$K{=}30$ and the gate, mean $\Delta$SeqAcc is \textbf{+\DeltaRRFKenLM} (95\% CI \textbf{[+\CIloKen, +\CIhiKen]}). The sign test remains highly significant ($p\ll 10^{-6}$). Improvements reflect disambiguation of phonotactically illegal clusters and regularization of frequent morphophonological patterns.
+
+\paragraph*{WER and oracle headroom}
+Baseline WER on beam-best outputs is \textbf{\WERBase}\%. Oracle WER on the merged $N$-best lists is \textbf{\WEROracle}\%, indicating up to 13.36 points headroom for stronger priors or consensus decoding. In our harness, absolute WER reductions co-vary with SeqAcc gains, suggesting that sequence-local improvements align with fewer word-level errors.
+
+\paragraph*{Alternative beam baselines (separate runs).}
+Additional LRS3 beam-only baselines from separate runs report (examples): beam30 (2025-03-19) mean WER 27.9999\%, oracle 18.5321\%; a newer baseline (2025-09-18) reports mean WER 26.1538\%, oracle 14.8376\%. Differences likely reflect settings or preprocessing; we keep the main text fixed to the primary run and note alternatives here for transparency.
+
+\paragraph*{Distributional view and length sensitivity}
+The per-utterance $\Delta$SeqAcc distribution is right-skewed: many unchanged items, a nontrivial positive tail. Short utterances benefit most on average; very long sequences show smaller average gains and higher variance. This motivates the length gate for the LM-augmented condition.
+
+\section{Ablations and Sensitivity}
+\label{sec:ablations}
+\paragraph*{Hyperparameter sensitivity.}
+Increasing Top-$K$ from 20 to 30 broadens diversity and exposes more plausible near-misses to phonotactics, improving mean gains at modest cost. Larger RRF damping $k$ reduces tail influence; $k{=}60$ works reliably, while $k{=}90$ slightly smooths outliers, trading rare large wins for stability. Small grids $\{0.25,0.5,1,1.5,2,3\}$ suffice for the LM weight; $\lambda{=}1$ is a robust default. Excessive $\lambda$ can over-privilege local legality and hurt entity-heavy content; entity freezing and gating mitigate this. A 12-token gate balances reach and safety: raising the threshold increases exposure to long-form degradations with diminishing returns; lower thresholds leave medium-length gains unused.
+
+\paragraph*{Robustness and external sweeps.}
+Fusion degrades gracefully under source dropouts: if \textsf{llm} is unavailable, beam+LM rank fusion retains part of the benefit; if \textsf{lm} is absent, most RRF-only gains remain. On a public 498-utterance set with the same merged $N$-best pool, RRF+KenLM reduces WER by \textbf{-2.639} points (95\% CI \textbf{[-3.361, -1.914]}) and CER by \textbf{-1.554} points (95\% CI \textbf{[-1.977, -1.130]}), corroborating the SeqAcc trends. An overnight sweep targeting an Enron-style proxy ranked configurations; the best setting (Top-$K{=}30$, $\lambda{=}0.25$, length gate at 10, $k{=}60$, 5-gram phonotactics) showed a mean $+5.56$ pt SeqAcc improvement with 40\% changed and 0\% degraded utterances ($N{=}5$). Broader RRF/KenLM sweeps (e.g., $\lambda{=}0.25$, max\_len$=10$, $k{=}60/90$, phonotactics orders 5/6p/7p) also reach $+5.56$ pt on $N{=}5$. We keep the main text focused on LRS3; see Appendix for a compact table.
+
+\section{Analysis}
+\label{sec:analysis}
+\textbf{Mechanism.} Beam search under viseme compression produces clusters of near alternatives. LLM plausibility captures long-range grammaticality and common collocations beyond $n$-grams; the 5-gram LM enforces local legality such as legal consonant clusters and typical syllable patterns. RRF combines these \emph{orderings} rather than magnitudes, rewarding hypotheses with consistent cross-source preference and remaining robust to scale drift or outliers in any single source.
+
+\textbf{What improves.} We observe fixes in grammatical regularity, frequent affixes (\textit{-ing}, \textit{-ed}, \textit{-tion}), and cluster legality (e.g., /str/, /spl/) where visual evidence is weak. Improvements concentrate in short to medium spans.
+
+\textbf{What can degrade.} Named entities and structured strings can be over-regularized if not frozen. Very long utterances can accumulate small local edits that hurt SeqAcc. The length gate and entity freezing reduce these risks.
+
+\textbf{Risk--return profile.} The method changes about \ChangedKenLM\% of utterances under the LM condition while degrading only \DegradeKenLM\% on average, a desirable selective-edit pattern for conservative deployments.
+
+\section{Complexity and Implementation}
+\label{sec:complexity}
+Runtime overheads relative to a single-beam baseline:
+\begin{itemize}\itemsep0pt
+\item Two extra beam passes for $\alpha\in\{-0.2,0.3\}$ (shared features; small constants).
+\item One LLM call per reranked utterance (deterministic, short prompt; per-utterance normalization).
+\item $K$ KenLM queries over short ARPAbet sequences (memory-resident).
+\end{itemize}
+Sorting and fusion cost $\mathcal{O}(K\log K)$ per source; KenLM is $\mathcal{O}(KL)$ for length $L$. Caching LLM responses by ordered candidate list amortizes repeated runs. Observability: we log per-source ranks and fused scores for auditability.
+
+\paragraph*{Deployment latency (public 498-utterance set).}
+From a public latency summary: per-utterance p50 latencies are 0.100\,ms (end-to-end per-utterance bookkeeping), 0.032\,ms (KenLM), and 0.067\,ms (RRF); p95 are 0.220\,ms, 0.080\,ms, and 0.103\,ms, respectively. These are small compared to model inference and beam search.
+
+\paragraph*{LLM token usage and cost.}
+Across the same run, token counts total 26{,}641 (prompt) + 3{,}464 (completion) $\approx$ 30{,}105 tokens. With a local/free LLM backend the measured USD cost is 0.0; with hosted APIs, cost scales linearly with the number of reranked utterances.
+
+\section{Limitations}
+\label{sec:limits}
+\begin{itemize}\itemsep0pt
+\item \textbf{Rank over scores.} RRF ignores score magnitudes; when one source is clearly superior, a calibrated weighted sum could do better.
+\item \textbf{Per-utterance normalization.} Low variance in LLM scores compresses separations, deferring to other sources; this is a safe default but may miss subtle global advantages.
+\item \textbf{Length dependence.} Gains concentrate on short sequences; very long utterances remain challenging despite the gate.
+\item \textbf{Entity sensitivity.} Without span freezing, LLM can harm rare names and codes; prompts mitigate but do not eliminate risk.
+\item \textbf{Scope.} We do not retrain encoders or implement WFST first-pass integration; those could yield larger gains with more engineering.
+\end{itemize}
+
+\section{Conclusion}
+\label{sec:conclusion}
+A no-retrain decoding upgrade that diversifies hypotheses, attaches two weak priors (LLM plausibility and a tiny phonotactic LM), and fuses by RRF yields consistent, significant SeqAcc improvements of \textbf{+\DeltaRRFTopTwenty} to \textbf{+\DeltaRRFKenLM} absolute points under strong viseme compression, at low risk and cost. The approach is implementation-light, robust to source dropouts, and complementary to stronger priors or consensus objectives such as MBR. Future work: slightly richer phonotactics, MBR over merged $N$-best with cost control, and adaptive gating keyed by entropy, length, or entity presence.
+
+\paragraph*{Resources for future ablations.}
+We provide additional viseme map variants and public run summaries to support compression-level ablations and reproducibility.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs_clean}
+\end{document}

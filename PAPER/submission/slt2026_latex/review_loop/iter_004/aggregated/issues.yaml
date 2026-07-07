@@ -1,0 +1,50 @@
+iteration: 4
+issues:
+  - id: V-M1
+    source_review: slt/methodology-skeptic
+    severity: Major
+    status: open
+    location: "Section 6 (Ablations)"
+    problem: "Sensitivity claims lack numeric table in manuscript"
+    requested_response: "Add compact ablation table from pre-run knob sweeps"
+    evidence_need: A_reports_pub_knobs_table_lambda_mc1_csv
+  - id: V-M2
+    source_review: slt/consensus
+    severity: Major
+    status: open
+    location: "Sections 3–4, Table main"
+    problem: "Main comparison bundles K and gate with KenLM"
+    requested_response: "Cite fixed-pool factorial rows showing KenLM increment at K=30 gate<=12"
+    evidence_need: A_reports_pub_knobs_table_lambda_mc1_csv
+  - id: V-S1
+    source_review: slt/systems-pragmatist
+    severity: Moderate
+    status: open
+    location: "Method / Limitations"
+    problem: "No end-to-end pipeline latency table"
+    requested_response: "Defer benchmark; add scoped deployment note from existing KenLM/LLM facts"
+    evidence_need: none
+  - id: C-M1
+    source_review: composite/audit-gate
+    severity: Major
+    status: open
+    location: "Section 6"
+    problem: "Ablation paragraph without evidence anchors"
+    requested_response: "Same as V-M1"
+    evidence_need: A_reports_pub_knobs_tableZ_knobs_mc1_csv
+  - id: C-M2
+    source_review: composite/academic-argument
+    severity: Moderate
+    status: open
+    location: "Section 6"
+    problem: "Source dropout claim not traceable to artifact"
+    requested_response: "Replace with lambda=0 vs lambda=1 rows from existing sweep"
+    evidence_need: A_reports_pub_knobs_table_lambda_mc1_csv
+  - id: D-B1
+    source_review: slt/methodology-skeptic
+    severity: Major
+    status: open
+    location: "Baselines"
+    problem: "Missing modern V2P / score-interpolation baselines"
+    requested_response: "Defer new experiments; scope limitation"
+    evidence_need: baseline_results

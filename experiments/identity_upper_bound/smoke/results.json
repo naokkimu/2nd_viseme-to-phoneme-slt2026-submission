@@ -1,0 +1,417 @@
+{
+  "run_id": "smoke",
+  "command": "tools/run_identity_upper_bound.py --mapping-file src/mappings/identity.json --test-file data/train.txt --max-examples 5 --beam-width 100 --out experiments/identity_upper_bound/smoke/results.json",
+  "mapping": "identity",
+  "mapping_file": "src/mappings/identity.json",
+  "mapping_sha256": "717f9075e6f445fb49e4594ac52804d4a54b007f0459b895359746d9eeb017ac",
+  "n_tokens": 39,
+  "tokens": [
+    "AA",
+    "AE",
+    "AH",
+    "AO",
+    "AW",
+    "AY",
+    "B",
+    "CH",
+    "D",
+    "DH",
+    "EH",
+    "ER",
+    "EY",
+    "F",
+    "G",
+    "HH",
+    "IH",
+    "IY",
+    "JH",
+    "K",
+    "L",
+    "M",
+    "N",
+    "NG",
+    "OW",
+    "OY",
+    "P",
+    "R",
+    "S",
+    "SH",
+    "T",
+    "TH",
+    "UH",
+    "UW",
+    "V",
+    "W",
+    "Y",
+    "Z",
+    "ZH"
+  ],
+  "decoder": "beam",
+  "beam_width": 100,
+  "test_file": "data/train.txt",
+  "test_file_sha256": "022fcefb5129d3b6abdc454e62895e0a953a3b1b9254987ba75d51a0278693d4",
+  "n_examples": 5,
+  "llm_calls": 0,
+  "paid_llm_calls": false,
+  "elapsed_sec": 4.150825958000496,
+  "average_metrics": {
+    "seq_acc": 0.8,
+    "wer": 0.02,
+    "cer": 0.00851063829787234,
+    "per": 0.0,
+    "token_error_proxy": 0.0,
+    "candidate_count": 59.2,
+    "latency_sec": 0.6776193583966232,
+    "oracle_at_30_wer": 0.0,
+    "oracle_at_30_retained": 1.0,
+    "oracle_at_100_wer": 0.0,
+    "oracle_at_100_retained": 1.0
+  },
+  "test_cases": [
+    {
+      "uid": "line_0000",
+      "source": "train",
+      "reference": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+      "selected_hyp": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+      "seq_acc": true,
+      "wer": 0.0,
+      "cer": 0.0,
+      "per": 0.0,
+      "token_error_proxy": 0.0,
+      "candidate_count": 100,
+      "oracle_at_30": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "oracle_at_100": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "latency_sec": 1.1567070839810185,
+      "top_candidates": [
+        {
+          "text": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "score": -389.2436546831937
+        },
+        {
+          "text": "stieve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+          "score": -391.2755558025786
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 pfeil",
+          "score": -391.9347231757795
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 phyle",
+          "score": -391.9347231757795
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem wear should it be fixed i filled this in from your 2 16 01 file",
+          "score": -392.63458207466715
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem where should it be fixed eye filled this in from your 2 16 01 file",
+          "score": -392.726204171964
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from you're 2 16 01 file",
+          "score": -392.9983522832558
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem where should it be fixed i. filled this in from your 2 16 01 file",
+          "score": -393.13249063646276
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem ware should it be fixed i filled this in from your 2 16 01 file",
+          "score": -393.3456516869651
+        },
+        {
+          "text": "steve i have a 0 1 rounding problem where should it be fixed ai filled this in from your 2 16 01 file",
+          "score": -393.6870083809107
+        }
+      ]
+    },
+    {
+      "uid": "line_0001",
+      "source": "train",
+      "reference": "rating drops below investment grade according to company filings",
+      "selected_hyp": "rating drops below investment grade according to company filings",
+      "seq_acc": true,
+      "wer": 0.0,
+      "cer": 0.0,
+      "per": 0.0,
+      "token_error_proxy": 0.0,
+      "candidate_count": 56,
+      "oracle_at_30": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "oracle_at_100": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "latency_sec": 0.6684118750272319,
+      "top_candidates": [
+        {
+          "text": "rating drops below investment grade according to company filings",
+          "score": -148.20697121373675
+        },
+        {
+          "text": "rating drops belleau investment grade according to company filings",
+          "score": -151.0144966238721
+        },
+        {
+          "text": "rating drops billow investment grade according to company filings",
+          "score": -151.0144966238721
+        },
+        {
+          "text": "rating drops bilow investment grade according to company filings",
+          "score": -151.0144966238721
+        },
+        {
+          "text": "rating drops below investment grade according to compagnie filings",
+          "score": -152.07440774565652
+        },
+        {
+          "text": "rating drops belleau investment grade according to compagnie filings",
+          "score": -154.8819331557919
+        },
+        {
+          "text": "rating drops billow investment grade according to compagnie filings",
+          "score": -154.8819331557919
+        },
+        {
+          "text": "rating drops bilow investment grade according to compagnie filings",
+          "score": -154.8819331557919
+        },
+        {
+          "text": "rating drops below investment grade according two company filings",
+          "score": -155.73151796050405
+        },
+        {
+          "text": "rating drops below investment grade according too company filings",
+          "score": -155.83682376364294
+        }
+      ]
+    },
+    {
+      "uid": "line_0002",
+      "source": "train",
+      "reference": "those instances where limits are granted to a business unit for a basket of",
+      "selected_hyp": "those instances where limits are granted to a business unit for a basket of",
+      "seq_acc": true,
+      "wer": 0.0,
+      "cer": 0.0,
+      "per": 0.0,
+      "token_error_proxy": 0.0,
+      "candidate_count": 100,
+      "oracle_at_30": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "oracle_at_100": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "latency_sec": 1.0446234999690205,
+      "top_candidates": [
+        {
+          "text": "those instances where limits are granted to a business unit for a basket of",
+          "score": -206.96317118977623
+        },
+        {
+          "text": "those instances where limits or granted to a business unit for a basket of",
+          "score": -209.7053771164363
+        },
+        {
+          "text": "those instances wear limits are granted to a business unit for a basket of",
+          "score": -210.68368226785014
+        },
+        {
+          "text": "those instances ware limits are granted to a business unit for a basket of",
+          "score": -211.39475188014802
+        },
+        {
+          "text": "those instances where limits are granted to a business unit four a basket of",
+          "score": -212.3529778235349
+        },
+        {
+          "text": "those instances where limits our granted to a business unit for a basket of",
+          "score": -212.88913557884845
+        },
+        {
+          "text": "those instances where limits are granted to a business unit fore a basket of",
+          "score": -213.17184673597933
+        },
+        {
+          "text": "those instances wehr limits are granted to a business unit for a basket of",
+          "score": -213.2069305417993
+        },
+        {
+          "text": "those instances werre limits are granted to a business unit for a basket of",
+          "score": -213.2069305417993
+        },
+        {
+          "text": "those instances wear limits or granted to a business unit for a basket of",
+          "score": -213.42588819451018
+        }
+      ]
+    },
+    {
+      "uid": "line_0003",
+      "source": "train",
+      "reference": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+      "selected_hyp": "http pubs bna calm ip bna den nsf id a0a4y6f4v2_",
+      "seq_acc": false,
+      "wer": 0.1,
+      "cer": 0.0425531914893617,
+      "per": 0.0,
+      "token_error_proxy": 0.0,
+      "candidate_count": 30,
+      "oracle_at_30": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 3
+      },
+      "oracle_at_100": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 3
+      },
+      "latency_sec": 0.3617873750044964,
+      "top_candidates": [
+        {
+          "text": "http pubs bna calm ip bna den nsf id a0a4y6f4v2_",
+          "score": -194.0386680571183
+        },
+        {
+          "text": "http pubs bna calm ip bna den nsf ihde a0a4y6f4v2_",
+          "score": -194.0386680571183
+        },
+        {
+          "text": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+          "score": -194.74973766941616
+        },
+        {
+          "text": "http pubs bna com ip bna den nsf ihde a0a4y6f4v2_",
+          "score": -194.74973766941616
+        },
+        {
+          "text": "http pubs bna calm ip bna dehn nsf id a0a4y6f4v2_",
+          "score": -195.98947615488154
+        },
+        {
+          "text": "http pubs bna calm ip bna dehn nsf ihde a0a4y6f4v2_",
+          "score": -195.98947615488154
+        },
+        {
+          "text": "http pubs bna calm ip bna dehne nsf id a0a4y6f4v2_",
+          "score": -195.98947615488154
+        },
+        {
+          "text": "http pubs bna calm ip bna dehne nsf ihde a0a4y6f4v2_",
+          "score": -195.98947615488154
+        },
+        {
+          "text": "http pubs bna calm ip bna denn nsf id a0a4y6f4v2_",
+          "score": -195.98947615488154
+        },
+        {
+          "text": "http pubs bna calm ip bna denn nsf ihde a0a4y6f4v2_",
+          "score": -195.98947615488154
+        }
+      ]
+    },
+    {
+      "uid": "line_0004",
+      "source": "train",
+      "reference": "375 rene periard gatineau p quebec",
+      "selected_hyp": "375 rene periard gatineau p quebec",
+      "seq_acc": true,
+      "wer": 0.0,
+      "cer": 0.0,
+      "per": 0.0,
+      "token_error_proxy": 0.0,
+      "candidate_count": 10,
+      "oracle_at_30": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "oracle_at_100": {
+        "wer": 0.0,
+        "cer": 0.0,
+        "per": 0.0,
+        "retained": true,
+        "rank": 1
+      },
+      "latency_sec": 0.15656695800134912,
+      "top_candidates": [
+        {
+          "text": "375 rene periard gatineau p quebec",
+          "score": -101.56046482386348
+        },
+        {
+          "text": "375 renee periard gatineau p quebec",
+          "score": -101.56046482386348
+        },
+        {
+          "text": "375 rene periard gatineau p. quebec",
+          "score": -101.61452288981147
+        },
+        {
+          "text": "375 renee periard gatineau p. quebec",
+          "score": -101.61452288981147
+        },
+        {
+          "text": "375 rene periard gatineau pee quebec",
+          "score": -102.28798205580875
+        },
+        {
+          "text": "375 renee periard gatineau pee quebec",
+          "score": -102.28798205580875
+        },
+        {
+          "text": "375 rene periard gatineau pea quebec",
+          "score": -104.23879015357201
+        },
+        {
+          "text": "375 rene periard gatineau peay quebec",
+          "score": -104.23879015357201
+        },
+        {
+          "text": "375 renee periard gatineau pea quebec",
+          "score": -104.23879015357201
+        },
+        {
+          "text": "375 renee periard gatineau peay quebec",
+          "score": -104.23879015357201
+        }
+      ]
+    }
+  ]
+}

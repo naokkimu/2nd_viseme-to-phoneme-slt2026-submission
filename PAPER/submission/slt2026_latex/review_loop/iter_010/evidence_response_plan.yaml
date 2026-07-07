@@ -1,0 +1,27 @@
+iteration: 10
+responses:
+  - issue_id: I010-METHOD-RECOV-EVIDENCE
+    action: add_existing_evidence
+    artifacts:
+      - path: PAPER/submission/slt2026_latex/supplement/evidence/random_map_k8_distribution_summary.csv
+        hash: "sha256:f61a8d33d9100fb6ad86a936306caf7889d06111c145210fa68a528b185735d0"
+      - path: PAPER/submission/slt2026_latex/supplement/evidence/budget_sweep_expanded_summary.csv
+        hash: "sha256:e950103d6e87091af4c0d8ffe316e157b9f1bb3c65c40c046570caa40c232b3a"
+    manuscript_target: "sections/05-recoverability.tex captions and setup"
+  - issue_id: I010-SYSTEM-CACHE-REGIMES
+    action: add_existing_evidence
+    artifacts:
+      - path: PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.json
+      - path: PAPER/submission/slt2026_latex/supplement/evidence/live_pipeline_summary.json
+    manuscript_target: "sections/03-experiments.tex deployment paragraph and table caption"
+  - issue_id: I010-AUDIT-SOURCE-PATHS
+    action: add_existing_evidence
+    artifacts:
+      - path: PAPER/submission/slt2026_latex/supplement/evidence/compare_medium_compression1.csv
+      - path: PAPER/submission/slt2026_latex/supplement/evidence/knobs_table_lambda_mc1.csv
+      - path: PAPER/submission/slt2026_latex/supplement/evidence/knobs_tableZ_knobs_mc1.csv
+    manuscript_target: "sections/04-results.tex and sections/06-ablations.tex captions"
+  - issue_id: I010-MODERN-VSR-BASELINE
+    action: defer_experiment
+    status: deferred
+    rationale: "Requires new benchmark/model comparison outside pre-submission evidence loop."

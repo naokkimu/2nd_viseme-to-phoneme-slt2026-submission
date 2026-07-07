@@ -1,0 +1,90 @@
+{
+  "compression_ratio": 79.54545454545455,
+  "avg_match_ratio": 67.50632620197838,
+  "results": {
+    "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file": {
+      "original": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+      "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+      "score": -188.3530529195436,
+      "match_ratio": 65.21739130434783,
+      "top_candidates": [
+        [
+          "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+          -188.3530529195436
+        ],
+        [
+          "stuff i have a 0 1 winding problem will set up to fixed i felt this in from where 2 16 01 fire",
+          -188.38924467901217
+        ],
+        [
+          "stuff i have a 0 1 rounding problem will set up to fixed i felt this in from your 2 16 01 fire",
+          -188.4118315860338
+        ],
+        [
+          "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 file",
+          -188.4367188657618
+        ],
+        [
+          "stuff i have a 0 1 rounding problem will set up to fixed i felt this in from where 2 16 01 fire",
+          -188.44802334550238
+        ]
+      ]
+    },
+    "rating drops below investment grade according to company filings": {
+      "original": "rating drops below investment grade according to company filings",
+      "best_match": "writing blocks course investment great according to company failings",
+      "score": -73.27449784297988,
+      "match_ratio": 44.44444444444444,
+      "top_candidates": [
+        [
+          "writing blocks course investment great according to company failings",
+          -73.27449784297988
+        ],
+        [
+          "writing blocks course investment great according to company filings",
+          -73.27449784297988
+        ],
+        [
+          "writing blocks course investment great according to company firings",
+          -73.27449784297988
+        ],
+        [
+          "writing blocks course investment great according to company folino",
+          -73.27449784297988
+        ],
+        [
+          "writing blocks course investment great according to company valence",
+          -73.27449784297988
+        ]
+      ]
+    },
+    "those instances where limits are granted to a business unit for a basket of": {
+      "original": "those instances where limits are granted to a business unit for a basket of",
+      "best_match": "those instances where records are granted to a business unit for a basket of",
+      "score": -103.037140513853,
+      "match_ratio": 92.85714285714286,
+      "top_candidates": [
+        [
+          "those instances where records are granted to a business unit for a basket of",
+          -103.037140513853
+        ],
+        [
+          "those instances where limits are granted to a business unit for a basket of",
+          -103.20885832216085
+        ],
+        [
+          "those instances where records are granted to or business unit for a basket of",
+          -104.47503915023529
+        ],
+        [
+          "those instances where records are granted to a business wanted four a basket of",
+          -104.51400578323899
+        ],
+        [
+          "those instances where records are granted to a business wanted for a basket of",
+          -104.55256281368331
+        ]
+      ]
+    }
+  }
+}

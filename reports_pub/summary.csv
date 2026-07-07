@@ -1,0 +1,5 @@
+mapping,n_samples,seqacc_beam,seqacc_rrf,delta,n_improved,n_degraded,mcnemar_p
+light_15,5,0.0000,0.2000,+0.2000,1,0,0.5000
+medium_12,5,0.0000,0.2000,+0.2000,1,0,0.5000
+smoke,5,0.0000,0.0000,+0.0000,0,0,1.0000
+strong_9,5,0.0000,0.0000,+0.0000,0,0,1.0000

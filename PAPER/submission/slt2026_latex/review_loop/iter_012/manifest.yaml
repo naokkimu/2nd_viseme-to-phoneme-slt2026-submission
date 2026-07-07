@@ -1,0 +1,9 @@
+iteration: 12
+manuscript: PAPER/submission/slt2026_latex/main.tex
+manuscript_sha256: "46d50a751cf4f68e9d93cc81f4b85bd5524f2ac2433cad8a0c9450dab9f2f871"
+timestamp_utc: "2026-07-01T12:00:00Z"
+experiments:
+  - tools/run_review_experiments.py
+  - out_dir: /Users/naokkimu/viseme_review_experiments
+  - supplement: PAPER/submission/slt2026_latex/supplement/evidence/review_*.csv
+notes: "Added Section 10 review evidence; ran CV/baselines/prompt ablation experiments"

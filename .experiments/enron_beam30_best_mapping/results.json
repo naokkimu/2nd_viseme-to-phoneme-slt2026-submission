@@ -1,0 +1,292 @@
+[
+  {
+    "id": "enron_0",
+    "reference": "this message is for the named person's use only it may contain",
+    "hypothesis": "and because of that the one question for one of the business",
+    "score": -82.33602098921205,
+    "word_match_ratio": 0.16666666666666666,
+    "top_n": [
+      {
+        "text": "and because of that the one question for one of the business",
+        "score": -82.33602098921205
+      },
+      {
+        "text": "and because of that the one question for one of the system",
+        "score": -82.45822711263804
+      },
+      {
+        "text": "and because of that the one question for one of the public",
+        "score": -82.47079458849127
+      },
+      {
+        "text": "and because of that the one question for one of the general",
+        "score": -82.58632349993673
+      },
+      {
+        "text": "and because of that the one question for one of the second",
+        "score": -82.59872691705897
+      }
+    ]
+  },
+  {
+    "id": "enron_1",
+    "reference": "issuing a document the sooner we can see this next week the better",
+    "hypothesis": "people are interested in one of one of this service and the first",
+    "score": -92.97896695219798,
+    "word_match_ratio": 0.16666666666666666,
+    "top_n": [
+      {
+        "text": "people are interested in one of one of this service and the first",
+        "score": -92.97896695219798
+      },
+      {
+        "text": "people are interested in one of one of this service and the state",
+        "score": -93.0245559260215
+      },
+      {
+        "text": "people are interested in one of one of this service and the one",
+        "score": -93.02788092434119
+      },
+      {
+        "text": "people are interested in one of one of this service and the only",
+        "score": -93.14198797119036
+      },
+      {
+        "text": "people are interested in one of this is not certain that the state",
+        "score": -93.14774379432436
+      }
+    ]
+  },
+  {
+    "id": "enron_2",
+    "reference": "and should not be used to presume any status or evaluation of any of the bid",
+    "hypothesis": "and that and the state of business and public the information in and to the other",
+    "score": -112.09708008567667,
+    "word_match_ratio": 0.2857142857142857,
+    "top_n": [
+      {
+        "text": "and that and the state of business and public the information in and to the other",
+        "score": -112.09708008567667
+      },
+      {
+        "text": "and that and the state of business and public the information in and to the one",
+        "score": -112.10983033721007
+      },
+      {
+        "text": "this and that the state of business and public the information in and to the other",
+        "score": -112.13030126630812
+      },
+      {
+        "text": "this and that the state of business and public the information in and to the one",
+        "score": -112.14305151784151
+      },
+      {
+        "text": "with and that the state of business and public the information in and to the other",
+        "score": -112.16256689445058
+      }
+    ]
+  },
+  {
+    "id": "enron_3",
+    "reference": "the contacts for the most active vehicles are",
+    "hypothesis": "the government and the only people available to",
+    "score": -58.403869918969136,
+    "word_match_ratio": 0.14285714285714285,
+    "top_n": [
+      {
+        "text": "the government and the only people available to",
+        "score": -58.403869918969136
+      },
+      {
+        "text": "the government and the first people available to",
+        "score": -58.57389366002927
+      },
+      {
+        "text": "the government and the state without problems of",
+        "score": -58.72134695014077
+      },
+      {
+        "text": "the government and the only people including the",
+        "score": -58.765570837491644
+      },
+      {
+        "text": "the government and the first people including the",
+        "score": -58.935594578551786
+      }
+    ]
+  },
+  {
+    "id": "enron_4",
+    "reference": "sent friday november 09 2001 3 07 pm",
+    "hypothesis": "from another company 09 2001 3 07 after",
+    "score": -103.71177611423182,
+    "word_match_ratio": 0.5,
+    "top_n": [
+      {
+        "text": "from another company 09 2001 3 07 after",
+        "score": -103.71177611423182
+      },
+      {
+        "text": "from little different 09 2001 3 07 after",
+        "score": -104.73979432945227
+      },
+      {
+        "text": "from another company 09 2001 3 07 from",
+        "score": -104.77354653227195
+      },
+      {
+        "text": "one before interest 09 2001 3 07 after",
+        "score": -104.87126072524985
+      },
+      {
+        "text": "from another company 09 2001 3 07 which",
+        "score": -104.89637949515907
+      }
+    ]
+  },
+  {
+    "id": "enron_5",
+    "reference": "know asap if i hear differently here is a link to the gpsd league and",
+    "hypothesis": "the members of a more information and to a one of the gpsd and that",
+    "score": -121.63811862158967,
+    "word_match_ratio": 0.3333333333333333,
+    "top_n": [
+      {
+        "text": "the members of a more information and to a one of the gpsd and that",
+        "score": -121.63811862158967
+      },
+      {
+        "text": "the system to a more information and to a one of the gpsd and that",
+        "score": -121.65681950132377
+      },
+      {
+        "text": "the business to a more information and to a one of the gpsd and that",
+        "score": -121.78838852211362
+      },
+      {
+        "text": "the system in a more information and to a one of the gpsd and that",
+        "score": -121.9691926251791
+      },
+      {
+        "text": "the members of a more information and to a one of the gpsd and for",
+        "score": -122.01151948143938
+      }
+    ]
+  },
+  {
+    "id": "enron_6",
+    "reference": "to larry joe hunter hou ect ect",
+    "hypothesis": "to from the people of ect ect",
+    "score": -68.44182833313334,
+    "word_match_ratio": 0.3333333333333333,
+    "top_n": [
+      {
+        "text": "to from the people of ect ect",
+        "score": -68.44182833313334
+      },
+      {
+        "text": "to from the people to ect ect",
+        "score": -68.70797449907735
+      },
+      {
+        "text": "to from the number of ect ect",
+        "score": -68.81007494147893
+      },
+      {
+        "text": "to from the people the ect ect",
+        "score": -68.8432794820425
+      },
+      {
+        "text": "to from the second of ect ect",
+        "score": -68.9155019822916
+      }
+    ]
+  },
+  {
+    "id": "enron_7",
+    "reference": "noted in the notice sent on monday the iso will mark as confidential",
+    "hypothesis": "because of the people from the people the iso and from the individual",
+    "score": -102.85941593262166,
+    "word_match_ratio": 0.16666666666666666,
+    "top_n": [
+      {
+        "text": "because of the people from the people the iso and from the individual",
+        "score": -102.85941593262166
+      },
+      {
+        "text": "because of the people from the second the iso and from the individual",
+        "score": -102.94090259673722
+      },
+      {
+        "text": "because of the people from the people the iso and from the international",
+        "score": -103.27321433183121
+      },
+      {
+        "text": "because of the people from the second the iso and from the international",
+        "score": -103.35470099594677
+      },
+      {
+        "text": "because of the number from the people the iso and from the individual",
+        "score": -103.41932709835974
+      }
+    ]
+  },
+  {
+    "id": "enron_8",
+    "reference": "breakthrough in the 21st century a free textbook was a",
+    "hypothesis": "interest in the 21st between a and industry and a",
+    "score": -82.0497633544885,
+    "word_match_ratio": 0.4444444444444444,
+    "top_n": [
+      {
+        "text": "interest in the 21st between a and industry and a",
+        "score": -82.0497633544885
+      },
+      {
+        "text": "interest in the 21st between a and available for a",
+        "score": -82.2092987856838
+      },
+      {
+        "text": "control of the 21st between a and industry and a",
+        "score": -82.32800032810546
+      },
+      {
+        "text": "interest in the 21st something i have questions and i",
+        "score": -82.44314978923397
+      },
+      {
+        "text": "interest in the 21st something i will probably have a",
+        "score": -82.58342557830697
+      }
+    ]
+  },
+  {
+    "id": "enron_9",
+    "reference": "able to get back with dave with more detailed estimates of cost savings",
+    "hypothesis": "one of this and that and that this business including the state public",
+    "score": -97.20217847796323,
+    "word_match_ratio": 0.08333333333333333,
+    "top_n": [
+      {
+        "text": "one of this and that and that this business including the state public",
+        "score": -97.20217847796323
+      },
+      {
+        "text": "one of this and that and that this business including the state between",
+        "score": -97.80830867964758
+      },
+      {
+        "text": "one of this and that and that this business including the one question",
+        "score": -98.06650397471856
+      },
+      {
+        "text": "one of this and that and that this business including the state during",
+        "score": -98.14549854130034
+      },
+      {
+        "text": "one of this and that and that this business including the state already",
+        "score": -98.16333765706125
+      }
+    ]
+  }
+]

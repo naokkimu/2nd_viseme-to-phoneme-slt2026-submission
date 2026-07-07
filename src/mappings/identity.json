@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "map_id": "identity",
+    "description": "No-compression ARPAbet identity map; each CMU phoneme maps to its own token.",
+    "n_tokens": 39,
+    "tokenization": "Stress digits are stripped before lookup by BeamSearchVisemeProcessor."
+  },
+  "consonants": {
+    "B": ["B"],
+    "CH": ["CH"],
+    "D": ["D"],
+    "DH": ["DH"],
+    "F": ["F"],
+    "G": ["G"],
+    "HH": ["HH"],
+    "JH": ["JH"],
+    "K": ["K"],
+    "L": ["L"],
+    "M": ["M"],
+    "N": ["N"],
+    "NG": ["NG"],
+    "P": ["P"],
+    "R": ["R"],
+    "S": ["S"],
+    "SH": ["SH"],
+    "T": ["T"],
+    "TH": ["TH"],
+    "V": ["V"],
+    "W": ["W"],
+    "Y": ["Y"],
+    "Z": ["Z"],
+    "ZH": ["ZH"]
+  },
+  "vowels": {
+    "AA": ["AA"],
+    "AE": ["AE"],
+    "AH": ["AH"],
+    "AO": ["AO"],
+    "AW": ["AW"],
+    "AY": ["AY"],
+    "EH": ["EH"],
+    "ER": ["ER"],
+    "EY": ["EY"],
+    "IH": ["IH"],
+    "IY": ["IY"],
+    "OW": ["OW"],
+    "OY": ["OY"],
+    "UH": ["UH"],
+    "UW": ["UW"]
+  }
+}

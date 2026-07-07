@@ -1,0 +1,21 @@
+{
+  "input_bib": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/v2p_phonotactic_rank_fusion_literature/references.bib",
+  "output_clean_bib": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/v2p_phonotactic_rank_fusion_literature/references_clean.bib",
+  "total_entries_input": 14,
+  "total_entries_clean": 14,
+  "deduplicate": true,
+  "sort": "key",
+  "descending": false,
+  "fixes": [],
+  "removed_entries": [],
+  "key_changes": [],
+  "errors": [],
+  "warnings": [],
+  "doi_verification": {
+    "doi_total": 12,
+    "doi_verified_ok": 12,
+    "doi_verified_fail": 0,
+    "doi_verified_skipped": 0,
+    "failed_dois": []
+  }
+}

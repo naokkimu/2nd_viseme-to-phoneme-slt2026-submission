@@ -1,0 +1,57 @@
+{
+    "consonants": {
+        "group_1": [
+            "AO",
+            "AY",
+            "D",
+            "EH",
+            "G",
+            "M",
+            "OY",
+            "TH"
+        ],
+        "group_2": [
+            "AA",
+            "AE",
+            "AW",
+            "B",
+            "DH",
+            "EY",
+            "HH",
+            "IH",
+            "JH",
+            "N",
+            "P",
+            "R",
+            "SH",
+            "UW",
+            "W"
+        ],
+        "group_3": [
+            "CH",
+            "F",
+            "IY",
+            "K",
+            "NG",
+            "OW",
+            "S",
+            "UH",
+            "V",
+            "Y"
+        ]
+    },
+    "vowels": {
+        "group_1": [
+            "AH",
+            "ER",
+            "ZH"
+        ],
+        "group_2": [
+            "L"
+        ],
+        "group_3": [
+            "T",
+            "Z"
+        ]
+    }
+}

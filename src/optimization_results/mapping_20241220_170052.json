@@ -1,0 +1,16 @@
+{
+    "consonants": {
+        "stop": ["P", "B", "M", "T", "D", "K", "G"],
+        "fricative": ["F", "V", "TH", "DH", "S", "Z", "SH", "ZH", "HH"],
+        "affricate": ["CH", "JH"],
+        "nasal": ["N", "NG"],
+        "liquid": ["L", "R"],
+        "glide": ["W", "Y"]
+    },
+    "vowels": {
+        "high": ["IY", "IH", "UH", "UW"],
+        "mid": ["EH", "AH", "ER", "AO"],
+        "low": ["AE", "AA"],
+        "diphthong": ["EY", "AY", "OY", "AW", "OW"]
+    }
+} 

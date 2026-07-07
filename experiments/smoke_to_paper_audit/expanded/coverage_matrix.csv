@@ -1,0 +1,11 @@
+area,blocker,observed,observed_map_count,observed_noise_types,observed_seed_count,observed_values,planned_field,planned_value,run_scale,source_artifact,status
+random_map_distribution,,True,6,,3,,K,4,expanded,experiments/random_map_distribution/expanded/k4/results.json,complete
+random_map_distribution,,True,6,,3,,K,6,expanded,experiments/random_map_distribution/expanded/k6/results.json,complete
+random_map_distribution,,True,6,,3,,K,8,expanded,experiments/random_map_distribution/expanded/k8/results.json,complete
+random_map_distribution,,True,6,,3,,K,10,expanded,experiments/random_map_distribution/expanded/k10/results.json,complete
+random_map_distribution,,True,6,,3,,K,12,expanded,experiments/random_map_distribution/expanded/k12/results.json,complete
+random_map_distribution,,True,6,,3,,K,15,expanded,experiments/random_map_distribution/expanded/k15/results.json,complete
+random_map_distribution,,True,6,,3,,K,20,expanded,experiments/random_map_distribution/expanded/k20/results.json,complete
+budget_sweep,,True,,,,"30,100",beam_widths,"30,100",expanded,experiments/budget_sweep/expanded/results.json,complete
+budget_sweep,,True,,,,"10,30,100,300,1000",nbest_budgets,"10,30,100,300,1000",expanded,experiments/budget_sweep/expanded/results.json,complete
+noise_robustness,,True,,"substitution,dropout",,"0,5,10,20,30",noise_rates,"0,5,10,20,30",expanded,experiments/noise_robustness/expanded/results.json,complete

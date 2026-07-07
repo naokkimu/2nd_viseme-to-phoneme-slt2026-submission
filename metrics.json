@@ -1,0 +1,19 @@
+{
+  "SeqAccBase": null,
+  "CIlo": "",
+  "CIhi": "",
+  "DeltaRRFKenLM": null,
+  "SignWins": "",
+  "SignLoss": "",
+  "SignN": "",
+  "Psign": "",
+  "CliffsDelta": "",
+  "ChangedKenLM": "",
+  "DegradeKenLM": "",
+  "McNemarB": "",
+  "McNemarC": "",
+  "PMcN": "",
+  "SeqAccRRFTopTwenty": null,
+  "DeltaRRFTopTwenty": null,
+  "SeqAccRRFKenLM": null
+}

@@ -1,0 +1,11 @@
+mapping,method_id,method_name,method_family,n,SeqAcc,WER,CER,changed_count,changed_rate,degraded_count,degradation_rate,hallucination_oov_count,hallucination_oov_rate,correct_candidate_selected_count,correct_candidate_selected_rate,LLM_helped,LLM_hurt,selected_best,selected_worse,llm_calls,api_calls,candidate_count,latency_sec
+identity,M0,no_llm_top_candidate,candidate_constrained,3,1.0,0.0,0.0,0,0.0,0,0.0,0,0.0,3,1.0,0,0,3,0,0,0,30.0,0.926005833335997
+identity,M1,mock_constrained_llm_rerank,candidate_constrained,3,1.0,0.0,0.0,0,0.0,0,0.0,0,0.0,3,1.0,0,0,3,0,0,0,30.0,0.926005833335997
+identity,M2,mock_direct_llm_generation,unconstrained_generation,3,0.0,1.1481481481481481,0.8146527777777778,3,1.0,3,1.0,3,1.0,0,0.0,0,3,0,3,0,0,30.0,0.926005833335997
+identity,M3,mock_map_definition_only_generation,unconstrained_generation,3,0.0,0.927536231884058,0.46881944444444446,3,1.0,3,1.0,3,1.0,0,0.0,0,3,0,3,0,0,30.0,0.926005833335997
+identity,M4,mock_lattice_candidate_rerank,candidate_constrained,3,1.0,0.0,0.0,0,0.0,0,0.0,0,0.0,3,1.0,0,0,3,0,0,0,30.0,0.926005833335997
+medium_compression1,M0,no_llm_top_candidate,candidate_constrained,3,0.0,0.35392224522659305,0.21,0,0.0,0,0.0,0,0.0,0,0.0,0,0,0,3,0,0,30.0,0.8681765000025431
+medium_compression1,M1,mock_constrained_llm_rerank,candidate_constrained,3,0.3333333333333333,0.22705314009661834,0.14395833333333333,3,1.0,0,0.0,0,0.0,1,0.3333333333333333,3,0,3,0,0,0,30.0,0.8681765000025431
+medium_compression1,M2,mock_direct_llm_generation,unconstrained_generation,3,0.0,1.1481481481481481,0.8146527777777778,3,1.0,3,1.0,3,1.0,0,0.0,0,3,0,3,0,0,30.0,0.8681765000025431
+medium_compression1,M3,mock_map_definition_only_generation,unconstrained_generation,3,0.0,0.927536231884058,4.718125,3,1.0,3,1.0,3,1.0,0,0.0,0,3,0,3,0,0,30.0,0.8681765000025431
+medium_compression1,M4,mock_lattice_candidate_rerank,candidate_constrained,3,0.0,0.35392224522659305,0.21,0,0.0,0,0.0,0,0.0,0,0.0,0,0,0,3,0,0,30.0,0.8681765000025431

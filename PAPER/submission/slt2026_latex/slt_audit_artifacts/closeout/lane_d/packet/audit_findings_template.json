@@ -1,0 +1,31 @@
+{
+  "pdf": "main.pdf",
+  "page_count": 6,
+  "visual_status": "Pass / Needs minor polish / Needs revision / Blocked",
+  "overall_aesthetic_risk": "Low / Medium / High",
+  "one_sentence_diagnosis": "",
+  "highest_impact_fixes": [
+    {
+      "rank": 1,
+      "severity": "P0 / P1 / P2 / P3",
+      "pages": "",
+      "issue": "",
+      "why_it_matters": "",
+      "concrete_latex_or_design_fix": ""
+    }
+  ],
+  "page_specific_findings": [
+    {
+      "page": 1,
+      "severity": "P0 / P1 / P2 / P3",
+      "visual_evidence": "",
+      "recommendation": ""
+    }
+  ],
+  "global_notes": [],
+  "inspection_attestation": {
+    "contact_sheets_inspected": false,
+    "full_page_pngs_inspected": [],
+    "automated_diagnostics_used_only_as_supporting_evidence": true
+  }
+}

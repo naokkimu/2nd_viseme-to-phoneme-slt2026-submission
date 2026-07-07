@@ -1,0 +1,9 @@
+version: "1.0"
+mode: composite-writing-reviewer-and-editing-loop
+target: PAPER/submission/slt2026_latex/main.tex
+artifact_root: ~/viseme_writing_loop/slt2026
+max_iterations: 5
+last_completed: iter_005
+stop_when: writing_gate_pass
+status: pass
+iteration: 5

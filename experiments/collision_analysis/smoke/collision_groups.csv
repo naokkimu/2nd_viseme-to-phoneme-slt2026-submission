@@ -1,0 +1,5 @@
+group_id,token_signature,word_count,corpus_token_count,frequency_weighted_collision,minimal_pair_count,pair_count,minimal_pair_collision_rate,high_frequency_word_count,high_frequency_words,example_words,minimal_pair_examples,mapping,mapping_family,map_type,WER_contribution,rank_collapse_count,rank_observation_count,rank_collapse_rate
+g0001,group_5 group_3 group_5,2,3,0.06521739130434782,0,1,0.0,2,where your,where your,,medium_compression1,designed_compressed,designed_compressed,0.08695652173913043,3,3,1.0
+g0002,group_6 group_3,2,3,0.06521739130434782,0,1,0.0,2,to be,to be,,medium_compression1,designed_compressed,designed_compressed,0.043478260869565216,3,3,1.0
+g0002,IH C_COLLAPSED,2,2,0.043478260869565216,1,1,1.0,2,in it,in it,in/it,stress_consonants_collapsed_vowels_preserved,phonology_stress_test,consonant_collapse,0.08695652173913043,2,2,1.0
+g0001,C_COLLAPSED AO C_COLLAPSED,2,2,0.043478260869565216,1,1,1.0,2,for your,for your,for/your,stress_consonants_collapsed_vowels_preserved,phonology_stress_test,consonant_collapse,0.043478260869565216,2,2,1.0

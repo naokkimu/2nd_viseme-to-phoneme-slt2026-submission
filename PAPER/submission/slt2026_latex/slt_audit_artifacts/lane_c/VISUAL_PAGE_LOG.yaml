@@ -1,0 +1,53 @@
+pdf: /Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/build/main.pdf
+render_dir: lane_d/packet/renders
+dpi: 200
+page_count: 6
+inspection_complete: true
+contact_sheet_used_for_triage: true
+full_page_renders_read: true
+pages:
+  - page: 1
+    render: lane_d/packet/renders/page-1.png
+    inspected: true
+    method: agent_image_read
+    notes: "Title/abstract/keywords OK; double-blind; abstract ~6 lines (110 words); no page numbers."
+    findings: []
+  - page: 2
+    render: lane_d/packet/renders/page-2.png
+    inspected: true
+    method: agent_image_read
+    notes: "Method + Experimental setup; Eq.(1); headings IEEE style."
+    findings: []
+  - page: 3
+    render: lane_d/packet/renders/page-3.png
+    inspected: true
+    method: agent_image_read
+    notes: "Tables I–III; Section IV header at bottom-left with two lines only."
+    findings:
+      - id: V-003
+        severity: P2
+        summary: "Section IV orphan at column foot."
+  - page: 4
+    render: lane_d/packet/renders/page-4.png
+    inspected: true
+    method: agent_image_read
+    notes: "Tables IV–VII in single columns; Sections V–VI start; no overlap."
+    findings: []
+  - page: 5
+    render: lane_d/packet/renders/page-5.png
+    inspected: true
+    method: agent_image_read
+    notes: "Tables VIII–IX top; Sections VII–IX prose below; Limitations starts top-right."
+    findings:
+      - id: V-005
+        severity: P3
+        summary: "Two floats at page top before discussion prose."
+  - page: 6
+    render: lane_d/packet/renders/page-6.png
+    inspected: true
+    method: agent_image_read
+    notes: "Tables X–XII left; Conclusion complete left; REFERENCES [1]–[11] right; minor white gap below refs."
+    findings:
+      - id: V-006
+        severity: P2
+        summary: "Final page mixes supplemental tables with Conclusion and References."

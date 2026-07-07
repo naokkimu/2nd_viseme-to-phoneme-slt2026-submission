@@ -1,0 +1,15 @@
+\begin{abstract}
+Under compressed phoneme-token maps, merged N-best pools often contain recoverable
+transcripts that beam scoring misses.
+We study stored-pool LLM naturalness reranking without retraining the visual encoder,
+using diversified CTC beams, a KenLM phonotactic prior, and reciprocal rank fusion (RRF).
+On the LRS3 pub500 subset ($N{=}\EvalN$), LLM-only reranking at Top-$K{=}30$ with gate
+$\leq 12$ lifts beam-best SeqAcc from \textbf{\SeqAccBase\%} by \textbf{+\DeltaLLM} points
+(95\% CI \textbf{[+\CIloKen, +\CIhiKen]}).
+We quantify when reranking helps through recoverability profiling over collision structure,
+candidate budget, and map design.
+Cached stored-pool reranking adds negligible latency; uncached LLM API calls dominate wall
+time.
+All experiments use fixed recognizer weights and pre-merged pools under explicit scope
+limits (Section~\ref{sec:limits}).
+\end{abstract}

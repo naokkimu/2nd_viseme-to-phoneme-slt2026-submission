@@ -1,0 +1,1608 @@
+{
+  "results": [
+    {
+      "original_sentence": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file",
+      "beam_search": {
+        "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 fire",
+        "match_ratio": 65.21739130434783
+      },
+      "original_reranking": {
+        "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 file",
+        "match_ratio": 69.56521739130434
+      },
+      "improved_reranking": {
+        "best_match": "stuff i have a 0 1 winding problem will set up to fixed i felt this in from your 2 16 01 file",
+        "match_ratio": 69.56521739130434
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "rating drops below investment grade according to company filings",
+      "beam_search": {
+        "best_match": "writing blocks course investment great according to company failings",
+        "match_ratio": 44.44444444444444
+      },
+      "original_reranking": {
+        "best_match": "writing blocks course investment great according to company filings",
+        "match_ratio": 55.55555555555556
+      },
+      "improved_reranking": {
+        "best_match": "writing blocks course investment great according to company filings",
+        "match_ratio": 55.55555555555556
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "those instances where limits are granted to a business unit for a basket of",
+      "beam_search": {
+        "best_match": "those instances where records are granted to a business unit for a basket of",
+        "match_ratio": 92.85714285714286
+      },
+      "original_reranking": {
+        "best_match": "those instances where limits are granted to a business unit for a basket of",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "those instances where limits are granted to a business unit for a basket of",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "http pubs bna com ip bna den nsf id a0a4y6f4v2_",
+      "beam_search": {
+        "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+        "match_ratio": 50.0
+      },
+      "original_reranking": {
+        "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+        "match_ratio": 50.0
+      },
+      "improved_reranking": {
+        "best_match": "http today bna got it bna been nsf it a0a4y6f4v2_",
+        "match_ratio": 50.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "375 rene periard gatineau p quebec",
+      "beam_search": {
+        "best_match": "375 once periard gatineau be treated",
+        "match_ratio": 50.0
+      },
+      "original_reranking": {
+        "best_match": "375 once periard gatineau be treated",
+        "match_ratio": 50.0
+      },
+      "improved_reranking": {
+        "best_match": "375 runs periard gatineau be treated",
+        "match_ratio": 50.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "variances detected in load schedule",
+      "beam_search": {
+        "best_match": "fulgencio detected in rhode schedule",
+        "match_ratio": 60.0
+      },
+      "original_reranking": {
+        "best_match": "variances detected in rhode schedule",
+        "match_ratio": 80.0
+      },
+      "improved_reranking": {
+        "best_match": "variances detected in rhode schedule",
+        "match_ratio": 80.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "challenging is begging a better word each of you to pledge a certain",
+      "beam_search": {
+        "best_match": "challenging is putting a better what he of law to korea or certain",
+        "match_ratio": 53.84615384615385
+      },
+      "original_reranking": {
+        "best_match": "challenging is putting a better what he of law to korea or certain",
+        "match_ratio": 53.84615384615385
+      },
+      "improved_reranking": {
+        "best_match": "challenging is putting a better what he of law to korea or certain",
+        "match_ratio": 53.84615384615385
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca",
+      "beam_search": {
+        "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+        "match_ratio": 62.65060240963856
+      },
+      "original_reranking": {
+        "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+        "match_ratio": 62.65060240963856
+      },
+      "improved_reranking": {
+        "best_match": "to tell blaha atcopower back millsnw bp back akiss powersrc back gtooth moral energy back gkmacintyre but energy back ddma dynegy back derekl encoreenergy back was drawn engageenergy back mmah enmax back zufferli john dave_axford nexeninc back kris_yadav pcp to dallan midway canada to cape great powerex back christopher_mcdowall transalta back ken_yewell transalta back gwen_wenstron transcanada back kwillis enmax back dstuart utilicorp back dtro dynegy back imbeaur encorenergy back hemstock robert cofferei agroum back doucri city commission had at me david_thorn pcp to",
+        "match_ratio": 62.65060240963856
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "money managers are taking the grim profit tidings in stride",
+      "beam_search": {
+        "best_match": "many managers are taking the group traffic guidance in straight",
+        "match_ratio": 50.0
+      },
+      "original_reranking": {
+        "best_match": "many managers are taking the group traffic guidance in stride",
+        "match_ratio": 60.0
+      },
+      "improved_reranking": {
+        "best_match": "many managers are taking the group traffic guidance in stride",
+        "match_ratio": 60.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "notional revenue from physical flows to date 18 394 732 074",
+      "beam_search": {
+        "best_match": "notional revenue from physical allies to make 18 394 732 074",
+        "match_ratio": 81.81818181818183
+      },
+      "original_reranking": {
+        "best_match": "notional revenue from physical flows to make 18 394 732 074",
+        "match_ratio": 90.9090909090909
+      },
+      "improved_reranking": {
+        "best_match": "notional revenue from physical flows to make 18 394 732 074",
+        "match_ratio": 90.9090909090909
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "assistant tirana albania 6 98 9 98",
+      "beam_search": {
+        "best_match": "assistant tijuana albania 6 98 9 98",
+        "match_ratio": 85.71428571428571
+      },
+      "original_reranking": {
+        "best_match": "assistant tijuana albania 6 98 9 98",
+        "match_ratio": 85.71428571428571
+      },
+      "improved_reranking": {
+        "best_match": "assistant tijuana albania 6 98 9 98",
+        "match_ratio": 85.71428571428571
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "to phil demoes corp enron enron",
+      "beam_search": {
+        "best_match": "to their demoes called enron enron",
+        "match_ratio": 66.66666666666666
+      },
+      "original_reranking": {
+        "best_match": "to their demoes called enron enron",
+        "match_ratio": 66.66666666666666
+      },
+      "improved_reranking": {
+        "best_match": "to their demoes called enron enron",
+        "match_ratio": 66.66666666666666
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london",
+      "beam_search": {
+        "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+        "match_ratio": 80.95238095238095
+      },
+      "original_reranking": {
+        "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+        "match_ratio": 80.95238095238095
+      },
+      "improved_reranking": {
+        "best_match": "seen 11 18 2001 at 12 00 00 at london for soon 11 18 2001 at 12 00 00 p.m. london",
+        "match_ratio": 80.95238095238095
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "of conservation as well as the need to create new sources of energy",
+      "beam_search": {
+        "best_match": "of conservation as well as the need to create new sources of energy",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "of conservation as well as the need to create new sources of energy",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "of conservation as well as the need to create new sources of energy",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "transfer across its approval of eaf under the electricity declaration",
+      "beam_search": {
+        "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+        "match_ratio": 80.0
+      },
+      "original_reranking": {
+        "best_match": "transfer abuse its approval of eaf into the electricity declaration",
+        "match_ratio": 80.0
+      },
+      "improved_reranking": {
+        "best_match": "transfer across its approval of eaf into the electricity declaration",
+        "match_ratio": 90.0
+      },
+      "difference": 10.0
+    },
+    {
+      "original_sentence": "subject utilities electric deregulation as power prices rise businesses",
+      "beam_search": {
+        "best_match": "subject utilities electric deregulation as power prices rose businesses",
+        "match_ratio": 88.88888888888889
+      },
+      "original_reranking": {
+        "best_match": "subject utilities electric deregulation as power prices rose businesses",
+        "match_ratio": 88.88888888888889
+      },
+      "improved_reranking": {
+        "best_match": "subject utilities electric deregulation as power prices rose businesses",
+        "match_ratio": 88.88888888888889
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "window to industry financial and risk management tools available from",
+      "beam_search": {
+        "best_match": "wants to industry financial and used management course available from",
+        "match_ratio": 70.0
+      },
+      "original_reranking": {
+        "best_match": "wants to industry financial and used management course available from",
+        "match_ratio": 70.0
+      },
+      "improved_reranking": {
+        "best_match": "wants to industry financial and used management course available from",
+        "match_ratio": 70.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "independent energy producers association",
+      "beam_search": {
+        "best_match": "independent energy produces association",
+        "match_ratio": 75.0
+      },
+      "original_reranking": {
+        "best_match": "independent energy producers association",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "independent energy producers association",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "matt to report on anything else of which he is aware",
+      "beam_search": {
+        "best_match": "back to report on anything away of which he is aware",
+        "match_ratio": 81.81818181818183
+      },
+      "original_reranking": {
+        "best_match": "back to report on anything away of which he is aware",
+        "match_ratio": 81.81818181818183
+      },
+      "improved_reranking": {
+        "best_match": "back to report on anything away of which he is aware",
+        "match_ratio": 81.81818181818183
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "tuesday june 19 at 10 a m houston time to discuss these cost saving",
+      "beam_search": {
+        "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+        "match_ratio": 57.14285714285714
+      },
+      "original_reranking": {
+        "best_match": "mr. june 19 at 10 or it western time to discuss this past saving",
+        "match_ratio": 57.14285714285714
+      },
+      "improved_reranking": {
+        "best_match": "mr. june 19 at 10 or it western time to discuss this past shaving",
+        "match_ratio": 50.0
+      },
+      "difference": -7.142857142857139
+    },
+    {
+      "original_sentence": "to michael horning enron communications enron communications",
+      "beam_search": {
+        "best_match": "to table horning enron communications enron communications",
+        "match_ratio": 85.71428571428571
+      },
+      "original_reranking": {
+        "best_match": "to table horning enron communications enron communications",
+        "match_ratio": 85.71428571428571
+      },
+      "improved_reranking": {
+        "best_match": "to table horning enron communications enron communications",
+        "match_ratio": 85.71428571428571
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "we understand that the commission will be obtaining trading data for",
+      "beam_search": {
+        "best_match": "you understand that the commission will be obtaining broken data for",
+        "match_ratio": 81.81818181818183
+      },
+      "original_reranking": {
+        "best_match": "you understand that the commission will be obtaining trading data for",
+        "match_ratio": 90.9090909090909
+      },
+      "improved_reranking": {
+        "best_match": "you understand that the commission will be obtaining trading data for",
+        "match_ratio": 90.9090909090909
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "br br br br",
+      "beam_search": {
+        "best_match": "br br br br",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "br br br br",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "br br br br",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "pal parks loan paybacks not available",
+      "beam_search": {
+        "best_match": "cal barco line baydhabo not available",
+        "match_ratio": 33.33333333333333
+      },
+      "original_reranking": {
+        "best_match": "cal barco line baydhabo not available",
+        "match_ratio": 33.33333333333333
+      },
+      "improved_reranking": {
+        "best_match": "cal barco line boycotts not available",
+        "match_ratio": 33.33333333333333
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "should you need to modify your account information go to",
+      "beam_search": {
+        "best_match": "should we need to modify will account information may be",
+        "match_ratio": 60.0
+      },
+      "original_reranking": {
+        "best_match": "should we need to modify will account information may be",
+        "match_ratio": 60.0
+      },
+      "improved_reranking": {
+        "best_match": "should we need to modify well amount information may be",
+        "match_ratio": 50.0
+      },
+      "difference": -10.0
+    },
+    {
+      "original_sentence": "simply log on to www ashford com make your selection and enter your gift",
+      "beam_search": {
+        "best_match": "simply would on to www favored god make your selection and under your moved",
+        "match_ratio": 64.28571428571429
+      },
+      "original_reranking": {
+        "best_match": "simply would on to www favored god make your selection and under your moved",
+        "match_ratio": 64.28571428571429
+      },
+      "improved_reranking": {
+        "best_match": "simply would on to www favored god make your selection and under your moved",
+        "match_ratio": 64.28571428571429
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "hartsoe corp enron enron mary hain hou ect ect pallen enron com",
+      "beam_search": {
+        "best_match": "hartsoe called enron enron color around her ect ect pallen enron back",
+        "match_ratio": 58.333333333333336
+      },
+      "original_reranking": {
+        "best_match": "hartsoe called enron enron color around her ect ect pallen enron back",
+        "match_ratio": 58.333333333333336
+      },
+      "improved_reranking": {
+        "best_match": "hartsoe called enron enron carry around her ect ect pallen enron back",
+        "match_ratio": 58.333333333333336
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "next day payments for fx currently we are severely hampered because our",
+      "beam_search": {
+        "best_match": "next day moments for fx currently we are severely hampered because she",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "next day payments for fx currently we are severely hampered because she",
+        "match_ratio": 91.66666666666666
+      },
+      "improved_reranking": {
+        "best_match": "next day payments for fx currently we are severely hampered because she",
+        "match_ratio": 91.66666666666666
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "can you confirm that this is a complete list",
+      "beam_search": {
+        "best_match": "can you confirm that this is a complete list",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "can you confirm that this is a complete list",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "can you confirm that this is a complete list",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "german law it would probably be very difficult to prove that he has acted",
+      "beam_search": {
+        "best_match": "german were it would probably be very difficult to prove that he has acted",
+        "match_ratio": 92.85714285714286
+      },
+      "original_reranking": {
+        "best_match": "german were it would probably be very difficult to prove that he has acted",
+        "match_ratio": 92.85714285714286
+      },
+      "improved_reranking": {
+        "best_match": "heating were it would probably be very difficult to prove that he has acted",
+        "match_ratio": 85.71428571428571
+      },
+      "difference": -7.142857142857153
+    },
+    {
+      "original_sentence": "am sure the tape or whatever was not made in one sitting",
+      "beam_search": {
+        "best_match": "am sure the date or whatever was not made in one second",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "am sure the date or whatever was not made in one second",
+        "match_ratio": 83.33333333333334
+      },
+      "improved_reranking": {
+        "best_match": "am sure the date or whatever was not made in one second",
+        "match_ratio": 83.33333333333334
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "outage test dev maintenance for multiple servers",
+      "beam_search": {
+        "best_match": "idea must give maintenance for multiple service",
+        "match_ratio": 42.857142857142854
+      },
+      "original_reranking": {
+        "best_match": "idea must give maintenance for portable service",
+        "match_ratio": 28.57142857142857
+      },
+      "improved_reranking": {
+        "best_match": "idea must give maintenance for portable service",
+        "match_ratio": 28.57142857142857
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "here is a new file for 12 15",
+      "beam_search": {
+        "best_match": "here is a new fire for 12 15",
+        "match_ratio": 87.5
+      },
+      "original_reranking": {
+        "best_match": "here is a new file for 12 15",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "here is a new file for 12 15",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "from jeff dasovich on 06 19 2001 05 49 pm cdt",
+      "beam_search": {
+        "best_match": "from chief dasovich on 06 19 2001 05 49 p.m. cdt",
+        "match_ratio": 81.81818181818183
+      },
+      "original_reranking": {
+        "best_match": "from chief dasovich on 06 19 2001 05 49 p.m. cdt",
+        "match_ratio": 81.81818181818183
+      },
+      "improved_reranking": {
+        "best_match": "from chief dasovich on 06 19 2001 05 49 p.m. cdt",
+        "match_ratio": 81.81818181818183
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "came from aggressive buying from a believed to be large northwestern",
+      "beam_search": {
+        "best_match": "came from aggressive going from a believed to be large northwestern",
+        "match_ratio": 90.9090909090909
+      },
+      "original_reranking": {
+        "best_match": "came from aggressive going from a believed to be large northwestern",
+        "match_ratio": 90.9090909090909
+      },
+      "improved_reranking": {
+        "best_match": "came from aggressive going from a believed to be large northwestern",
+        "match_ratio": 90.9090909090909
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "in demand ppv's kingpin player was already talking to affiliates about",
+      "beam_search": {
+        "best_match": "in command ppv's pending player was already coming to affiliates about",
+        "match_ratio": 72.72727272727273
+      },
+      "original_reranking": {
+        "best_match": "in command ppv's pending player was already coming to affiliates about",
+        "match_ratio": 72.72727272727273
+      },
+      "improved_reranking": {
+        "best_match": "in demand ppv's pending player was already coming to affiliates about",
+        "match_ratio": 81.81818181818183
+      },
+      "difference": 9.090909090909093
+    },
+    {
+      "original_sentence": "fax 213 624 0643",
+      "beam_search": {
+        "best_match": "that's 213 624 0643",
+        "match_ratio": 75.0
+      },
+      "original_reranking": {
+        "best_match": "that's 213 624 0643",
+        "match_ratio": 75.0
+      },
+      "improved_reranking": {
+        "best_match": "that's 213 624 0643",
+        "match_ratio": 75.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "sent monday january 22 2001 11 12 am",
+      "beam_search": {
+        "best_match": "cent monday january 22 2001 11 12 at",
+        "match_ratio": 75.0
+      },
+      "original_reranking": {
+        "best_match": "sent monday jan. 22 2001 11 12 at",
+        "match_ratio": 75.0
+      },
+      "improved_reranking": {
+        "best_match": "sent monday jan. 22 2001 11 12 at",
+        "match_ratio": 75.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "natural gas futures prices",
+      "beam_search": {
+        "best_match": "natural gas arduous places",
+        "match_ratio": 50.0
+      },
+      "original_reranking": {
+        "best_match": "natural gas arduous crises",
+        "match_ratio": 50.0
+      },
+      "improved_reranking": {
+        "best_match": "natural gas arduous prices",
+        "match_ratio": 75.0
+      },
+      "difference": 25.0
+    },
+    {
+      "original_sentence": "fax 301 280 6601",
+      "beam_search": {
+        "best_match": "that's 301 280 6601",
+        "match_ratio": 75.0
+      },
+      "original_reranking": {
+        "best_match": "that's 301 280 6601",
+        "match_ratio": 75.0
+      },
+      "improved_reranking": {
+        "best_match": "that's 301 280 6601",
+        "match_ratio": 75.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "delete all occurances of this email from your mail box immediately",
+      "beam_search": {
+        "best_match": "married or occurances of this ecole from your goal tax immediately",
+        "match_ratio": 54.54545454545454
+      },
+      "original_reranking": {
+        "best_match": "married or occurances of this ecole from your goal tax immediately",
+        "match_ratio": 54.54545454545454
+      },
+      "improved_reranking": {
+        "best_match": "married or occurances of this ecole from your goal tax immediately",
+        "match_ratio": 54.54545454545454
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "for five year contracts or 69 for 10 year contracts the legislature also",
+      "beam_search": {
+        "best_match": "for five year contracts or 69 for 10 will contracts for legislature also",
+        "match_ratio": 92.3076923076923
+      },
+      "original_reranking": {
+        "best_match": "for five year contracts or 69 for 10 will contracts for legislature also",
+        "match_ratio": 92.3076923076923
+      },
+      "improved_reranking": {
+        "best_match": "for five year contracts or 69 for 10 where contracts for legislature also",
+        "match_ratio": 92.3076923076923
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "units of ena ebs and enron investment partners additionally the enron",
+      "beam_search": {
+        "best_match": "units of any ebs and enron investment darkness additionally the enron",
+        "match_ratio": 81.81818181818183
+      },
+      "original_reranking": {
+        "best_match": "units of any ebs and enron investment partners additionally for enron",
+        "match_ratio": 81.81818181818183
+      },
+      "improved_reranking": {
+        "best_match": "units of any ebs and enron investment partners additionally for enron",
+        "match_ratio": 81.81818181818183
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "144 25 179 66 by gmgw01 oraclecorp com 8 8 8 sun 8 8 8 with esmtp id",
+      "beam_search": {
+        "best_match": "144 25 179 66 by gmgw01 oraclecorp back 8 8 8 seen 8 8 8 with esmtp it",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "144 25 179 66 by gmgw01 oraclecorp back 8 8 8 seen 8 8 8 with esmtp it",
+        "match_ratio": 83.33333333333334
+      },
+      "improved_reranking": {
+        "best_match": "144 25 179 66 by gmgw01 oraclecorp back 8 8 8 seen 8 8 8 with esmtp it",
+        "match_ratio": 83.33333333333334
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "subject re time stamp on stock quotes",
+      "beam_search": {
+        "best_match": "subject way time stopped on stock claims",
+        "match_ratio": 57.14285714285714
+      },
+      "original_reranking": {
+        "best_match": "subject way time stopped on stock claims",
+        "match_ratio": 57.14285714285714
+      },
+      "improved_reranking": {
+        "best_match": "subject way time stopped on stock claims",
+        "match_ratio": 57.14285714285714
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "massey said that agency's investigation of overcharges for january also",
+      "beam_search": {
+        "best_match": "posse said that agencies investigation of overcharges for january also",
+        "match_ratio": 80.0
+      },
+      "original_reranking": {
+        "best_match": "posse said that agencies investigation of overcharges for january also",
+        "match_ratio": 80.0
+      },
+      "improved_reranking": {
+        "best_match": "pasha said that agencies investigation of overcharges for january also",
+        "match_ratio": 80.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "gasper hou ect ect john h harrison hou ect ect michael philips hou ect ect",
+      "beam_search": {
+        "best_match": "master he ect ect john c. cherishing he ect ect total felix he ect ect",
+        "match_ratio": 46.666666666666664
+      },
+      "original_reranking": {
+        "best_match": "master he ect ect john c. cherishing he ect ect total felix he ect ect",
+        "match_ratio": 46.666666666666664
+      },
+      "improved_reranking": {
+        "best_match": "master he ect ect john c. cherishing he ect ect total felix he ect ect",
+        "match_ratio": 46.666666666666664
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "payment agreement with st mary's production llc which provides for the",
+      "beam_search": {
+        "best_match": "moment agreement with scream police protection llc which provides for the",
+        "match_ratio": 63.63636363636363
+      },
+      "original_reranking": {
+        "best_match": "payment agreement with scream police protection llc which provides for the",
+        "match_ratio": 72.72727272727273
+      },
+      "improved_reranking": {
+        "best_match": "payment agreement with scream police protection llc which provides for the",
+        "match_ratio": 72.72727272727273
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "he said annual contracts for physical baseload power for 2002 were trading daily up to 30 companies participated in the french market",
+      "beam_search": {
+        "best_match": "he said annual contracts for physical baseload power for 2002 were broken gaily up to 30 companies participated in the french market",
+        "match_ratio": 90.9090909090909
+      },
+      "original_reranking": {
+        "best_match": "he said annual contracts for physical baseload power for 2002 were trading gaily up to 30 companies participated in the french market",
+        "match_ratio": 95.45454545454545
+      },
+      "improved_reranking": {
+        "best_match": "he said annual contracts for physical baseload power for 2002 were trading gaily up to 30 companies participated in the french market",
+        "match_ratio": 95.45454545454545
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "7 elimination of affiliate setoff pages 8 9",
+      "beam_search": {
+        "best_match": "7 elimination of affiliate setoff pages 8 9",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "7 elimination of affiliate setoff pages 8 9",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "7 illumination of affiliate setoff pages 8 9",
+        "match_ratio": 87.5
+      },
+      "difference": -12.5
+    },
+    {
+      "original_sentence": "the gtc's must also be filed there are other questions being",
+      "beam_search": {
+        "best_match": "the gtc's must also be filed there are other questions being",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "the gtc's must also be filed there are other questions being",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "the gtc's must also be filed there are other questions being",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "should be dated the execution date of the turbine contract which i believe",
+      "beam_search": {
+        "best_match": "should be guided the execution might of the turbine contract which i believe",
+        "match_ratio": 84.61538461538461
+      },
+      "original_reranking": {
+        "best_match": "should be guided the execution time of the turbine contract which i believe",
+        "match_ratio": 84.61538461538461
+      },
+      "improved_reranking": {
+        "best_match": "should be guided the execution time of the turbine contract which i believe",
+        "match_ratio": 84.61538461538461
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "the board's special committee hired william r mclucas former head of enforcement at the sec to do the investigation and write a report for the committee the report is expected to be released before lay who resigned last week and board member powers who is also dean of the university of texas law school testify before congress on monday",
+      "beam_search": {
+        "best_match": "the courts special committee issued william are deputies vulgar herd of enforcement at the ship to be the investigation and like a record for the committee the record is expected to be released before way who resigned last week and board member powers he is also been of the university of texas were still testify before congress on monday",
+        "match_ratio": 74.57627118644068
+      },
+      "original_reranking": {
+        "best_match": "the courts special committee issued william are deputies vulgar herd of enforcement at the ship to be the investigation and like a record for the committee the record is expected to be released before way who resigned last week and board member powers he is also been of the university of texas were still testify before congress on monday",
+        "match_ratio": 74.57627118644068
+      },
+      "improved_reranking": {
+        "best_match": "the courts special committee issued william are deputies vulgar herd of enforcement at the ship to be the investigation and like a record for the committee the record is expected to be released before way who resigned last week and board member powers he is also been of the university of texas were still testify before congress on monday",
+        "match_ratio": 74.57627118644068
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "02 24 2000 11 25 am",
+      "beam_search": {
+        "best_match": "02 24 2000 11 25 at",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "02 24 2000 11 25 am",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "02 24 2000 11 25 am",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "to vince j kaminski hou ect ect",
+      "beam_search": {
+        "best_match": "to things as kaminsky he ect ect",
+        "match_ratio": 42.857142857142854
+      },
+      "original_reranking": {
+        "best_match": "two things as kaminsky he ect ect",
+        "match_ratio": 28.57142857142857
+      },
+      "improved_reranking": {
+        "best_match": "to things as kaminsky he ect ect",
+        "match_ratio": 42.857142857142854
+      },
+      "difference": 14.285714285714285
+    },
+    {
+      "original_sentence": "press release enron corp outlook now negative by s p",
+      "beam_search": {
+        "best_match": "press release enron called street no negative by as to",
+        "match_ratio": 50.0
+      },
+      "original_reranking": {
+        "best_match": "press release enron called street no negative by as to",
+        "match_ratio": 50.0
+      },
+      "improved_reranking": {
+        "best_match": "press release enron called street no negative by as to",
+        "match_ratio": 50.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "and image was thinly veiled he opened his speech with a reference to media's",
+      "beam_search": {
+        "best_match": "and image was thinly failed he opened his idea with a reference to pictures",
+        "match_ratio": 78.57142857142857
+      },
+      "original_reranking": {
+        "best_match": "and image was thinly failed he opened his idea with a reference to pictures",
+        "match_ratio": 78.57142857142857
+      },
+      "improved_reranking": {
+        "best_match": "and image was thinly filed he opened his idea with a reference to pictures",
+        "match_ratio": 78.57142857142857
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "cc lisa lees hou ect ect",
+      "beam_search": {
+        "best_match": "caesar lucy was he ect ect",
+        "match_ratio": 33.33333333333333
+      },
+      "original_reranking": {
+        "best_match": "caesar lucy was he ect ect",
+        "match_ratio": 33.33333333333333
+      },
+      "improved_reranking": {
+        "best_match": "susie lucy was he ect ect",
+        "match_ratio": 33.33333333333333
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "cc leslie hansen hou ect ect michelle cash hou ect ect",
+      "beam_search": {
+        "best_match": "caesar loosely johnson he ect ect missile cause he ect ect",
+        "match_ratio": 36.36363636363637
+      },
+      "original_reranking": {
+        "best_match": "caesar loosely johnson he ect ect missile cause he ect ect",
+        "match_ratio": 36.36363636363637
+      },
+      "improved_reranking": {
+        "best_match": "caesar loosely johnson he ect ect missile cause he ect ect",
+        "match_ratio": 36.36363636363637
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "it's any good i pull a zima from the",
+      "beam_search": {
+        "best_match": "its any but a more or city from the",
+        "match_ratio": 44.44444444444444
+      },
+      "original_reranking": {
+        "best_match": "its any but a more or city from the",
+        "match_ratio": 44.44444444444444
+      },
+      "improved_reranking": {
+        "best_match": "its any but a more or city from the",
+        "match_ratio": 44.44444444444444
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "anything more than science experiments said jeff miller of boston's beacon",
+      "beam_search": {
+        "best_match": "anything more than science experiments said hough color of boston's didn't",
+        "match_ratio": 72.72727272727273
+      },
+      "original_reranking": {
+        "best_match": "anything more than science experiments said hough color of boston's didn't",
+        "match_ratio": 72.72727272727273
+      },
+      "improved_reranking": {
+        "best_match": "anything more than science experiments said hough color of boston's didn't",
+        "match_ratio": 72.72727272727273
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "dr999244 msxsepc shell com 'roxanna gonzalez' rgonzalez lgc com",
+      "beam_search": {
+        "best_match": "dr999244 msxsepc sure back 'roxanna gonzalez' rgonzalez lgc back",
+        "match_ratio": 66.66666666666666
+      },
+      "original_reranking": {
+        "best_match": "dr999244 msxsepc sure back 'roxanna gonzalez' rgonzalez lgc back",
+        "match_ratio": 66.66666666666666
+      },
+      "improved_reranking": {
+        "best_match": "dr999244 msxsepc sure back 'roxanna gonzalez' rgonzalez lgc back",
+        "match_ratio": 66.66666666666666
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "offer solutions and resources that may be available from across the entire",
+      "beam_search": {
+        "best_match": "other solutions and resources that may be available from across the entire",
+        "match_ratio": 91.66666666666666
+      },
+      "original_reranking": {
+        "best_match": "other solutions and resources that may be available from across the entire",
+        "match_ratio": 91.66666666666666
+      },
+      "improved_reranking": {
+        "best_match": "offer solutions and resources that may be available from across the entire",
+        "match_ratio": 100.0
+      },
+      "difference": 8.333333333333343
+    },
+    {
+      "original_sentence": "pg e's request for perpetual authority to issue 2 billion in long term debt",
+      "beam_search": {
+        "best_match": "pg is request for perpetual authority to higher 2 million in one could get",
+        "match_ratio": 57.14285714285714
+      },
+      "original_reranking": {
+        "best_match": "pg is request for perpetual authority to issue 2 million in one could get",
+        "match_ratio": 64.28571428571429
+      },
+      "improved_reranking": {
+        "best_match": "pg is request for perpetual authority to issue 2 million in one could get",
+        "match_ratio": 64.28571428571429
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "fkirby austinc edu gvaughn austinc edu hoent000 mail uni mainz de",
+      "beam_search": {
+        "best_match": "fkirby austinc agree gvaughn austinc agree hoent000 goal lunch towns to",
+        "match_ratio": 45.45454545454545
+      },
+      "original_reranking": {
+        "best_match": "fkirby austinc agree gvaughn austinc agree hoent000 goal lunch towns to",
+        "match_ratio": 45.45454545454545
+      },
+      "improved_reranking": {
+        "best_match": "fkirby austinc agree gvaughn austinc agree hoent000 goal lunch towns to",
+        "match_ratio": 45.45454545454545
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "aacvbccakgcaagsa iewaayqd 4ataacvaccakgcaagga 9wewaacwd 2gtaacbadqhybma",
+      "beam_search": {
+        "best_match": "aacvbccakgcaagsa iewaayqd 4ataacvaccakgcaagga 9wewaacwd 2gtaacbadqhybma",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "aacvbccakgcaagsa iewaayqd 4ataacvaccakgcaagga 9wewaacwd 2gtaacbadqhybma",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "aacvbccakgcaagsa iewaayqd 4ataacvaccakgcaagga 9wewaacwd 2gtaacbadqhybma",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "a new credit sheet name number of contact w texican",
+      "beam_search": {
+        "best_match": "a new credit should note number of contact w. texican",
+        "match_ratio": 70.0
+      },
+      "original_reranking": {
+        "best_match": "a new credit should note number of contact w texican",
+        "match_ratio": 80.0
+      },
+      "improved_reranking": {
+        "best_match": "a new credit should note number of contact w texican",
+        "match_ratio": 80.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "parsing file o portland westdesk california scheduling iso final",
+      "beam_search": {
+        "best_match": "garson file a portland westdesk california scheduling iso final",
+        "match_ratio": 77.77777777777779
+      },
+      "original_reranking": {
+        "best_match": "garson file a portland westdesk california scheduling iso final",
+        "match_ratio": 77.77777777777779
+      },
+      "improved_reranking": {
+        "best_match": "garson file a portland westdesk calif. scheduling iso final",
+        "match_ratio": 66.66666666666666
+      },
+      "difference": -11.111111111111128
+    },
+    {
+      "original_sentence": "you in on the process we've followed since our discovery of certain possible",
+      "beam_search": {
+        "best_match": "were in on the process with followed since she discovery of certain possible",
+        "match_ratio": 76.92307692307693
+      },
+      "original_reranking": {
+        "best_match": "were in on the process with followed since she discovery of certain possible",
+        "match_ratio": 76.92307692307693
+      },
+      "improved_reranking": {
+        "best_match": "were in on the process with followed since our discovery of certain possible",
+        "match_ratio": 84.61538461538461
+      },
+      "difference": 7.692307692307679
+    },
+    {
+      "original_sentence": "http www tomjames com asp biopage asp empidn 05568",
+      "beam_search": {
+        "best_match": "http www tomjames god they'd biopage asked empidn 05568",
+        "match_ratio": 66.66666666666666
+      },
+      "original_reranking": {
+        "best_match": "http www tomjames god they'd biopage asked empidn 05568",
+        "match_ratio": 66.66666666666666
+      },
+      "improved_reranking": {
+        "best_match": "http www tomjames god they'd biopage asked empidn 05568",
+        "match_ratio": 66.66666666666666
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "contact with some folks at equiva which he believes is an internal",
+      "beam_search": {
+        "best_match": "contact with some votes at equiva which he believes as an internal",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "contact with some folks at equiva which he believes is an internal",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "contact with some folks at equiva which he believes is an internal",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "09 27 2000 12 36 pm",
+      "beam_search": {
+        "best_match": "09 27 2000 12 36 p.m.",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "09 27 2000 12 36 p.m.",
+        "match_ratio": 83.33333333333334
+      },
+      "improved_reranking": {
+        "best_match": "09 27 2000 12 36 touched",
+        "match_ratio": 83.33333333333334
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "subject re university of california california state university",
+      "beam_search": {
+        "best_match": "subject way university of california california state university",
+        "match_ratio": 87.5
+      },
+      "original_reranking": {
+        "best_match": "subject way university of california california state university",
+        "match_ratio": 87.5
+      },
+      "improved_reranking": {
+        "best_match": "subject way university of california calif. state university",
+        "match_ratio": 75.0
+      },
+      "difference": -12.5
+    },
+    {
+      "original_sentence": "sent friday july 27 2001 5 19 pm",
+      "beam_search": {
+        "best_match": "cent friday horse 27 2001 5 19 p.m.",
+        "match_ratio": 62.5
+      },
+      "original_reranking": {
+        "best_match": "cent friday july 27 2001 5 19 p.m.",
+        "match_ratio": 75.0
+      },
+      "improved_reranking": {
+        "best_match": "cent friday july 27 2001 5 19 p.m.",
+        "match_ratio": 75.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "programmers that there might be some language problems with these",
+      "beam_search": {
+        "best_match": "programmers that there might be said language problems with this",
+        "match_ratio": 80.0
+      },
+      "original_reranking": {
+        "best_match": "programmers that there might be said language problems with this",
+        "match_ratio": 80.0
+      },
+      "improved_reranking": {
+        "best_match": "programmers that there might be said language problems with this",
+        "match_ratio": 80.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "energy efficient home improvements study completed by owens corning ees",
+      "beam_search": {
+        "best_match": "energy efficient home improvements study computed by since morning ees",
+        "match_ratio": 70.0
+      },
+      "original_reranking": {
+        "best_match": "energy efficient home improvements study completed by since morning ees",
+        "match_ratio": 80.0
+      },
+      "improved_reranking": {
+        "best_match": "energy efficient home improvements study completed by since morning ees",
+        "match_ratio": 80.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "if mitra mujica accepts the offer from the aa program i would like you to",
+      "beam_search": {
+        "best_match": "of degree briccetti accepts the ever from the aa program a look like you to",
+        "match_ratio": 60.0
+      },
+      "original_reranking": {
+        "best_match": "of degree briccetti accepts the ever from the aa program a look like you to",
+        "match_ratio": 60.0
+      },
+      "improved_reranking": {
+        "best_match": "of degree briccetti accepts the ever from the aa program a look like you to",
+        "match_ratio": 60.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "i'm writing to urge you to do the right thing and give the millions of dollars you earned from selling enron stock before the company declared bankruptcy to funds such as enron employee transition fund and reach that benefit the company's employees who lost their retirement savings you must treat the faithful employees of your company at least as well as you've treated yourself",
+      "beam_search": {
+        "best_match": "out waiting to he were to be the right then and give the millions of dollars you and from saline enron stock before the company declared bankruptcy to funds such as enron employee transition think and which that benefit the company's employees who used for retirement savings we must treat the faithful employees of your company at least as well as with treated yourself",
+        "match_ratio": 79.6875
+      },
+      "original_reranking": {
+        "best_match": "out waiting to he were to be the right then and give the millions of dollars you and from saline enron stock before the company declared bankruptcy to funds such as enron employee transition think and which that benefit the company's employees who used for retirement savings we must treat the faithful employees of your company at least as well as with treated yourself",
+        "match_ratio": 79.6875
+      },
+      "improved_reranking": {
+        "best_match": "out waiting to he were to be the right then and give the millions of dollars you and from saline enron stock before the company declared bankruptcy to funds such as enron employee transition think and which that benefit the company's employees who used for retirement savings we must treat the faithful employees of your company at least as well as with treated yourself",
+        "match_ratio": 79.6875
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "start date 4 19 01 hourahead hour 16 no ancillary schedules awarded no",
+      "beam_search": {
+        "best_match": "start made 4 19 01 hourahead age 16 no ancillary schedules awarded no",
+        "match_ratio": 84.61538461538461
+      },
+      "original_reranking": {
+        "best_match": "start made 4 19 01 hourahead age 16 no ancillary schedules awarded no",
+        "match_ratio": 84.61538461538461
+      },
+      "improved_reranking": {
+        "best_match": "start made 4 19 01 hourahead age 16 no ancillary schedules awarded now",
+        "match_ratio": 76.92307692307693
+      },
+      "difference": -7.692307692307679
+    },
+    {
+      "original_sentence": "different issue on our hands o'neill said on nbc an auction of enron's",
+      "beam_search": {
+        "best_match": "different higher on our hands o'neill said on nbc an action of enron's",
+        "match_ratio": 84.61538461538461
+      },
+      "original_reranking": {
+        "best_match": "different issue on our hands o'neill said on nbc an action of enron's",
+        "match_ratio": 92.3076923076923
+      },
+      "improved_reranking": {
+        "best_match": "different issue on our hands o'neill said on nbc an action of enron's",
+        "match_ratio": 92.3076923076923
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "information about enron's travel club and activities",
+      "beam_search": {
+        "best_match": "information about enron's travel club and activities",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "information about enron's travel club and activities",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "information about enron's travel club and activities",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "environments impacted change management system outage",
+      "beam_search": {
+        "best_match": "environments impacted change management system idea",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "environments impacted change management system idea",
+        "match_ratio": 83.33333333333334
+      },
+      "improved_reranking": {
+        "best_match": "environments impacted change management system speech",
+        "match_ratio": 83.33333333333334
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "year's workshop please read on for more information about the workshop and",
+      "beam_search": {
+        "best_match": "years workshop please let on for more information about the workshop and",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "years workshop please let on for more information about the workshop and",
+        "match_ratio": 83.33333333333334
+      },
+      "improved_reranking": {
+        "best_match": "years workshop please let on for more information about the workshop and",
+        "match_ratio": 83.33333333333334
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "have it deleted as soon as possible but it may still show up for the next",
+      "beam_search": {
+        "best_match": "have it merited as soon as possible but it may still so it for the next",
+        "match_ratio": 87.5
+      },
+      "original_reranking": {
+        "best_match": "have it merited as soon as possible but it may still so it for the next",
+        "match_ratio": 87.5
+      },
+      "improved_reranking": {
+        "best_match": "have it merited as soon as possible but it may still so it for the next",
+        "match_ratio": 87.5
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "c 1 922 342 and",
+      "beam_search": {
+        "best_match": "she 1 922 342 and",
+        "match_ratio": 80.0
+      },
+      "original_reranking": {
+        "best_match": "she 1 922 342 and",
+        "match_ratio": 80.0
+      },
+      "improved_reranking": {
+        "best_match": "she 1 922 342 and",
+        "match_ratio": 80.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "u s energy dept to let california power order expire",
+      "beam_search": {
+        "best_match": "were high energy dept to what california power order expire",
+        "match_ratio": 70.0
+      },
+      "original_reranking": {
+        "best_match": "were high energy dept to what california power order expire",
+        "match_ratio": 70.0
+      },
+      "improved_reranking": {
+        "best_match": "were high energy dept to work california power order expire",
+        "match_ratio": 70.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "team of recruiters o p",
+      "beam_search": {
+        "best_match": "but of reproduce a two",
+        "match_ratio": 20.0
+      },
+      "original_reranking": {
+        "best_match": "but of reproduce a two",
+        "match_ratio": 20.0
+      },
+      "improved_reranking": {
+        "best_match": "but if reproduce a two",
+        "match_ratio": 0.0
+      },
+      "difference": -20.0
+    },
+    {
+      "original_sentence": "in fact partnoy said enron reported earning more money from trading derivatives in 2000 than long term capital management made in its history",
+      "beam_search": {
+        "best_match": "in fact partnoy said enron reported inning more money from trading derivatives in 2000 than one could capital management time in its history",
+        "match_ratio": 82.6086956521739
+      },
+      "original_reranking": {
+        "best_match": "in fact partnoy said enron reported earning more money from trading derivatives in 2000 than one could capital management time in its history",
+        "match_ratio": 86.95652173913044
+      },
+      "improved_reranking": {
+        "best_match": "in fact partnoy said enron reported earning more money from trading derivatives in 2000 than one could capital management time in its history",
+        "match_ratio": 86.95652173913044
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "on 04 03 01 you need to buy transmission from saguaro to mead 230 from",
+      "beam_search": {
+        "best_match": "on 04 03 01 we need to go transmission from somewheres to get 230 from",
+        "match_ratio": 73.33333333333333
+      },
+      "original_reranking": {
+        "best_match": "on 04 03 01 we need to go transmission from somewheres to get 230 from",
+        "match_ratio": 73.33333333333333
+      },
+      "improved_reranking": {
+        "best_match": "on 04 03 01 we need to go transmission from somewheres to get 230 from",
+        "match_ratio": 73.33333333333333
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "davis acknowledges need for rate hike",
+      "beam_search": {
+        "best_match": "davis acknowledges need for white home",
+        "match_ratio": 66.66666666666666
+      },
+      "original_reranking": {
+        "best_match": "davis acknowledges need for white job",
+        "match_ratio": 66.66666666666666
+      },
+      "improved_reranking": {
+        "best_match": "davis acknowledges need for white home",
+        "match_ratio": 66.66666666666666
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "requiring legislative action i understand that legislative language will",
+      "beam_search": {
+        "best_match": "requiring legislative action i understand that legislative language will",
+        "match_ratio": 100.0
+      },
+      "original_reranking": {
+        "best_match": "requiring legislative action i understand that legislative language will",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "requiring legislative action i understand that legislative language will",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "schedules but propose tuesday at 10 00am for a one hour initial meeting",
+      "beam_search": {
+        "best_match": "schedules could propose tuesday at 10 00am for a young age initial didn't",
+        "match_ratio": 69.23076923076923
+      },
+      "original_reranking": {
+        "best_match": "schedules could propose tuesday at 10 00am for a young age initial didn't",
+        "match_ratio": 69.23076923076923
+      },
+      "improved_reranking": {
+        "best_match": "schedules could propose tuesday at 10 00am for a young age initial meeting",
+        "match_ratio": 76.92307692307693
+      },
+      "difference": 7.692307692307708
+    },
+    {
+      "original_sentence": "1 help you learn something new",
+      "beam_search": {
+        "best_match": "1 help you when something new",
+        "match_ratio": 83.33333333333334
+      },
+      "original_reranking": {
+        "best_match": "1 help you learn something new",
+        "match_ratio": 100.0
+      },
+      "improved_reranking": {
+        "best_match": "1 help you learn something new",
+        "match_ratio": 100.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "to scott gahn hou ees ees eric melvin hou ees ees maureen",
+      "beam_search": {
+        "best_match": "to stop man who ees ees what melvin he ees ees during",
+        "match_ratio": 50.0
+      },
+      "original_reranking": {
+        "best_match": "to stop man who ees ees what melvin he ees ees during",
+        "match_ratio": 50.0
+      },
+      "improved_reranking": {
+        "best_match": "to stop man who ees ees what melvin he ees ees during",
+        "match_ratio": 50.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "favre brett http football222 fantasy sportsline com mp elink script mp players league bige01 owner 14696 2 random 2950 key 1028 week 09 qb 19 0",
+      "beam_search": {
+        "best_match": "favor group http football222 fantasy sportsline back mp elink screamed mp players would bige01 owner 14696 2 wanted 2950 to 1028 would 09 qb 19 0",
+        "match_ratio": 69.23076923076923
+      },
+      "original_reranking": {
+        "best_match": "favor group http football222 fantasy sportsline back mp elink screamed mp players would bige01 owner 14696 2 wanted 2950 to 1028 would 09 qb 19 0",
+        "match_ratio": 69.23076923076923
+      },
+      "improved_reranking": {
+        "best_match": "favor group http football222 fantasy sportsline back mp elink screamed mp players would bige01 owner 14696 2 wanted 2950 to 1028 would 09 qb 19 0",
+        "match_ratio": 69.23076923076923
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "thank you for your co operation please contact our",
+      "beam_search": {
+        "best_match": "thank you for your by operation press contact she",
+        "match_ratio": 66.66666666666666
+      },
+      "original_reranking": {
+        "best_match": "thank you for your by operation press contact she",
+        "match_ratio": 66.66666666666666
+      },
+      "improved_reranking": {
+        "best_match": "thank you for your by operation please contact she",
+        "match_ratio": 77.77777777777779
+      },
+      "difference": 11.111111111111128
+    },
+    {
+      "original_sentence": "chancewood hotmail com cof cwcofield yahoo com fulford",
+      "beam_search": {
+        "best_match": "chancewood hotmail back cof cwcofield roger back velvet",
+        "match_ratio": 50.0
+      },
+      "original_reranking": {
+        "best_match": "chancewood hotmail back cof cwcofield roger back velvet",
+        "match_ratio": 50.0
+      },
+      "improved_reranking": {
+        "best_match": "chancewood hotmail back cof cwcofield roger back velvet",
+        "match_ratio": 50.0
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "phone is working and your voice mail box needs to be set up i would like to",
+      "beam_search": {
+        "best_match": "vein as human and your face pale tax needs to be set up a work like to",
+        "match_ratio": 52.94117647058824
+      },
+      "original_reranking": {
+        "best_match": "vein as human and your face pale tax needs to be set up a work like to",
+        "match_ratio": 52.94117647058824
+      },
+      "improved_reranking": {
+        "best_match": "vein as human and your face pale tax needs to be set up a work like to",
+        "match_ratio": 52.94117647058824
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "ny iso new england iso ny psc ny tos and new england tos along with other entities primarily those who are afraid to cross new york psc all support equal representation on the new board one proposal would have 3 board members from each iso with a non voting ceo the other proposal would have 3 board members from each iso with 4 additional board members to be elected by stakeholders",
+      "beam_search": {
+        "best_match": "ny iso new england iso ny psc ny tos and new england tos along with other entities primarily those who are afraid to press new york psc or support equal representation on the new toward one proposal would have 3 board members from her iso with a non fighting ceo the other proposal would have 3 board members from her iso with 4 additional board members to be elected by stakeholders",
+        "match_ratio": 91.54929577464789
+      },
+      "original_reranking": {
+        "best_match": "ny iso new england iso ny psc ny tos and new england tos along with other entities primarily those who are afraid to press new york psc or support equal representation on the new board one proposal would have 3 board members from her iso with a non fighting ceo the other proposal would have 3 board members from her iso with 4 additional board members to be elected by stakeholders",
+        "match_ratio": 92.95774647887323
+      },
+      "improved_reranking": {
+        "best_match": "ny iso new england iso ny psc ny tos and new england tos along with other entities primarily those who are afraid to press new york psc or support equal representation on the new board one proposal would have 3 board members from her iso with a non fighting ceo the other proposal would have 3 board members from her iso with 4 additional board members to be elected by stakeholders",
+        "match_ratio": 92.95774647887323
+      },
+      "difference": 0.0
+    },
+    {
+      "original_sentence": "to gary a hanks hou ect ect earl tisdale hou ect ect daren j",
+      "beam_search": {
+        "best_match": "to carry a hands he ect ect or perspire he ect ect pollen is",
+        "match_ratio": 42.857142857142854
+      },
+      "original_reranking": {
+        "best_match": "to carry a hands he ect ect or perspire he ect ect pollen is",
+        "match_ratio": 42.857142857142854
+      },
+      "improved_reranking": {
+        "best_match": "to carry a hands he ect ect or perspire he ect ect pollen is",
+        "match_ratio": 42.857142857142854
+      },
+      "difference": 0.0
+    }
+  ],
+  "avg_original_improvement": 2.0477332254735803,
+  "avg_improved_improvement": 2.0988987266390815,
+  "avg_difference": 0.051165501165501365,
+  "alpha": 0.2
+}

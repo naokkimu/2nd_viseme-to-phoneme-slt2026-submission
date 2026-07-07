@@ -1,0 +1,25 @@
+{
+  "count": 498,
+  "joined_on": "original",
+  "notes": "Latency computed on intersection of refs and n-best by original text",
+  "audio_sec_total": 0.0,
+  "rtf": 59830.66000044346,
+  "per_utt_ms": {
+    "p50": 0.10018749162554741,
+    "p95": 0.219833105802536
+  },
+  "breakdown_ms": {
+    "beam": {
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "kenlm": {
+      "p50": 0.03245798870921135,
+      "p95": 0.07954193279147148
+    },
+    "rrf": {
+      "p50": 0.06733275949954987,
+      "p95": 0.10300008580088615
+    }
+  }
+}

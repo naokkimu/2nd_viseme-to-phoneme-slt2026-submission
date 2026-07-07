@@ -1,0 +1,90 @@
+{
+  "pdf_path": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/build/main.pdf",
+  "tex_path": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/main.tex",
+  "track": "double-blind",
+  "page_count": 7,
+  "references_start_page": 6,
+  "content_pages": 5,
+  "reference_pages": 2,
+  "page_size_ok": true,
+  "fonts_found": [
+    "CMBX10",
+    "CMBX7",
+    "CMEX10",
+    "CMMI10",
+    "CMMI7",
+    "CMMI8",
+    "CMMI9",
+    "CMR10",
+    "CMR7",
+    "CMR8",
+    "CMR9",
+    "CMSY10",
+    "CMSY7",
+    "CMSY8",
+    "CMSY9",
+    "NimbusMonL-Regu",
+    "NimbusRomNo9L-Medi",
+    "NimbusRomNo9L-MediItal",
+    "NimbusRomNo9L-Regu",
+    "NimbusRomNo9L-ReguItal"
+  ],
+  "min_body_font_pt": 8.966400146484375,
+  "abstract_word_count": 135,
+  "rendered_pages": [],
+  "issues": [
+    {
+      "module": "FONT_SIZE",
+      "guideline": "FONT SIZE",
+      "page": 0,
+      "severity": "Minor",
+      "priority": "P2",
+      "message": "Minimum detected font size 8.97 pt is below 9.0 pt; verify this is limited to IEEE template abstract/keywords/captions rather than body text",
+      "detail": {
+        "min_pt": 8.966400146484375
+      }
+    },
+    {
+      "module": "LENGTH",
+      "guideline": "LENGTH",
+      "page": 6,
+      "severity": "Minor",
+      "priority": "P2",
+      "message": "Page at/after REFERENCES may contain non-reference body content (heuristic)",
+      "detail": {}
+    },
+    {
+      "module": "VISUAL_LAYOUT",
+      "guideline": "MARGINS",
+      "page": 4,
+      "severity": "Major",
+      "priority": "P1",
+      "message": "Content overflows right margin (x=586.9pt, page_width=612.0pt)",
+      "detail": {}
+    },
+    {
+      "module": "TEX_ANONYMITY",
+      "guideline": "AUTHOR LIST",
+      "page": 0,
+      "severity": "Minor",
+      "priority": "P2",
+      "message": "No \\author{...} found; verify double-blind front matter visually",
+      "detail": {
+        "file": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/main.tex",
+        "line": 1
+      }
+    },
+    {
+      "module": "TEX_REFERENCES",
+      "guideline": "REFERENCES",
+      "page": 0,
+      "severity": "Minor",
+      "priority": "P2",
+      "message": "TeX uses \\cite; verify rendered citations appear in square brackets",
+      "detail": {
+        "file": "/Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/main.tex",
+        "line": 1
+      }
+    }
+  ]
+}

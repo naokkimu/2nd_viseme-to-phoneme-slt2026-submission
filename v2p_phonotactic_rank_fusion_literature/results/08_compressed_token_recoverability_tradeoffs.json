@@ -1,0 +1,64 @@
+{
+  "item_name": "Compressed-token recoverability, noise robustness, and budget tradeoffs",
+  "bibliographic_identity": {
+    "short_name": "Compression and recoverability framing",
+    "representative_sources": [
+      "Phoneme-to-viseme mappings",
+      "KenLM",
+      "RRF",
+      "ProGRes"
+    ]
+  },
+  "task_and_units": "This object maps external literature to the repository's compressed-token recoverability experiments, where phonemes are collapsed into fewer visual token classes and recovered with search plus priors.",
+  "method_or_decoder": "The project-specific method combines candidate generation, weak semantic and phonotactic priors, and rank fusion. External analogues include phoneme-to-viseme mapping analysis, language-model constrained decoding, and rank fusion.",
+  "language_model_or_prior": "The external literature supports both local phonotactic priors and global semantic rescoring. The project intentionally keeps these as weak, auditable signals.",
+  "dataset_and_metrics": "The repository reports SeqAcc, WER, CER, oracle WER, candidate counts, budget proxies, noise robustness, and degradation rates. External sources mostly report WER or mapping quality, so metric alignment must be explicit.",
+  "reported_results": "External sources do not provide a direct benchmark for this exact compressed V2P setup. They support the components and risks rather than validating the project's quantitative results.",
+  "retraining_required": "The project's contribution is decoding-only. Most external analogues can be used as no-retrain post-processing or decoding components, while encoder baselines usually require retraining.",
+  "cost_latency_reporting": "Budget tradeoffs should be reported in candidate count, LLM calls or tokens, KenLM query cost, and latency. The literature supports this because rescoring quality is candidate-budget dependent.",
+  "relation_to_project_claims": "This item should be used to keep the paper honest: external literature justifies why the method is plausible, while the repository's own artifacts provide the quantitative evidence for compressed-token recoverability.",
+  "limitations_or_risks": "Do not cite component literature as if it proves the complete pipeline. Keep local smoke results separate from external peer-reviewed claims and mark smoke-only evidence as non-final.",
+  "citation_use": "Positioning bridge between external literature and local experiment artifacts.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.specom.2017.07.001",
+      "title": "Phoneme-to-viseme mappings: The good, the bad, and the ugly",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1016/j.specom.2017.07.001",
+      "authors": ["Helen L. Bear", "Richard Harvey"],
+      "year": 2017,
+      "venue": "Speech Communication"
+    },
+    {
+      "url": "https://aclanthology.org/W11-2123/",
+      "title": "KenLM: Faster and Smaller Language Model Queries",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "authors": ["Kenneth Heafield"],
+      "year": 2011,
+      "venue": "WMT"
+    },
+    {
+      "url": "https://doi.org/10.1145/1571941.1572114",
+      "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.1145/1571941.1572114",
+      "authors": ["Gordon V. Cormack", "Charles L. A. Clarke", "Stefan Buettcher"],
+      "year": 2009,
+      "venue": "SIGIR"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.00217",
+      "title": "ProGRes: Prompted Generative Rescoring on ASR n-Best",
+      "retrieved_at": "2026-06-27",
+      "source_type": "academic",
+      "doi": "10.48550/arXiv.2409.00217",
+      "authors": ["Ada Defne Tur", "Adel Moumen", "Mirco Ravanelli"],
+      "year": 2024,
+      "venue": "arXiv"
+    }
+  ],
+  "uncertain": []
+}

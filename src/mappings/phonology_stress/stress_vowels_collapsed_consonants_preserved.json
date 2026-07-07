@@ -1,0 +1,103 @@
+{
+  "metadata": {
+    "map_id": "stress_vowels_collapsed_consonants_preserved",
+    "family": "phonology_stress_test",
+    "map_type": "vowel_collapse",
+    "description": "All vowels collapse to one token while consonants remain distinct.",
+    "n_tokens": 25,
+    "generation": "deterministic phonological stress-test map"
+  },
+  "consonants": {
+    "B": [
+      "B"
+    ],
+    "CH": [
+      "CH"
+    ],
+    "D": [
+      "D"
+    ],
+    "DH": [
+      "DH"
+    ],
+    "F": [
+      "F"
+    ],
+    "G": [
+      "G"
+    ],
+    "HH": [
+      "HH"
+    ],
+    "JH": [
+      "JH"
+    ],
+    "K": [
+      "K"
+    ],
+    "L": [
+      "L"
+    ],
+    "M": [
+      "M"
+    ],
+    "N": [
+      "N"
+    ],
+    "NG": [
+      "NG"
+    ],
+    "P": [
+      "P"
+    ],
+    "R": [
+      "R"
+    ],
+    "S": [
+      "S"
+    ],
+    "SH": [
+      "SH"
+    ],
+    "T": [
+      "T"
+    ],
+    "TH": [
+      "TH"
+    ],
+    "V": [
+      "V"
+    ],
+    "W": [
+      "W"
+    ],
+    "Y": [
+      "Y"
+    ],
+    "Z": [
+      "Z"
+    ],
+    "ZH": [
+      "ZH"
+    ]
+  },
+  "vowels": {
+    "V_COLLAPSED": [
+      "AA",
+      "AE",
+      "AH",
+      "AO",
+      "AW",
+      "AY",
+      "EH",
+      "ER",
+      "EY",
+      "IH",
+      "IY",
+      "OW",
+      "OY",
+      "UH",
+      "UW"
+    ]
+  }
+}

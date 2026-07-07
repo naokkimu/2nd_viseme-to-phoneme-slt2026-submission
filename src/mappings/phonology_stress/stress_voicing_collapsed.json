@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "map_id": "stress_voicing_collapsed",
+    "family": "phonology_stress_test",
+    "map_type": "voicing_collapse",
+    "description": "Common voiced/unvoiced consonant pairs collapse; vowels and unpaired consonants remain distinct.",
+    "n_tokens": 31,
+    "generation": "deterministic phonological stress-test map"
+  },
+  "consonants": {
+    "voicing_B_P": [
+      "B",
+      "P"
+    ],
+    "voicing_D_T": [
+      "D",
+      "T"
+    ],
+    "voicing_G_K": [
+      "G",
+      "K"
+    ],
+    "voicing_DH_TH": [
+      "DH",
+      "TH"
+    ],
+    "voicing_V_F": [
+      "F",
+      "V"
+    ],
+    "voicing_Z_S": [
+      "S",
+      "Z"
+    ],
+    "voicing_ZH_SH": [
+      "SH",
+      "ZH"
+    ],
+    "voicing_JH_CH": [
+      "CH",
+      "JH"
+    ],
+    "HH": [
+      "HH"
+    ],
+    "L": [
+      "L"
+    ],
+    "M": [
+      "M"
+    ],
+    "N": [
+      "N"
+    ],
+    "NG": [
+      "NG"
+    ],
+    "R": [
+      "R"
+    ],
+    "W": [
+      "W"
+    ],
+    "Y": [
+      "Y"
+    ]
+  },
+  "vowels": {
+    "AA": [
+      "AA"
+    ],
+    "AE": [
+      "AE"
+    ],
+    "AH": [
+      "AH"
+    ],
+    "AO": [
+      "AO"
+    ],
+    "AW": [
+      "AW"
+    ],
+    "AY": [
+      "AY"
+    ],
+    "EH": [
+      "EH"
+    ],
+    "ER": [
+      "ER"
+    ],
+    "EY": [
+      "EY"
+    ],
+    "IH": [
+      "IH"
+    ],
+    "IY": [
+      "IY"
+    ],
+    "OW": [
+      "OW"
+    ],
+    "OY": [
+      "OY"
+    ],
+    "UH": [
+      "UH"
+    ],
+    "UW": [
+      "UW"
+    ]
+  }
+}

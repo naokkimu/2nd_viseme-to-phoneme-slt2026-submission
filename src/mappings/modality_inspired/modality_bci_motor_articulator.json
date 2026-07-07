@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "map_id": "modality_bci_motor_articulator",
+    "family": "modality_inspired",
+    "modality": "bci_motor_articulator",
+    "assumptions": [
+      "Groups approximate high-level articulator motor commands.",
+      "No private patient or neural data is used."
+    ],
+    "n_tokens": 8,
+    "generation": "deterministic hypothesis map; transcript-only recoverability profile, not neural separability evidence",
+    "claim_guardrail": "Do not claim modality-optimal tokenization without empirical recognizer evidence."
+  },
+  "consonants": {
+    "lip_motor": [
+      "B",
+      "F",
+      "M",
+      "P",
+      "V",
+      "W"
+    ],
+    "tongue_tip_motor": [
+      "D",
+      "DH",
+      "L",
+      "N",
+      "R",
+      "S",
+      "T",
+      "TH",
+      "Z"
+    ],
+    "tongue_body_motor": [
+      "CH",
+      "G",
+      "JH",
+      "K",
+      "NG",
+      "SH",
+      "Y",
+      "ZH"
+    ],
+    "larynx_motor": [
+      "HH"
+    ]
+  },
+  "vowels": {
+    "vowel_open_motor": [
+      "AA",
+      "AE",
+      "AO",
+      "AW"
+    ],
+    "vowel_front_motor": [
+      "AY",
+      "EH",
+      "EY",
+      "IH",
+      "IY",
+      "OY"
+    ],
+    "vowel_back_round_motor": [
+      "OW",
+      "UH",
+      "UW"
+    ],
+    "vowel_central_motor": [
+      "AH",
+      "ER"
+    ]
+  }
+}

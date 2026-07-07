@@ -1,0 +1,15 @@
+@startuml
+title Data Process Flow (Public500)
+file "data/public_lrs3_500.json" as D1
+queue "experiments/nbest_pub/nbest_{α}.json" as N
+queue "experiments/nbest_pub/merged_pub.json" as M
+queue "src/experiments/reranking_tests/reranking_test_*.json" as R
+folder "runs_pub/*" as RUNS
+folder "reports_pub/*" as REPS
+
+D1 --> N : test_evaluation.py (α=-0.2,0.0,0.3)
+N --> M : merge_nbest.py
+M --> R : test_improved_reranking.py (RRF+KenLM, len<=12)
+R --> RUNS : extract_system_from_rrf.py
+RUNS --> REPS : ci_bootstrap.py / mcnemar.py / wer_paired.py\nprofile.py / cost_from_logs.py
+@enduml

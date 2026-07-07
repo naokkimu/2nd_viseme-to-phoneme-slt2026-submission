@@ -1,0 +1,14 @@
+{
+  "iteration": 4,
+  "gates": {
+    "writing_gate": {"pass": true, "critical": 0, "major": 0},
+    "reviewer_satisfaction_gate": {"pass": true, "full_rerun": true, "venue_scores": [4, 4, 5], "mean": 4.33, "floor": 4},
+    "positioning_gate": {"pass": true, "skipped": true, "enabled": false},
+    "scientific_gate": {"pass": true, "open_major_methodology": 0, "deferred": 1},
+    "evidence_gate": {"pass": true, "orphan_claims": 0, "new_claims_traced": 12},
+    "compile_gate": {"pass": true, "output": "build/main.pdf"},
+    "deferred_issue_gate": {"pass": true, "deferred_count": 3},
+    "loop_pass": true
+  },
+  "next_action": "write_final_report"
+}

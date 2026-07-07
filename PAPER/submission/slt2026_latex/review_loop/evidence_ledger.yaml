@@ -1,0 +1,57 @@
+version: "1.0"
+updated_iteration: 4
+sources:
+  question_ledgers:
+    - path: PAPER/source/questions.yaml
+      role: canonical_claims
+    - path: qpaper.yaml
+      role: extended_questions
+  key_artifacts:
+    - id: A_reports_pub_summary_csv
+      path: reports_pub/summary.csv
+      used_by: [Q.result.main, tab.main_lrs3]
+    - id: A_reports_pub_knobs_table_lambda_mc1_csv
+      path: reports_pub/knobs/table_lambda_mc1.csv
+      hash: "sha256:b8b61a7e00aee866f8bb6ba1252b1d282da2580a6df26e2a3158129ffc0ac83e"
+      used_by: [Q.result.ablation, tab.ablation_lambda]
+    - id: A_reports_pub_knobs_tableZ_knobs_mc1_csv
+      path: reports_pub/knobs/tableZ_knobs_mc1.csv
+      hash: "sha256:e27c496324193827b20d183a9a382c5dcaae9afdc7594f838861aac66a5cbfb8"
+      used_by: [Q.result.ablation, tab.ablation_k]
+    - id: A_experiments_random_map_distribution_expanded_k8_distribution_summary_csv
+      path: experiments/random_map_distribution/expanded/k8/distribution_summary.csv
+      used_by: [Q.result.analysis, tab.recov_k8]
+    - id: A_experiments_budget_sweep_expanded_budget_summary_csv
+      path: experiments/budget_sweep/expanded/budget_summary.csv
+      used_by: [Q.result.analysis, tab.budget]
+    - id: A_reports_pub_wer_stats_json
+      path: reports_pub/wer_stats.json
+      used_by: [Q.result.headroom]
+    - id: A_supplement_deployment_summary_json
+      path: PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.json
+      hash: "sha256:from_run_deployment_profile"
+      used_by: [Q.setup.deployment, tab.deploy]
+    - id: A_supplement_live_pipeline_summary_json
+      path: PAPER/submission/slt2026_latex/supplement/evidence/live_pipeline_summary.json
+      hash: "sha256:from_run_live_pipeline"
+      used_by: [Q.result.live, tab.deploy]
+    - id: A_supplement_map_generalization_csv
+      path: PAPER/submission/slt2026_latex/supplement/evidence/map_generalization.csv
+      hash: "sha256:from_run_map_generalization"
+      used_by: [Q.result.map_gen, tab.map_gen]
+    - id: A_supplement_random_map_k8_distribution_summary_csv
+      path: PAPER/submission/slt2026_latex/supplement/evidence/random_map_k8_distribution_summary.csv
+      hash: "sha256:f61a8d33d9100fb6ad86a936306caf7889d06111c145210fa68a528b185735d0"
+      used_by: [Q.result.recoverability, tab.recov_k8]
+    - id: A_supplement_budget_sweep_expanded_summary_csv
+      path: PAPER/submission/slt2026_latex/supplement/evidence/budget_sweep_expanded_summary.csv
+      hash: "sha256:e950103d6e87091af4c0d8ffe316e157b9f1bb3c65c40c046570caa40c232b3a"
+      used_by: [Q.result.recoverability, tab.budget]
+    - id: A_supplement_knobs_table_lambda_mc1_csv
+      path: PAPER/submission/slt2026_latex/supplement/evidence/knobs_table_lambda_mc1.csv
+      hash: "sha256:b8b61a7e00aee866f8bb6ba1252b1d282da2580a6df26e2a3158129ffc0ac83e"
+      used_by: [Q.result.ablation, tab.ablation_sensitivity]
+    - id: A_supplement_knobs_tableZ_knobs_mc1_csv
+      path: PAPER/submission/slt2026_latex/supplement/evidence/knobs_tableZ_knobs_mc1.csv
+      hash: "sha256:e27c496324193827b20d183a9a382c5dcaae9afdc7594f838861aac66a5cbfb8"
+      used_by: [Q.result.ablation, tab.ablation_sensitivity]

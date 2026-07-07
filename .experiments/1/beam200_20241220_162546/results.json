@@ -1,0 +1,300 @@
+{
+  "config": {
+    "beam_width": 200,
+    "mapping_file": "mappings/1.json",
+    "test_file": "test_sentences_debug.json",
+    "n_best": 5,
+    "output_dir": "experiments/1"
+  },
+  "test_cases": [
+    {
+      "reference": "Can we schedule a meeting to discuss the details?",
+      "nbest_results": [
+        {
+          "rank": 1,
+          "hypothesis": "can we schedule a meeting to discuss the details?",
+          "score": -94.30998300786203,
+          "metrics": {
+            "per": 0.0,
+            "cer": 0.02040816326530612,
+            "wer": 0.1111111111111111
+          }
+        },
+        {
+          "rank": 2,
+          "hypothesis": "can we schedule a meeting to disguise the details?",
+          "score": -96.72352513350135,
+          "metrics": {
+            "per": 0.1111111111111111,
+            "cer": 0.08163265306122448,
+            "wer": 0.2222222222222222
+          }
+        },
+        {
+          "rank": 3,
+          "hypothesis": "can we schedule a beating to discuss the details?",
+          "score": -96.91271540240999,
+          "metrics": {
+            "per": 0.037037037037037035,
+            "cer": 0.061224489795918366,
+            "wer": 0.2222222222222222
+          }
+        },
+        {
+          "rank": 4,
+          "hypothesis": "can we schedule i meeting to discuss the details?",
+          "score": -98.94496504405609,
+          "metrics": {
+            "per": 0.037037037037037035,
+            "cer": 0.04081632653061224,
+            "wer": 0.2222222222222222
+          }
+        },
+        {
+          "rank": 5,
+          "hypothesis": "can we schedule a beating to disguise the details?",
+          "score": -99.3262575280493,
+          "metrics": {
+            "per": 0.14814814814814814,
+            "cer": 0.12244897959183673,
+            "wer": 0.3333333333333333
+          }
+        }
+      ]
+    },
+    {
+      "reference": "I have reviewed it and added my comments.",
+      "nbest_results": [
+        {
+          "rank": 1,
+          "hypothesis": "i have reviewed it and added by comments.",
+          "score": -78.87790816352718,
+          "metrics": {
+            "per": 0.047619047619047616,
+            "cer": 0.04878048780487805,
+            "wer": 0.25
+          }
+        },
+        {
+          "rank": 2,
+          "hypothesis": "a half reviewed it and added by comments.",
+          "score": -80.26599372149788,
+          "metrics": {
+            "per": 0.14285714285714285,
+            "cer": 0.0975609756097561,
+            "wer": 0.375
+          }
+        },
+        {
+          "rank": 3,
+          "hypothesis": "a have reviewed it and added by comments.",
+          "score": -82.22685924370717,
+          "metrics": {
+            "per": 0.09523809523809523,
+            "cer": 0.04878048780487805,
+            "wer": 0.25
+          }
+        },
+        {
+          "rank": 4,
+          "hypothesis": "i have reviewed it and added my comments.",
+          "score": -82.58627448459549,
+          "metrics": {
+            "per": 0.0,
+            "cer": 0.024390243902439025,
+            "wer": 0.125
+          }
+        },
+        {
+          "rank": 5,
+          "hypothesis": "i have refute it and added by comments.",
+          "score": -83.40683306107391,
+          "metrics": {
+            "per": 0.19047619047619047,
+            "cer": 0.17073170731707318,
+            "wer": 0.375
+          }
+        }
+      ]
+    },
+    {
+      "reference": "Let's review the test results before deployment.",
+      "nbest_results": [
+        {
+          "rank": 1,
+          "hypothesis": "let's review the test results before deployment.",
+          "score": -84.16591369878785,
+          "metrics": {
+            "per": 0.0,
+            "cer": 0.020833333333333332,
+            "wer": 0.14285714285714285
+          }
+        },
+        {
+          "rank": 2,
+          "hypothesis": "let's review the taste results before deployment.",
+          "score": -85.2107719403814,
+          "metrics": {
+            "per": 0.037037037037037035,
+            "cer": 0.0625,
+            "wer": 0.2857142857142857
+          }
+        },
+        {
+          "rank": 3,
+          "hypothesis": "lets review the test results before deployment.",
+          "score": -86.00318171330206,
+          "metrics": {
+            "per": 0.0,
+            "cer": 0.041666666666666664,
+            "wer": 0.14285714285714285
+          }
+        },
+        {
+          "rank": 4,
+          "hypothesis": "lats review the test results before deployment.",
+          "score": -86.64458522561395,
+          "metrics": {
+            "per": 0.037037037037037035,
+            "cer": 0.0625,
+            "wer": 0.14285714285714285
+          }
+        },
+        {
+          "rank": 5,
+          "hypothesis": "lets review the taste results before deployment.",
+          "score": -87.04803995489561,
+          "metrics": {
+            "per": 0.037037037037037035,
+            "cer": 0.08333333333333333,
+            "wer": 0.2857142857142857
+          }
+        }
+      ]
+    },
+    {
+      "reference": "I've attached a detailed proposal for your review.",
+      "nbest_results": [
+        {
+          "rank": 1,
+          "hypothesis": "of attached a detailed proposal for your review.",
+          "score": -89.51618766730313,
+          "metrics": {
+            "per": 0.03571428571428571,
+            "cer": 0.08,
+            "wer": 0.125
+          }
+        },
+        {
+          "rank": 2,
+          "hypothesis": "i've attached a detailed proposal for your review.",
+          "score": -93.48822561992914,
+          "metrics": {
+            "per": 0.0,
+            "cer": 0.02,
+            "wer": 0.125
+          }
+        },
+        {
+          "rank": 3,
+          "hypothesis": "of attached i detailed proposal for your review.",
+          "score": -94.07069050751876,
+          "metrics": {
+            "per": 0.07142857142857142,
+            "cer": 0.1,
+            "wer": 0.25
+          }
+        },
+        {
+          "rank": 4,
+          "hypothesis": "of attached eye detailed proposal for your review.",
+          "score": -96.69250250258207,
+          "metrics": {
+            "per": 0.07142857142857142,
+            "cer": 0.14,
+            "wer": 0.25
+          }
+        },
+        {
+          "rank": 5,
+          "hypothesis": "of attached a detailed proposal for yore review.",
+          "score": -97.55397420138277,
+          "metrics": {
+            "per": 0.03571428571428571,
+            "cer": 0.12,
+            "wer": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "reference": "Can everyone share their current progress?",
+      "nbest_results": [
+        {
+          "rank": 1,
+          "hypothesis": "can everyone their share current progress?",
+          "score": -76.19343571181582,
+          "metrics": {
+            "per": 0.09523809523809523,
+            "cer": 0.21428571428571427,
+            "wer": 0.5
+          }
+        },
+        {
+          "rank": 2,
+          "hypothesis": "can everyone share their current progress?",
+          "score": -76.4013798659838,
+          "metrics": {
+            "per": 0.0,
+            "cer": 0.023809523809523808,
+            "wer": 0.16666666666666666
+          }
+        },
+        {
+          "rank": 3,
+          "hypothesis": "can everyone there there current progress?",
+          "score": -76.79108522641134,
+          "metrics": {
+            "per": 0.047619047619047616,
+            "cer": 0.11904761904761904,
+            "wer": 0.5
+          }
+        },
+        {
+          "rank": 4,
+          "hypothesis": "can everyone there their current progress?",
+          "score": -76.80639063510252,
+          "metrics": {
+            "per": 0.047619047619047616,
+            "cer": 0.07142857142857142,
+            "wer": 0.3333333333333333
+          }
+        },
+        {
+          "rank": 5,
+          "hypothesis": "can everyone their there current progress?",
+          "score": -76.80639063510252,
+          "metrics": {
+            "per": 0.047619047619047616,
+            "cer": 0.16666666666666666,
+            "wer": 0.5
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "averages": {
+      "per": 0.03571428571428571,
+      "cer": 0.07686153973784635,
+      "wer": 0.2257936507936508
+    },
+    "oracle_averages": {
+      "per": 0.0,
+      "cer": 0.02188825286212046,
+      "wer": 0.13412698412698412
+    },
+    "num_samples": 5,
+    "timestamp": "2024-12-20T16:25:51.761268"
+  }
+}

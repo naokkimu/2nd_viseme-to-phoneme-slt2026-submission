@@ -1,0 +1,132 @@
+project:
+  name: Stored-Pool LLM Reranking and Recoverability Analysis for Compressed Viseme-to-Phoneme Decoding
+  profile: slt2026
+  venue: IEEE SLT 2026
+
+paths:
+  supplement_dir: PAPER/submission/slt2026_latex/supplement
+  submission_dir: PAPER/submission/slt2026_latex/submission
+  claim_to_evidence: PAPER/generated/claim_to_evidence.md
+  questions: PAPER/source/questions.yaml
+  deferred_issues: PAPER/submission/slt2026_latex/review_loop/deferred_issues.yaml
+
+zip:
+  filename: put_this_zip_to_your_agent_or_llm_chat.zip
+
+artifacts:
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/compare_medium_compression1.csv
+    dst: tables/compare_medium_compression1.csv
+    paper_refs: ["Table III", "Main Results"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.csv
+    dst: tables/deployment_summary.csv
+    paper_refs: ["Table I", "Deployment"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/map_generalization.csv
+    dst: tables/map_generalization.csv
+    paper_refs: ["Table V", "Map generalization"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/random_map_k8_distribution_summary.csv
+    dst: tables/random_map_k8_distribution_summary.csv
+    paper_refs: ["Table VI", "Recoverability"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/budget_sweep_expanded_summary.csv
+    dst: tables/budget_sweep_expanded_summary.csv
+    paper_refs: ["Table VII", "Budget sweep"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/knobs_table_lambda_mc1.csv
+    dst: tables/knobs_table_lambda_mc1.csv
+    paper_refs: ["Table VIII", "Ablations"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/knobs_tableZ_knobs_mc1.csv
+    dst: tables/knobs_tableZ_knobs_mc1.csv
+    paper_refs: ["Table VIII", "Ablations"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/review_baselines_and_rerank.csv
+    dst: tables/review_baselines_and_rerank.csv
+    paper_refs: ["Table IX", "External baselines"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/review_cv5_fold.csv
+    dst: tables/review_cv5_fold.csv
+    paper_refs: ["Table X", "CV5 stability"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/review_vsr_context.csv
+    dst: tables/review_vsr_context.csv
+    paper_refs: ["Table XI", "VSR context"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/review_prompt_model_ablation.csv
+    dst: tables/review_prompt_model_ablation.csv
+    paper_refs: ["Table XII", "Prompt ablation"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/wer_stats.json
+    dst: reports/wer_stats.json
+    paper_refs: ["Recoverability headroom"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/live_pipeline_summary.csv
+    dst: tables/live_pipeline_summary.csv
+    paper_refs: ["Table IV", "Live vs stored"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/review_experiments_summary.json
+    dst: reports/review_experiments_summary.json
+    paper_refs: ["Section IX", "Stability checks"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.json
+    dst: reports/deployment_summary.json
+    paper_refs: ["Table I", "Latency accounting"]
+  - src: PAPER/submission/slt2026_latex/supplement/evidence/map_generalization.json
+    dst: reports/map_generalization.json
+    paper_refs: ["Table V"]
+
+path_remap:
+  PAPER/submission/slt2026_latex/supplement/evidence/compare_medium_compression1.csv: tables/compare_medium_compression1.csv
+  PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.csv: tables/deployment_summary.csv
+
+anonymize:
+  patterns:
+    - regex: "/Users/[^\\s\\]`\"']+"
+      replace: "[REDACTED_PATH]"
+    - regex: "/Volumes/[^\\s\\]`\"']+"
+      replace: "[REDACTED_PATH]"
+    - regex: "naokkimu"
+      replace: "[REDACTED_USER]"
+
+smoke_tests:
+  - name: beam_seqacc
+    type: csv_numeric
+    csv: tables/compare_medium_compression1.csv
+    key_column: 0
+    value_column: 1
+    rows:
+      Beam: { expected: 68.72, tolerance: 0.02 }
+  - name: llm_only_delta
+    type: csv_numeric
+    csv: tables/compare_medium_compression1.csv
+    key_column: 0
+    value_column: 2
+    rows:
+      LLM-only: { expected: 2.57, tolerance: 0.02 }
+  - name: rrf_kenlm_seqacc
+    type: csv_numeric
+    csv: tables/compare_medium_compression1.csv
+    key_column: 0
+    value_column: 1
+    rows:
+      RRF+KenLM: { expected: 71.29, tolerance: 0.02 }
+
+pdf:
+  enabled: true
+  title: "Supplementary Material — Stored-Pool LLM Reranking V2P (Anonymous Review Copy)"
+  intro: "Upload the entire supplementary zip to a coding agent or LLM session. Prefer CSV/YAML over this PDF."
+  sections:
+    - caption: "Main component baselines"
+      csv: tables/compare_medium_compression1.csv
+    - caption: "Deployment summary"
+      csv: tables/deployment_summary.csv
+
+extra_faqs:
+  - id: Q.supplement.scope
+    question: What does the supplementary zip contain?
+    answer: >
+      Curated CSV/JSON artifacts mapping headline tables to split definitions,
+      plus deferred experiments and claim traces for assisted verification.
+      The main PDF is self-contained without the zip.
+    tier: 1
+
+faq_evidence_map:
+  Q.claim.central:
+    - { path: tables/compare_medium_compression1.csv }
+  Q.result.main:
+    - { path: tables/compare_medium_compression1.csv }
+  Q.limit.registration:
+    - { path: reports/wer_stats.json }
+
+static_files:
+  - put_this_zip_to_your_agent_or_llm_chat.md
+  - put_this_audit_START_HERE.md
+  - put_this_audit_deferred_experiments.yaml

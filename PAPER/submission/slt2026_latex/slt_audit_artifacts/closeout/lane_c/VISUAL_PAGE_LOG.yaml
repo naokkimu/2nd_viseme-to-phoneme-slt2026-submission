@@ -1,0 +1,50 @@
+pdf: /Volumes/ly_backup/lyworks/2nd_viseme-to-phoneme/PAPER/submission/slt2026_latex/build/main.pdf
+render_dir: lane_d/packet/renders
+dpi: 200
+page_count: 6
+inspection_complete: true
+contact_sheet_used_for_triage: true
+full_page_renders_read: true
+pages:
+  - page: 1
+    render: lane_d/packet/renders/page-1.png
+    inspected: true
+    method: agent_image_read
+    notes: "Title/abstract/keywords OK; double-blind; no page numbers."
+    findings: []
+  - page: 2
+    render: lane_d/packet/renders/page-2.png
+    inspected: true
+    method: agent_image_read
+    notes: "Method + setup; equations and citations OK."
+    findings: []
+  - page: 3
+    render: lane_d/packet/renders/page-3.png
+    inspected: true
+    method: agent_image_read
+    notes: "Tables I–III; Section IV header at column foot."
+    findings:
+      - id: V-003
+        severity: P2
+        summary: "Section IV orphan at column foot"
+  - page: 4
+    render: lane_d/packet/renders/page-4.png
+    inspected: true
+    method: agent_image_read
+    notes: "Tables IV–VII single-column; Sections V–VI; no overlap."
+    findings: []
+  - page: 5
+    render: lane_d/packet/renders/page-5.png
+    inspected: true
+    method: agent_image_read
+    notes: "Table VIII; Discussion; Limitations paragraphs start."
+    findings: []
+  - page: 6
+    render: lane_d/packet/renders/page-6.png
+    inspected: true
+    method: agent_image_read
+    notes: "Tables IX–XII; Section IX; Conclusion; References [1]–[11]."
+    findings:
+      - id: V-006
+        severity: P2
+        summary: "Dense final page with mixed floats, Conclusion, and References"

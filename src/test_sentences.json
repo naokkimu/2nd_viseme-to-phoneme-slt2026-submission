@@ -1,0 +1,501 @@
+{
+    "test_cases": [
+      {
+        "id": "case1",
+        "context": {
+          "theme": "business_meeting",
+          "situation": "email_thread",
+          "participants": ["manager", "team_member"]
+        },
+        "previous_sentence": "I've reviewed the project timeline.",
+        "target_sentence": "Can we schedule a meeting to discuss the details?",
+        "post_sentence": "I'm available tomorrow afternoon.",
+        "description": "Meeting request in business context"
+      },
+      {
+        "id": "case2",
+        "context": {
+          "theme": "document_review",
+          "situation": "email_response",
+          "participants": ["colleague", "colleague"]
+        },
+        "previous_sentence": "Thank you for sending the document.",
+        "target_sentence": "I have reviewed it and added my comments.",
+        "post_sentence": "Please let me know if you need any clarification.",
+        "description": "Document review response"
+      },
+      {
+        "id": "case3",
+        "context": {
+          "theme": "project_update",
+          "situation": "team_chat",
+          "participants": ["team_lead", "developers"]
+        },
+        "previous_sentence": "The new feature implementation is complete.",
+        "target_sentence": "Let's review the test results before deployment.",
+        "post_sentence": "I'll prepare the test report by EOD.",
+        "description": "Project status discussion"
+      },
+      {
+        "id": "case4",
+        "context": {
+          "theme": "client_communication",
+          "situation": "formal_email",
+          "participants": ["account_manager", "client"]
+        },
+        "previous_sentence": "Thank you for your recent inquiry about our services.",
+        "target_sentence": "I've attached a detailed proposal for your review.",
+        "post_sentence": "Please feel free to reach out with any questions.",
+        "description": "Client proposal submission"
+      },
+      {
+        "id": "case5",
+        "context": {
+          "theme": "team_meeting",
+          "situation": "video_call",
+          "participants": ["project_manager", "team"]
+        },
+        "previous_sentence": "Let's start with the project updates.",
+        "target_sentence": "Can everyone share their current progress?",
+        "post_sentence": "We'll address any blockers after this.",
+        "description": "Team meeting progress check"
+      },
+      {
+        "id": "case6",
+        "context": {
+          "theme": "training_session",
+          "situation": "workshop",
+          "participants": ["trainer", "participants"]
+        },
+        "previous_sentence": "Welcome to today's training session.",
+        "target_sentence": "We'll cover the basics of project management.",
+        "post_sentence": "Feel free to ask questions anytime.",
+        "description": "Training session introduction"
+      },
+      {
+        "id": "case7",
+        "context": {
+          "theme": "technical_support",
+          "situation": "support_ticket",
+          "participants": ["support_agent", "customer"]
+        },
+        "previous_sentence": "Thank you for reaching out to us.",
+        "target_sentence": "Can you please provide more details about the issue?",
+        "post_sentence": "We'll do our best to resolve it quickly.",
+        "description": "Technical support inquiry"
+      },
+      {
+        "id": "case8",
+        "context": {
+          "theme": "budget_discussion",
+          "situation": "finance_meeting",
+          "participants": ["finance_manager", "executives"]
+        },
+        "previous_sentence": "The quarterly budget report is ready.",
+        "target_sentence": "Let's discuss the allocation for next quarter.",
+        "post_sentence": "We need to finalize this by next week.",
+        "description": "Budget planning meeting"
+      },
+      {
+        "id": "case9",
+        "context": {
+          "theme": "product_launch",
+          "situation": "marketing_email",
+          "participants": ["marketing_team", "subscribers"]
+        },
+        "previous_sentence": "We're excited to announce our new product.",
+        "target_sentence": "Check out the features and benefits on our website.",
+        "post_sentence": "Stay tuned for more updates.",
+        "description": "Product launch announcement"
+      },
+      {
+        "id": "case10",
+        "context": {
+          "theme": "performance_review",
+          "situation": "one_on_one",
+          "participants": ["manager", "employee"]
+        },
+        "previous_sentence": "Let's discuss your performance over the last quarter.",
+        "target_sentence": "You've shown great improvement in your skills.",
+        "post_sentence": "Let's set goals for the next quarter.",
+        "description": "Employee performance review"
+      },
+      {
+        "id": "case11",
+        "context": {
+          "theme": "event_planning",
+          "situation": "planning_meeting",
+          "participants": ["event_coordinator", "team"]
+        },
+        "previous_sentence": "We need to finalize the event details.",
+        "target_sentence": "Can we confirm the venue and date today?",
+        "post_sentence": "I'll send out the invitations once confirmed.",
+        "description": "Event planning discussion"
+      },
+      {
+        "id": "case12",
+        "context": {
+          "theme": "sales_pitch",
+          "situation": "client_meeting",
+          "participants": ["sales_rep", "potential_client"]
+        },
+        "previous_sentence": "Thank you for considering our services.",
+        "target_sentence": "Let me walk you through our unique offerings.",
+        "post_sentence": "I'm confident we can meet your needs.",
+        "description": "Sales pitch to potential client"
+      },
+      {
+        "id": "case13",
+        "context": {
+          "theme": "contract_negotiation",
+          "situation": "formal_email",
+          "participants": ["legal_team", "client"]
+        },
+        "previous_sentence": "We have reviewed the initial draft of the contract.",
+        "target_sentence": "Please find attached our proposed amendments.",
+        "post_sentence": "We look forward to your feedback.",
+        "description": "Contract negotiation amendments"
+      },
+      {
+        "id": "case14",
+        "context": {
+          "theme": "partnership_discussion",
+          "situation": "business_meeting",
+          "participants": ["business_development_manager", "partner"]
+        },
+        "previous_sentence": "Thank you for considering a partnership with us.",
+        "target_sentence": "We believe this collaboration will be mutually beneficial.",
+        "post_sentence": "Let's discuss the next steps.",
+        "description": "Partnership proposal discussion"
+      },
+      {
+        "id": "case15",
+        "context": {
+          "theme": "financial_report",
+          "situation": "board_meeting",
+          "participants": ["CFO", "board_members"]
+        },
+        "previous_sentence": "The financial performance for this quarter has been strong.",
+        "target_sentence": "Please review the detailed report for further insights.",
+        "post_sentence": "We recommend strategic investments in key areas.",
+        "description": "Quarterly financial report presentation"
+      },
+      {
+        "id": "case16",
+        "context": {
+          "theme": "vendor_management",
+          "situation": "formal_email",
+          "participants": ["procurement_officer", "vendor"]
+        },
+        "previous_sentence": "We appreciate your timely delivery of the last order.",
+        "target_sentence": "Attached is the purchase order for the next quarter.",
+        "post_sentence": "Please confirm receipt and expected delivery dates.",
+        "description": "Vendor purchase order communication"
+      },
+      {
+        "id": "case17",
+        "context": {
+          "theme": "compliance_update",
+          "situation": "internal_memo",
+          "participants": ["compliance_officer", "staff"]
+        },
+        "previous_sentence": "New regulations have been introduced by the authorities.",
+        "target_sentence": "Please ensure all departments are compliant by the end of the month.",
+        "post_sentence": "Contact the compliance team for any clarifications.",
+        "description": "Internal compliance update"
+      },
+      {
+        "id": "case18",
+        "context": {
+          "theme": "merger_announcement",
+          "situation": "press_release",
+          "participants": ["CEO", "public"]
+        },
+        "previous_sentence": "We are excited to announce a strategic merger with XYZ Corp.",
+        "target_sentence": "This merger will enhance our market position and capabilities.",
+        "post_sentence": "We anticipate a seamless integration process.",
+        "description": "Corporate merger announcement"
+      },
+      {
+        "id": "case19",
+        "context": {
+          "theme": "annual_general_meeting",
+          "situation": "formal_invitation",
+          "participants": ["corporate_secretary", "shareholders"]
+        },
+        "previous_sentence": "We cordially invite you to the Annual General Meeting.",
+        "target_sentence": "Please find the agenda and proxy form attached.",
+        "post_sentence": "We look forward to your participation.",
+        "description": "AGM invitation to shareholders"
+      },
+      {
+        "id": "case20",
+        "context": {
+          "theme": "policy_update",
+          "situation": "internal_email",
+          "participants": ["HR_manager", "employees"]
+        },
+        "previous_sentence": "We have updated our remote work policy.",
+        "target_sentence": "Please review the attached document for details.",
+        "post_sentence": "Reach out to HR for any questions.",
+        "description": "Internal policy update communication"
+      },
+      {
+        "id": "case21",
+        "context": {
+          "theme": "client_feedback",
+          "situation": "follow_up_email",
+          "participants": ["account_manager", "client"]
+        },
+        "previous_sentence": "Thank you for your feedback on our services.",
+        "target_sentence": "We are committed to addressing your concerns promptly.",
+        "post_sentence": "Please let us know if there is anything else we can assist with.",
+        "description": "Client feedback follow-up"
+      },
+      {
+        "id": "case22",
+        "context": {
+          "theme": "strategic_planning",
+          "situation": "executive_meeting",
+          "participants": ["CEO", "executive_team"]
+        },
+        "previous_sentence": "Our strategic goals for the next fiscal year are ambitious.",
+        "target_sentence": "Let's align our resources to achieve these objectives.",
+        "post_sentence": "We will review progress quarterly.",
+        "description": "Strategic planning session"
+      },
+      {
+        "id": "case23",
+        "context": {
+          "theme": "risk_management",
+          "situation": "board_meeting",
+          "participants": ["risk_officer", "board_members"]
+        },
+        "previous_sentence": "We have identified several potential risks in the upcoming project.",
+        "target_sentence": "Please review the risk mitigation strategies outlined in the report.",
+        "post_sentence": "We recommend implementing these measures immediately.",
+        "description": "Risk management discussion"
+      },
+      {
+        "id": "case24",
+        "context": {
+          "theme": "market_analysis",
+          "situation": "strategy_meeting",
+          "participants": ["market_analyst", "executive_team"]
+        },
+        "previous_sentence": "The market trends indicate a shift towards sustainable products.",
+        "target_sentence": "We should consider adjusting our strategy to align with these trends.",
+        "post_sentence": "Further analysis will be conducted next quarter.",
+        "description": "Market analysis presentation"
+      },
+      {
+        "id": "case25",
+        "context": {
+          "theme": "customer_retention",
+          "situation": "strategy_session",
+          "participants": ["customer_success_manager", "team"]
+        },
+        "previous_sentence": "Our customer retention rates have declined this quarter.",
+        "target_sentence": "Let's brainstorm strategies to improve customer engagement.",
+        "post_sentence": "We'll implement the best ideas in the next cycle.",
+        "description": "Customer retention strategy session"
+      },
+      {
+        "id": "case26",
+        "context": {
+          "theme": "supply_chain_management",
+          "situation": "vendor_meeting",
+          "participants": ["supply_chain_manager", "vendor"]
+        },
+        "previous_sentence": "We have experienced delays in the supply chain recently.",
+        "target_sentence": "Can you provide an updated timeline for delivery?",
+        "post_sentence": "We need to ensure timely fulfillment of orders.",
+        "description": "Supply chain management discussion"
+      },
+      {
+        "id": "case27",
+        "context": {
+          "theme": "corporate_governance",
+          "situation": "board_meeting",
+          "participants": ["corporate_secretary", "board_members"]
+        },
+        "previous_sentence": "The new governance policies have been drafted.",
+        "target_sentence": "Please review the policies and provide your feedback.",
+        "post_sentence": "We aim to finalize these by the end of the month.",
+        "description": "Corporate governance policy review"
+      },
+      {
+        "id": "case28",
+        "context": {
+          "theme": "diversity_initiative",
+          "situation": "internal_meeting",
+          "participants": ["diversity_officer", "staff"]
+        },
+        "previous_sentence": "Our diversity metrics have shown improvement.",
+        "target_sentence": "Let's discuss further initiatives to enhance inclusivity.",
+        "post_sentence": "Your input is valuable to our ongoing efforts.",
+        "description": "Diversity and inclusion initiative discussion"
+      },
+      {
+        "id": "case29",
+        "context": {
+          "theme": "digital_transformation",
+          "situation": "executive_meeting",
+          "participants": ["CTO", "executive_team"]
+        },
+        "previous_sentence": "Digital transformation is critical for our future growth.",
+        "target_sentence": "We need to invest in new technologies to stay competitive.",
+        "post_sentence": "A detailed plan will be presented next month.",
+        "description": "Digital transformation strategy meeting"
+      },
+      {
+        "id": "case30",
+        "context": {
+          "theme": "employee_wellbeing",
+          "situation": "HR_meeting",
+          "participants": ["HR_manager", "staff"]
+        },
+        "previous_sentence": "Employee wellbeing is a top priority for our organization.",
+        "target_sentence": "We are introducing new wellness programs to support our team.",
+        "post_sentence": "Feedback on these initiatives is highly encouraged.",
+        "description": "Employee wellbeing program introduction"
+      },
+      {
+        "id": "case22",
+        "context": {
+          "theme": "technical_architecture",
+          "situation": "design_review",
+          "participants": ["system_architect", "development_team"]
+        },
+        "previous_sentence": "We need to scale our infrastructure for increased load.",
+        "target_sentence": "Let's implement a distributed caching system with Redis.",
+        "post_sentence": "This should improve our response times significantly.",
+        "description": "Technical architecture discussion"
+      },
+      {
+        "id": "case23",
+        "context": {
+          "theme": "security_update",
+          "situation": "emergency_meeting",
+          "participants": ["security_officer", "tech_team"]
+        },
+        "previous_sentence": "We've detected unusual patterns in our logs.",
+        "target_sentence": "Implement additional authentication layers immediately.",
+        "post_sentence": "Monitor the system for any suspicious activities.",
+        "description": "Security incident response"
+      },
+      {
+        "id": "case24",
+        "context": {
+          "theme": "database_optimization",
+          "situation": "performance_review",
+          "participants": ["dba", "developers"]
+        },
+        "previous_sentence": "The database queries are taking too long.",
+        "target_sentence": "We should optimize the indexing strategy.",
+        "post_sentence": "I'll prepare a detailed analysis report.",
+        "description": "Database performance optimization"
+      },
+      {
+        "id": "case25",
+        "context": {
+          "theme": "cloud_migration",
+          "situation": "planning_meeting",
+          "participants": ["cloud_architect", "ops_team"]
+        },
+        "previous_sentence": "Our on-premise infrastructure needs modernization.",
+        "target_sentence": "We'll migrate services to kubernetes clusters gradually.",
+        "post_sentence": "The first phase will focus on stateless services.",
+        "description": "Cloud migration planning"
+      },
+      {
+        "id": "case26",
+        "context": {
+          "theme": "api_design",
+          "situation": "technical_review",
+          "participants": ["lead_developer", "api_team"]
+        },
+        "previous_sentence": "The current API structure is becoming complex.",
+        "target_sentence": "Let's implement GraphQL for better query flexibility.",
+        "post_sentence": "This will reduce the number of endpoints significantly.",
+        "description": "API architecture discussion"
+      },
+      {
+        "id": "case27",
+        "context": {
+          "theme": "machine_learning",
+          "situation": "model_review",
+          "participants": ["data_scientist", "ml_engineers"]
+        },
+        "previous_sentence": "The current model accuracy is below expectations.",
+        "target_sentence": "We should fine tune the hyperparameters using grid search.",
+        "post_sentence": "Cross validation will help prevent overfitting.",
+        "description": "ML model optimization"
+      },
+      {
+        "id": "case28",
+        "context": {
+          "theme": "monitoring_setup",
+          "situation": "devops_meeting",
+          "participants": ["sre", "platform_team"]
+        },
+        "previous_sentence": "We need better visibility into system health.",
+        "target_sentence": "Deploy Prometheus and Grafana for metrics collection.",
+        "post_sentence": "Set up alerting thresholds for critical services.",
+        "description": "Monitoring infrastructure setup"
+      },
+      {
+        "id": "case29",
+        "context": {
+          "theme": "pronunciation_test",
+          "situation": "speech_analysis",
+          "participants": ["researcher", "subject"]
+        },
+        "previous_sentence": "Let's try some challenging pronunciations.",
+        "target_sentence": "She sells seashells by the seashore surely.",
+        "post_sentence": "That was a good attempt at the tongue twister.",
+        "description": "Sibilant consonant cluster test"
+      },
+      {
+        "id": "case30",
+        "context": {
+          "theme": "pronunciation_test",
+          "situation": "speech_analysis",
+          "participants": ["researcher", "subject"]
+        },
+        "previous_sentence": "Now let's try another pattern.",
+        "target_sentence": "Three free throws through the thick brush.",
+        "post_sentence": "This tests different th sounds and consonant clusters.",
+        "description": "Dental fricative and consonant cluster test"
+      },
+      {
+        "id": "case31",
+        "context": {
+          "theme": "pronunciation_test",
+          "situation": "speech_analysis",
+          "participants": ["researcher", "subject"]
+        },
+        "previous_sentence": "Here's a vowel-focused pattern.",
+        "target_sentence": "Eight great gray whales raise high.",
+        "post_sentence": "This focuses on diphthongs and long vowels.",
+        "description": "Vowel and diphthong test"
+      },
+      {
+        "id": "case32",
+        "context": {
+          "theme": "pronunciation_test",
+          "situation": "speech_analysis",
+          "participants": ["researcher", "subject"]
+        },
+        "previous_sentence": "Let's try some challenging consonant combinations.",
+        "target_sentence": "Fresh bright white light might shine tonight.",
+        "post_sentence": "This tests various consonant clusters and vowel patterns.",
+        "description": "Mixed consonant cluster and vowel test"
+      }
+    ],
+    "metadata": {
+      "version": "1.0",
+      "created_at": "2024-03-19",
+      "description": "Test cases for T9 prediction with context"
+    }
+  }

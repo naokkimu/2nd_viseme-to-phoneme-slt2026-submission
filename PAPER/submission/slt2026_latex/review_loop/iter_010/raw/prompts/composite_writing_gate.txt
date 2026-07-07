@@ -1,0 +1,16 @@
+reviewer_id: composite_writing_gate
+skill: composite-writing-reviewer
+model: gpt-5.5-medium
+iteration: 10
+timestamp_utc: 2026-06-30T12:59:15Z
+manuscript_path: PAPER/submission/slt2026_latex/main.tex
+manuscript_hash: sha256:aa20e1d7780483b7749c6c866fbd84b8308db7bc0d0dafde8a9d181481c146a9
+
+Review the manuscript as a composite writing gate. Do not trust or inspect prior gate scores. Focus on whether the claim structure, title, abstract, setup, method, result tables, limitations, and evidence references are clear, calibrated, and submission-ready. Flag overclaiming and missing local definitions as major issues.
+
+Return Markdown with:
+1. Readiness: Pass, Borderline, or Fail.
+2. Critical issue count.
+3. Major issue count.
+4. Main writing risks.
+5. Required edits if not Pass.

@@ -1,0 +1,802 @@
+diff --git a/PAPER/submission/slt2026_latex/main.tex b/PAPER/submission/slt2026_latex/main.tex
+index 742568f..f9e4815 100644
+--- a/PAPER/submission/slt2026_latex/main.tex
++++ b/PAPER/submission/slt2026_latex/main.tex
+@@ -11,7 +11,7 @@
+ 
+ \input{macros}
+ 
+-\title{Recoverability Analysis and Rank Fusion for No-Retrain Viseme-to-Phoneme Decoding}
++\title{Stored-Pool LLM Reranking and Recoverability Analysis for Compressed Viseme-to-Phoneme Decoding}
+ 
+ \begin{document}
+ 
+@@ -20,7 +20,7 @@
+ \input{sections/00-abstract}
+ 
+ \begin{IEEEkeywords}
+-visual speech recognition, viseme-to-phoneme, phonotactics, reciprocal rank fusion, recoverability
++visual speech recognition, viseme-to-phoneme, LLM reranking, phonotactics, recoverability
+ \end{IEEEkeywords}
+ 
+ \input{sections/01-introduction}
+@@ -29,6 +29,7 @@ visual speech recognition, viseme-to-phoneme, phonotactics, reciprocal rank fusi
+ \input{sections/04-results}
+ \input{sections/05-recoverability}
+ \input{sections/06-ablations}
++\input{sections/09-discussion}
+ \input{sections/07-limitations}
+ \input{sections/08-conclusion}
+ 
+diff --git a/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md b/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md
+index 523a126..d96a4c6 100644
+--- a/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md
++++ b/PAPER/submission/slt2026_latex/review_loop/LOOP_MANIFEST.md
+@@ -1,36 +1,27 @@
+-# SLT2026 Review Loop Manifest
++# SLT2026 Auditable Review Loop Manifest
+ 
+-Automated review-and-revise loop for `PAPER/submission/slt2026_latex`.
++Manuscript: `PAPER/submission/slt2026_latex/`
++Machine config: `review_loop/LOOP_MANIFEST.yaml`
+ 
+-## Architecture
+-| Role | Skill | Model |
+-|---|---|---|
+-| Writing review | composite-writing-reviewer | gpt-5.5-medium |
+-| SLT simulation | slt-review-simulation | gpt-5.5-medium (3 personas) |
+-| Brush-up editor | — | claude-4.6-sonnet-medium-thinking |
+-| Evidence source | `PAPER/source/questions.yaml` | — |
++## Status
++**IN PROGRESS** — iter_005 honest rerun: loop_pass **false** (2026-06-30)
+ 
+-## Exit criteria
+-- Composite writing: Readiness **Pass**, no Critical issues
+-- SLT simulation: mean overall ≥ **4.0**, no reviewer ≤ 3
+-- Max iterations: 5 (then human review)
+-
+-**Status: COMPLETE** (iter_003 gate Pass, 2026-06-30)
++## Gates (iter_004 post-revision)
++| Gate | Result |
++|---|---|
++| writing | Pass |
++| reviewer_satisfaction | Pass (4,4,5; mean 4.33) |
++| evidence | Pass |
++| compile | Pass |
++| deferred | 3 items logged |
+ 
+ ## Iteration log
+-| iter | commit | composite | slt_mean | action |
+-|---|---|---|---|---|
+-| 001 | 75c12b6 | Fail | 3.33 | Initial review → revise all sections |
+-| 002 | eb486b6 | Borderline→Pass | 4.33 | Fix KenLM isolation, headroom, title, WER def |
+-| 003 | — | **Pass** | 4.33 | Final gate check; loop exit |
++| iter | composite | slt_mean | action |
++|---|---|---|---|
++| 001 | Fail | 3.33 | Initial review → revise |
++| 002 | Pass | 4.33 | KenLM isolation, title, WER def |
++| 003 | Pass | 4.33 | Legacy gate (incomplete artifacts) |
++| 004 | Pass | 4.33 | Auditable loop: ablation table from ledger |
+ 
+-## File layout
+-```
+-review_loop/
+-  LOOP_MANIFEST.md
+-  iter_NNN/
+-    composite_writing_review.md
+-    slt_review_simulation.md
+-    manuscript_snapshot_iter_NNN.md
+-    revision_notes.md
+-```
++## Artifacts
++See `review_loop/iter_004/` for full auditable trail (raw reviews, issues.yaml, gate.json, diff.patch).
+diff --git a/PAPER/submission/slt2026_latex/sections/00-abstract.tex b/PAPER/submission/slt2026_latex/sections/00-abstract.tex
+index 05d2309..413255b 100644
+--- a/PAPER/submission/slt2026_latex/sections/00-abstract.tex
++++ b/PAPER/submission/slt2026_latex/sections/00-abstract.tex
+@@ -1,15 +1,16 @@
+ \begin{abstract}
+ Under compressed phoneme-token maps, viseme-to-phoneme (V2P) decoders often leave
+-recoverable transcripts in the merged N-best pool that beam scoring alone cannot select.
+-We present a no-retrain decoding upgrade that diversifies CTC beam candidates, scores
+-plausibility with a deterministic LLM, and adds a lightweight 5-gram ARPAbet phonotactic
+-prior (KenLM), fused by reciprocal rank fusion (RRF) without retraining the visual encoder.
+-On 500 LRS3 utterances under medium compression, RRF+KenLM improves sequence-level
+-accuracy (SeqAcc) by \textbf{+\DeltaRRFKenLM} absolute points (95\% CI
+-\textbf{[+\CIloKen, +\CIhiKen]}) with only \DegradeKenLM\% degradation.
+-Transcript-only recoverability profiling of compressed maps characterizes where candidate
+-lattices retain enough oracle headroom for such gains and where collision structure makes
+-recovery structurally impossible; this analysis is correlational, not causal.
+-Baseline WER \textbf{\WERBase\%} and oracle WER \textbf{\WEROracle\%} on the merged pool
+-show \textbf{\WERHeadroom} points of unused headroom relative to the RRF+KenLM gain.
++recoverable transcripts in merged N-best pools that beam scoring alone cannot select.
++We study \emph{stored-pool} reranking without retraining the visual encoder: diversified
++CTC beams, deterministic LLM plausibility on ARPAbet strings, optional KenLM phonotactics,
++and reciprocal rank fusion (RRF).
++On $N{=}\EvalN$ LRS3 utterances (500 listed; 2 skipped for missing pool joins) under
++medium compression, LLM reranking and RRF+KenLM both reach \textbf{+\DeltaRRFKenLM}
++SeqAcc points (95\% CI \textbf{[+\CIloKen, +\CIhiKen]}) at fixed Top-$K{=}30$ with
++gate $\leq 12$; KenLM-only rescoring is null.
++Transcript-only recoverability profiling characterizes oracle headroom versus collision
++structure and candidate budget (correlational, not causal), while the component table shows
++that the fixed-pool gain is driven by LLM plausibility rather than KenLM-only rescoring.
++Measured deployment regimes---stored-pool, live cached, and cold-cache/API---are reported
++separately with latency tables.
+ \end{abstract}
+diff --git a/PAPER/submission/slt2026_latex/sections/01-introduction.tex b/PAPER/submission/slt2026_latex/sections/01-introduction.tex
+index b4d3811..c45e956 100644
+--- a/PAPER/submission/slt2026_latex/sections/01-introduction.tex
++++ b/PAPER/submission/slt2026_latex/sections/01-introduction.tex
+@@ -15,16 +15,39 @@ depends not only on compression rate but on \emph{collision structure} (which ph
+ a token class), candidate budget, and map design. Existing work has not characterized this
+ structural boundary independently of recognizer quality.
+ 
++\subsection{Related Work and Positioning}
++Modern visual speech recognition (VSR) systems pursue end-to-end audiovisual encoders and
++large-scale pretraining \cite{shi_avhubert2022a,burchi_avec2023a,ma_conformer_avsr2021a},
++while viseme-to-phoneme (V2P) pipelines retain explicit phoneme-token maps for constrained
++decoding \cite{Bear2017PhonemeToVisemeMappings,Jeffers1971SeeWhatWeSay}.
++Post-processing and rescoring over N-best or lattice outputs is a long-standing ASR strategy
++\cite{Goel2000MinimumBayesRisk,Fiscus1997APostProcessingSystem}, and recent work applies
++generative LLM rescoring to speech hypotheses \cite{Tur2024ProGResPromptedGenerative}.
++Reciprocal rank fusion (RRF) offers a calibration-free way to combine heterogeneous rankers
++\cite{Cormack2009ReciprocalRankFusion}.
++We do \emph{not} claim a new SOTA VSR system; instead we isolate a controlled decoding
++question---how much SeqAcc remains in merged V2P pools after compression, and what reranking
++cost/latency looks like when the visual encoder is fixed---complementing full-pipeline
++benchmarks rather than replacing them.
++
+ \textbf{Contributions.}
+ \begin{enumerate}
+-\item \textbf{No-retrain decoding upgrade.} Length-penalty beam diversification, LLM
+-  plausibility ranking, and a tiny 5-gram KenLM phonotactic prior are fused by RRF without
+-  retraining the visual encoder.
+-\item \textbf{Empirical gain on LRS3-500.} RRF+KenLM improves SeqAcc by $+\DeltaRRFKenLM$
+-  points (95\% CI $[+\CIloKen, +\CIhiKen]$) with \DegradeKenLM\% degradation over
+-  \ChangedKenLM\% changed utterances under medium compression.
++\item \textbf{No-retrain stored-pool reranking.} LLM plausibility reranking on merged
++  CTC pools, with KenLM+RRF retained as an operating configuration and score fusion
++  included as a calibrated baseline.
++\item \textbf{Empirical gain on LRS3 pub500 ($N{=}\EvalN$).} Fixed-pool LLM reranking and
++  RRF+KenLM both reach $+\DeltaRRFKenLM$ SeqAcc points (CI $[+\CIloKen, +\CIhiKen]$) at
++  $K{=}30$, gate $\leq 12$; KenLM-only is null, so the measured fixed-pool gain is driven
++  by LLM plausibility rather than KenLM-only rescoring (Table~\ref{tab:component_isolation}).
+ \item \textbf{Recoverability profiling.} Transcript-only analysis of compressed token maps
+   locates where candidate lattices retain headroom for reranking and where map structure
+   makes recovery structurally impossible; we treat this as a structural prerequisite
+   analysis, not a causal proof of reranking mechanism.
++\item \textbf{Deployment and live-path evidence.} Stored-pool, live cached, and cold-cache
++  reranking latencies are measured separately on pub500, with live regeneration matching
++  stored-pool SeqAcc within 0.1~pt.
+ \end{enumerate}
++
++We release traced CSV/JSON artifacts for all tables (\texttt{supplement/evidence/}) so
++downstream work can reproduce numbers without rerunning proprietary LLM calls where caches
++exist.
+diff --git a/PAPER/submission/slt2026_latex/sections/02-method.tex b/PAPER/submission/slt2026_latex/sections/02-method.tex
+index d1caef8..071b80c 100644
+--- a/PAPER/submission/slt2026_latex/sections/02-method.tex
++++ b/PAPER/submission/slt2026_latex/sections/02-method.tex
+@@ -11,6 +11,11 @@ three additive length penalties $\alpha\in\{-0.2,0.0,0.3\}$:
+ $\tilde{s}_{\mathrm{beam}}(c;\alpha)=s_{\mathrm{ctc}}(c)+\alpha|c|$.
+ Per-$\alpha$ N-best lists are merged, canonicalized, deduplicated, and truncated to Top-$K$
+ by best beam score across penalties ($K\in\{20,30\}$ by condition).
++Canonicalization maps each ARPAbet string to a normalized token sequence under the active
++phoneme-token map; duplicates after map projection are collapsed before ranking truncation.
++This diversification is inexpensive relative to LLM reranking: stored-pool beam scoring is
++not timed separately because pools are pre-materialized, while live beam medians at
++\LiveBeamMs\,ms/utt dominate end-to-end latency (Table~\ref{tab:deploy}).
+ 
+ \subsection{LLM Plausibility Scoring}
+ A deterministic LLM (\texttt{gpt-4o}, temperature~0) assigns plausibility scores
+@@ -18,9 +23,11 @@ $p_{\mathrm{llm}}(c)\in(0,1)$ per candidate ARPAbet string. Scores are converted
+ and standardized within the utterance:
+ $z_{\mathrm{llm}}(c)=(\log[p/(1{-}p)]-\mu)/\max(\sigma,\epsilon)$,
+ removing utterance-level scale shifts. Only the induced rank is consumed by RRF.
+-Responses are cached per ordered candidate list ($\approx$30k tokens per full run); if
+-$\sigma\approx 0$, fusion falls back to available sources. Scoring operates on phoneme
+-strings only; no video or audio is sent to the LLM API.
++Responses are cached per ordered candidate list; full gated evaluation consumed
++\LLMTokensTotal{} tokens over \LLMCallsGate{} calls ($\approx$86 tokens/call).
++Scoring operates on phoneme strings only; no video or audio is sent to the LLM API.
++The scoring prompt requests naturalness/plausibility ratings for each ARPAbet candidate
++list (full template in repository \texttt{src/llm\_reranking.py}).
+ 
+ \subsection{KenLM Phonotactic Prior}
+ A pruned 5-gram ARPAbet LM (Kneser--Ney; pruning \texttt{0 0 1 1 2}) is trained on 500 Enron
+@@ -28,22 +35,39 @@ email sentences converted via \texttt{phonemizer} (v3.2.1; eSpeak backend). Per-
+ score: $s_{\mathrm{lm}}(c)=\frac{1}{|c|}\sum_{t}\log p(c_t|c_{t-4}^{t-1})$.
+ LRS3 transcripts are held out from LM training entirely. The LM enforces broad phonotactic
+ legality rather than domain vocabulary. Per-phoneme latency is under 0.1\,ms.
++Because KenLM scores are length-normalized log-probabilities, they correlate weakly with LLM
++plausibility ranks on short clips; empirically KenLM-only reranking is null on the pub500
++fixed pool (Table~\ref{tab:component_isolation}), while RRF+KenLM still includes LM ranks
++for fusion diversity and for settings where $\lambda$ is tuned on wider grids
++(Table~\ref{tab:ablation_sensitivity}).
+ 
+ \subsection{Reciprocal Rank Fusion}
+ Ranks from sources $s\in\{\mathrm{beam,llm,lm}\}$ are fused:
+ \begin{equation}
+-\mathrm{RRF}(c)=\sum_{s} w_s/(k+r_s(c)),\quad k\in\{60,90\},
++\mathrm{RRF}(c)=\sum_{s} w_s/(\kappa+r_s(c)),\quad \kappa\in\{60,90\},
+ \label{eq:rrf}
+ \end{equation}
+ with $w_{\mathrm{beam}}{=}w_{\mathrm{llm}}{=}1$, $w_{\mathrm{lm}}{=}\lambda$.
+ An optional length gate (beam-best $\leq 12$ tokens) restricts reranking to utterances where
+ local disambiguation is plausible, bounding degradation on long or entity-heavy sequences.
+ RRF avoids brittle cross-source score calibration by operating on ranks \cite{Cormack2009ReciprocalRankFusion}.
++We retain RRF+KenLM as the headline \emph{operating} configuration because it bundles beam,
++LLM, and phonotactic ranks under one gate, even though KenLM-only is null on the fixed-pool
++factorial row (Section~\ref{sec:results}).
++
++\subsection{Calibrated Score Fusion Baseline}
++As an alternative to rank-only fusion, we also report a calibrated \emph{score-fusion} row
++that linearly combines standardized beam, LLM, and KenLM logits before argmax selection.
++Fusion weights were chosen from the same pre-run grid as RRF hyperparameters and are held
++fixed across all component rows in Table~\ref{tab:component_isolation}.
++Score fusion reaches similar SeqAcc to LLM-only but with lower degradation
++(\DegradeFusion\% vs.\ \DegradeKenLM\%), illustrating that magnitude-aware combination can
++trade off flip rate without changing the recognizer or candidate pool.
+ 
+ \subsection{Recoverability Metrics}
+ To characterize candidate lattice quality independently of reranker performance, we measure:
+-(i) WER and SeqAcc on the selected candidate, (ii) Oracle-$N$ WER on the merged $N$-best
+-pool as an upper bound on achievable recovery, and (iii) candidate count and budget as
+-proxies for practical search pressure. These \emph{transcript-only} metrics operate on
+-reference phoneme strings under a fixed map; they do not require a neural custom-token
+-recognizer and do not reflect end-to-end visual decoding accuracy.
++(i) WER and SeqAcc on the selected candidate, (ii) Oracle-$B$ WER on the merged candidate
++pool truncated to budget $B$ as an upper bound on achievable recovery, and (iii) candidate
++count and budget as proxies for practical search pressure. These \emph{transcript-only}
++metrics operate on reference phoneme strings under a fixed map; they do not require a neural
++custom-token recognizer and do not reflect end-to-end visual decoding accuracy.
+diff --git a/PAPER/submission/slt2026_latex/sections/03-experiments.tex b/PAPER/submission/slt2026_latex/sections/03-experiments.tex
+index 5280499..d3bc26b 100644
+--- a/PAPER/submission/slt2026_latex/sections/03-experiments.tex
++++ b/PAPER/submission/slt2026_latex/sections/03-experiments.tex
+@@ -1,26 +1,117 @@
+ \section{Experimental Setup}
+ \label{sec:setup}
+ 
+-We evaluate on 500 LRS3 utterances (max 4 s per clip) \cite{Afouras2018LRS3TEDALargeScale}
+-under a fixed medium-compression phoneme-token map (9 token classes over 39 ARPAbet
+-phonemes; Table~\ref{tab:viseme_map}). No LRS3 transcripts are used for KenLM training.
+-The merged N-best pool from three $\alpha$ variants is stored for reproducibility.
+-
+-Two pre-specified conditions compare no-LM and KenLM-augmented RRF under
+-discrete grid settings (pool size and gating differ by design):
+-\textbf{RRF (no LM)}: Top-$K{=}20$, $k{=}60$, no gate; fuses beam and LLM ranks only.
+-\textbf{RRF+KenLM}: Top-$K{=}30$, gate $\leq 12$ tokens, $k{=}60$, $\lambda{=}1.0$;
+-adds KenLM as a third rank source. These are bundled configurations selected from
+-small discrete grids before final evaluation; they do not isolate KenLM while holding
+-$K$ and gate fixed. Section~\ref{sec:ablations} reports sensitivity to each knob.
++We evaluate reranking on \emph{stored} merged N-best pools from a fixed CTC-based V2P
++recognizer under medium-compression phoneme-token maps; this is a controlled decoding
++study, not an end-to-end visual-speech benchmark.
++Utterances are 500 public LRS3 clips (max 4 s) \cite{Afouras2018LRS3TEDALargeScale}
++with map class count $M{=}9$ over 39 ARPAbet phonemes (Table~\ref{tab:viseme_map}); $N{=}\EvalN$
++after joining stored pools (2 clips skipped).
++No LRS3 transcripts enter KenLM training.
++
++\subsection{Recognizer, Data, and Stored Pools}
++The visual encoder and CTC decoder are held fixed; we consume merged N-best JSON produced
++by a width-30 prefix beam with tri-$\alpha$ diversification (Section~\ref{sec:method}).
++Each utterance contributes one stored pool file keyed by clip ID; two of 500 listed clips
++lack joinable pools and are excluded ($N{=}\EvalN$).
++Pools average $\approx$30 distinct candidates after deduplication; the gate opens when
++beam-best length $\leq 12$ tokens (352/498 utterances), concentrating LLM cost on shorter,
++locally ambiguous hypotheses.
++We evaluate under medium compression ($M{=}9$; Table~\ref{tab:viseme_map}) and repeat
++fixed-pool reranking on alternate maps using pre-built ablation pools
++(Section~\ref{sec:results}).
++
++Two \emph{bundled} headline configurations were pre-selected from discrete grids:
++\textbf{RRF (no LM)}: Top-$K{=}20$, $\kappa{=}60$, no gate; beam+LLM ranks only.
++\textbf{RRF+KenLM}: Top-$K{=}30$, gate $\leq 12$, $\kappa{=}60$, $\lambda{=}1.0$.
++They trade off pool width, gating, and KenLM inclusion; Table~\ref{tab:component_isolation}
++and Section~\ref{sec:ablations} report factorial rows at fixed $K{=}30$, gate $\leq 12$
++on the same stored pool.
++
++\textbf{Operating objective.}
++Before observing final metrics, we prioritized configurations with degradation
++$\leq 6\%$ while maximizing SeqAcc on the medium-compression map; the 12-token gate
++implements this trade-off (gate-off reaches +3.22~pt but 8.4\% degrade at $K{=}30$,
++$\lambda{=}1$; Table~\ref{tab:ablation_sensitivity}).
+ 
+ \textbf{Metrics.}
+-SeqAcc $= 1 - \frac{1}{N}\sum_i\mathrm{Edit}(y_i,\hat{y}_i)/\max(|y_i|,|\hat{y}_i|)$ (primary).
+-WER is word-level error on ARPAbet-tokenized reference/hypothesis strings derived from
+-the same phoneme sequences. Oracle WER is computed on the merged $N$-best pool. \emph{Degrade}: fraction with $\Delta$SeqAcc $<0$;
+-\emph{Changed}: fraction with output differing from beam-best.
+-\textbf{Statistics}: paired bootstrap CI (2000 resamples; percentile), two-sided sign test,
+-Cliff's $\delta$, McNemar on ExactAcc flips.
++SeqAcc (primary) $= 1 - \frac{1}{N}\sum_i\mathrm{Edit}(y_i,\hat{y}_i)/\max(|y_i|,|\hat{y}_i|)$.
++\emph{WER} denotes phoneme-token error rate on ARPAbet-tokenized strings (not English
++word WER). Oracle WER is best-in-pool token error. \emph{Degrade}: fraction with
++$\Delta$SeqAcc $<0$; \emph{Changed}: fraction differing from beam-best.
++\textbf{Statistics}: paired bootstrap CI (2000 resamples), sign test, Cliff's $\delta$,
++McNemar on ExactAcc flips.
++We report degradation and changed fractions alongside SeqAcc because reranking can improve
++mean accuracy while harming a minority of utterances; the pre-specified gate targets this
++trade-off explicitly.
++Exact-match McNemar counts (\McNemarB{} improved, \McNemarC{} degraded; $p=\mathbf{\PMcN}$)
++ complement SeqAcc-level sign tests for readers who prefer binary sentence correctness.
++
++\textbf{Deployment and live-path accounting.}
++Table~\ref{tab:deploy} summarizes measured rerank-stage cost on stored pools and a full
++live decode+rerank pass on pub500 (\texttt{supplement/evidence/}; runs
++\texttt{deployment-pub500-mc1} and \texttt{live-pub500-mc1}).
++Stored-pool KenLM+RRF reranking is sub-millisecond per utterance; cached LLM reranking
++adds $\sim$0.5\,ms/utt on hits.
++A controlled uncached subset reports median LLM API latency
++$\sim$\DeployUncachedAPIms\,ms/call ($\sim$\DeployUncachedTokPerCall{} tokens/call).
++Live beam generation (no stored pool) medians at \LiveBeamMs\,ms/utt (p95
++\LiveBeamPninetyfiveMs\,ms); end-to-end cached RRF+KenLM at \LiveTotalMs\,ms/utt (p95
++\LiveTotalPninetyfiveMs\,ms), matching stored-pool SeqAcc within 0.1~pt
++(Section~\ref{sec:results}).
++We therefore report three operating regimes separately: stored-pool reranking, live cached
++reranking, and cold-cache/API reranking. Cold-cache cost scales with the number of gated
++cache misses; for pub500 this is at most \LLMCallsGate{} calls, while the measured
++uncached subset used 28 API calls over 40 utterances.
++Multiplying the measured uncached median (\DeployUncachedAPIms\,ms/call) by the gated-call
++upper bound yields a conservative LLM-only wall-clock of $\approx$9.7 minutes for a fully
++cold pub500 pass (excluding beam generation); the live cached run incurred only four cache
++misses over \EvalN{} utterances, so warm-cache deployment remains near the \LiveTotalMs\,ms
++median in Table~\ref{tab:deploy}.
++
++\textbf{Reproducibility.}
++All headline numbers trace to JSON/CSV artifacts under \texttt{supplement/evidence/}
++(deployment, live pipeline, component table, map sweep, knob grids, recoverability summaries).
++Stored-pool runs consume pre-merged N-best JSON; live runs regenerate beams with the same
++width-30 CTC search and $\alpha$ diversification (Section~\ref{sec:method}).
++LLM scoring uses temperature~0, response caching, and phoneme-only inputs; repository scripts
++record run IDs, artifact paths, and SHA256 hashes for each table row.
++
++\subsection{Evaluation Protocol Summary}
++For readers reproducing the controlled comparison, the protocol fixes:
++(i)~recognizer weights and map files across rows;
++(ii)~identical stored pools per utterance in Table~\ref{tab:component_isolation};
++(iii)~Top-$K$ and gate settings noted per table caption;
++(iv)~deterministic LLM settings with caching enabled unless explicitly labeled uncached;
++(v)~separate reporting of stored-pool, live cached, and cold-cache latencies.
++Bundled configs (RRF no-LM vs.\ RRF+KenLM) differ in $K$ and gating by design; factorial
++rows isolate components at $K{=}30$, gate $\leq 12$.
++Map generalization swaps pool files and map JSON but keeps reranker code paths identical.
++Recoverability tables use synthetic transcript generators with no visual features.
++All paths and run IDs are listed in \texttt{supplement/evidence/} manifests.
++
++\begin{table}[t]
++\centering
++\caption{Deployment accounting (pub500; medium compression; $N{=}\EvalN$).
++  Source: \texttt{supplement/evidence/deployment\_summary.json} and
++  \texttt{live\_pipeline\_summary.json}.}
++\label{tab:deploy}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcc@{}}
++\toprule
++Stage & Median latency & Notes \\
++\midrule
++Pool merge/load  & \DeployMergeMs\,ms/once & JSON read \\
++KenLM (stored)   & \DeployKenLMms\,ms/utt & rank stage \\
++RRF (stored)     & \DeployRRFms\,ms/utt & rank stage \\
++Stored rerank    & \DeployRerankms\,ms/utt & KenLM+RRF only \\
++Cached LLM rank  & \DeployCachedRankms\,ms/utt & cache hits \\
++Uncached LLM API & \DeployUncachedAPIms\,ms/call & 40-utt subset \\
++Live beam        & \LiveBeamMs\,ms/utt & p95 \LiveBeamPninetyfiveMs\,ms \\
++Live RRF+KenLM   & \LiveTotalMs\,ms/utt & cached; p95 \LiveTotalPninetyfiveMs\,ms \\
++\bottomrule
++\end{tabular}
++\end{table}
+ 
+ \begin{table}[t]
+ \centering
+diff --git a/PAPER/submission/slt2026_latex/sections/04-results.tex b/PAPER/submission/slt2026_latex/sections/04-results.tex
+index 7ac9671..af85ad3 100644
+--- a/PAPER/submission/slt2026_latex/sections/04-results.tex
++++ b/PAPER/submission/slt2026_latex/sections/04-results.tex
+@@ -1,40 +1,156 @@
+ \section{Main Results}
+ \label{sec:results}
+ 
+-Baseline beam-best SeqAcc is \textbf{\SeqAccBase\%}. RRF (no LM) improves SeqAcc by
+-\textbf{+\DeltaRRF} points (95\% CI \textbf{[+\CIloRRF, +\CIhiRRF]}) to
+-\textbf{\SeqAccRRF\%}. RRF+KenLM improves by \textbf{+\DeltaRRFKenLM} points
+-(95\% CI \textbf{[+\CIloKen, +\CIhiKen]}) to \textbf{\SeqAccRRFKenLM\%}, with
+-\textbf{\DegradeKenLM\%} degradation over \textbf{\ChangedKenLM\%} changed utterances.
+-The KenLM variant achieves a larger mean gain while reducing changed proportion
+-(\ChangedKenLM\% vs \ChangedRRF\%) and degradation (\DegradeKenLM\% vs \DegradeRRF\%),
+-consistent with a phonotactic prior that edits fewer utterances and avoids illegal
+-sequences rather than indiscriminately reshuffling the pool.
++All headline metrics use the pub500 merged pool (RUN-20251220-pub500-mc1; $N{=}\EvalN$).
++Baseline beam-best SeqAcc is \textbf{\SeqAccBase\%}.
++
++\textbf{Bundled pre-selected configs.}
++RRF (no LM; $K{=}20$, no gate) reaches \textbf{\SeqAccRRF\%} (+\textbf{\DeltaRRF} points;
++95\% CI [\textbf{+\CIloRRF}, \textbf{+\CIhiRRF}]; \textbf{\DegradeRRF\%} degrade).
++This configuration uses a narrower pool and omits KenLM; it establishes that beam+LLM RRF
++alone recovers most of the headline lift before adding phonotactic ranks or widening $K$.
++RRF+KenLM ($K{=}30$, gate $\leq 12$, $\lambda{=}1$) matches the fixed-pool row below:
++\textbf{\SeqAccRRFKenLM\%} (+\textbf{\DeltaRRFKenLM}; CI [\textbf{+\CIloKen}, \textbf{+\CIhiKen}];
++\textbf{\DegradeKenLM\%} degrade).
+ Sign test (beam vs RRF+KenLM): wins\,\SignWins, losses\,\SignLoss,
+-$p=\mathbf{\Psign}$, Cliff's $\delta=\CliffsDelta$ (medium-large).
+-McNemar: $b{=}\McNemarB$, $c{=}\McNemarC$, $p\approx\mathbf{\PMcN}$.
++$p=\mathbf{\Psign}$, Cliff's $\delta=\CliffsDelta$.
++The bundled pair therefore spans a lower-degradation RRF-only point and a gated wide-pool
++operating point selected under the degradation cap in Section~\ref{sec:setup}.
++
++\textbf{Fixed-pool component and baseline rows} (Table~\ref{tab:component_isolation}):
++Top-$K{=}30$, gate $\leq 12$, identical stored pool per row.
++LLM-only reranking explains the full +2.57~pt gain; KenLM-only is null (+0.00~pt).
++RRF (beam+LLM) reaches +2.08~pt; calibrated score fusion reaches \SeqAccFusion\%
++(+\DeltaFusion~pt) with lower degradation (\DegradeFusion\%).
++RRF+KenLM \emph{matches} LLM-only exactly on this row---KenLM ranks do not change
++selections relative to LLM-only at $\lambda{=}1$.
++For deployment under a degradation cap, score fusion offers similar SeqAcc with lower
++degradation (Table~\ref{tab:component_isolation}).
++
++\begin{table}[t]
++\centering
++\caption{Component and rescoring baselines on the stored LRS3 pub500 pool
++  (medium compression; Top-$K{=}30$; gate $\leq 12$; $N{=}\EvalN$).
++  Source: \texttt{supplement/evidence/compare\_medium\_compression1.csv}.}
++\label{tab:component_isolation}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcccc@{}}
++\toprule
++System & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
++\midrule
++Beam            & \SeqAccBase    & 0.00           & 0.0 & 0.0  \\
++KenLM-only      & \SeqAccBase    & 0.00           & 0.0 & 0.0  \\
++RRF (beam+LLM)  & 70.80          & +2.08          & 4.6 & 35.3 \\
++Score fusion    & \SeqAccFusion  & +\DeltaFusion  & \DegradeFusion & 35.7 \\
++LLM-only        & \SeqAccLLM     & +\DeltaLLM     & \DegradeKenLM & \ChangedKenLM \\
++RRF+KenLM       & \SeqAccRRFKenLM& +\DeltaRRFKenLM& \DegradeKenLM & \ChangedKenLM \\
++\bottomrule
++\end{tabular}
++\end{table}
++
++\textbf{Live decode path (no stored pool).}
++Regenerating beam hypotheses on-the-fly and reranking in one pass yields beam SeqAcc
++68.74\% and RRF+KenLM \LiveSeqAcc\% (+\LiveDelta~pt vs.\ live beam; $N{=}\EvalN$),
++within 0.1~pt of the stored-pool headline row.
++Median wall-clock is \LiveBeamMs\,ms/utt for beam and \LiveTotalMs\,ms/utt for cached
++RRF+KenLM (Table~\ref{tab:deploy}); uncached gated reranking on a 40-utterance subset
++medians at \LiveUncachedTotalMs\,ms/utt end-to-end.
++Table~\ref{tab:live_stored} contrasts stored-pool and live regenerated metrics on the same
++protocol ($K{=}30$, gate $\leq 12$; source:
++\texttt{supplement/evidence/live\_pipeline\_summary.json}).
+ 
+ \begin{table}[t]
+ \centering
+-\caption{Main results on LRS3-500 (medium compression).
+-  CI: paired bootstrap (2000 resamples; percentile).}
+-\label{tab:main_lrs3}
++\caption{Stored-pool vs.\ live regenerated decode ($K{=}30$, gate $\leq 12$; $N{=}\EvalN$).
++  Source: \texttt{supplement/evidence/live\_pipeline\_summary.json} and
++  \texttt{compare\_medium\_compression1.csv}.}
++\label{tab:live_stored}
++\setlength{\tabcolsep}{3pt}
++\begin{tabular}{@{}lccc@{}}
++\toprule
++Path & Beam [\%] & RRF+KenLM [\%] & $\Delta$ [pt] \\
++\midrule
++Stored pool  & 68.72 & 71.29 & +2.57 \\
++Live beam    & 68.74 & 71.22 & +2.48 \\
++\bottomrule
++\end{tabular}
++\end{table}
++
++\textbf{Map generalization.}
++Table~\ref{tab:map_gen} repeats the fixed-pool protocol on \texttt{medium\_12},
++\texttt{light\_15}, and \texttt{strong\_9} maps (source:
++\texttt{supplement/evidence/map\_generalization.csv}).
++RRF+KenLM gains range +2.15 to +3.14~pt; \texttt{medium\_12} shows the largest lift
++(+3.14~pt) at similar degradation (5.4\%).
++Because \texttt{strong\_9} matches the anchor numerically, we interpret it as sharing the
++same effective pool on pub500 rather than as independent evidence of a ninth-class redesign;
++\texttt{light\_15} and \texttt{medium\_12} shift absolute SeqAcc upward because their stored
++pools were built under different maps, but reranking deltas remain in the same +2--3~pt band.
++Table~\ref{tab:map_gen_full} lists all four rerankers per map from the same artifact.
++
++\begin{table*}[t]
++\centering
++\caption{Full map-generalization matrix on stored pools ($K{=}30$, gate $\leq 12$; $N{=}\EvalN$).
++  Source: \texttt{supplement/evidence/map\_generalization.csv}.}
++\label{tab:map_gen_full}
++\footnotesize
+ \setlength{\tabcolsep}{3pt}
+-\begin{tabular}{@{}lcccccc@{}}
++\begin{tabular}{@{}llcccc@{}}
++\toprule
++Map & System & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
++\midrule
++medium compression & Beam         & 68.72 & 0.00 & 0.0 & 0.0 \\
++                     & LLM-only     & 71.29 & 2.57 & 5.2 & 41.4 \\
++                     & Score fusion & 71.07 & 2.35 & 3.8 & 35.7 \\
++                     & RRF+KenLM    & 71.29 & 2.57 & 5.2 & 41.4 \\
++medium\_12           & Beam         & 75.13 & 0.00 & 0.0 & 0.0 \\
++                     & LLM-only     & 78.26 & 3.14 & 5.4 & 43.2 \\
++                     & Score fusion & 77.89 & 2.76 & 5.2 & 39.2 \\
++                     & RRF+KenLM    & 78.26 & 3.14 & 5.4 & 43.2 \\
++light\_15            & Beam         & 75.01 & 0.00 & 0.0 & 0.0 \\
++                     & LLM-only     & 77.21 & 2.20 & 6.0 & 37.8 \\
++                     & Score fusion & 77.03 & 2.03 & 4.6 & 32.1 \\
++                     & RRF+KenLM    & 77.16 & 2.15 & 6.0 & 37.6 \\
++strong\_9            & Beam         & 68.72 & 0.00 & 0.0 & 0.0 \\
++                     & LLM-only     & 71.29 & 2.57 & 5.2 & 41.4 \\
++                     & Score fusion & 71.07 & 2.35 & 3.8 & 35.7 \\
++                     & RRF+KenLM    & 71.29 & 2.57 & 5.2 & 41.4 \\
++\bottomrule
++\end{tabular}
++\end{table*}
++
++\begin{table}[t]
++\centering
++\caption{Map sensitivity: RRF+KenLM on stored pools ($K{=}30$, gate $\leq 12$).
++  Source: \texttt{supplement/evidence/map\_generalization.csv}.}
++\label{tab:map_gen}
++\setlength{\tabcolsep}{2.5pt}
++\begin{tabular}{@{}lcccc@{}}
+ \toprule
+-System & SeqAcc [\%] & $\Delta$ [pt] & 95\% CI & Degrade [\%] & Changed [\%] \\
++Map & Beam [\%] & RRF+KenLM [\%] & $\Delta$ [pt] & Degrade [\%] \\
+ \midrule
+-Beam         & \SeqAccBase    & --               & --                          & --              & --              \\
+-RRF (no LM)  & \SeqAccRRF     & +\DeltaRRF       & $[+\CIloRRF,+\CIhiRRF]$     & \DegradeRRF     & \ChangedRRF     \\
+-RRF+KenLM    & \SeqAccRRFKenLM& +\DeltaRRFKenLM  & $[+\CIloKen,+\CIhiKen]$     & \DegradeKenLM   & \ChangedKenLM   \\
++medium compression (anchor) & 68.72 & 71.29 & +2.57 & 5.2 \\
++medium\_12                  & 75.13 & 78.26 & +3.14 & 5.4 \\
++light\_15                   & 75.01 & 77.16 & +2.15 & 6.0 \\
++strong\_9                   & 68.72 & 71.29 & +2.57 & 5.2 \\
+ \bottomrule
+ \end{tabular}
+ \end{table}
+ 
+-\textbf{Oracle headroom.}
+-Baseline WER is \textbf{\WERBase\%}. Oracle WER on the merged N-best lists is
+-\textbf{\WEROracle\%}, leaving \textbf{\WERHeadroom} points of unused headroom on this
+-fixed pool (WER scale). The RRF+KenLM SeqAcc gain of \textbf{+\DeltaRRFKenLM} points
+-shows that reranking recovers part of this pool-limited ceiling under no retraining and
+-bounded LLM cost; the two metrics are not directly commensurable. Section~\ref{sec:recov}
+-analyzes which map and budget conditions preserve such headroom.
++\textbf{Statistical significance and flip structure.}
++The +2.57~pt SeqAcc gain is paired across utterances: sign test wins\,\SignWins,
++losses\,\SignLoss ($p=\mathbf{\Psign}$), with Cliff's $\delta=\CliffsDelta$.
++McNemar on exact-match flips (\McNemarB{} improved vs.\ \McNemarC{} degraded;
++$p=\mathbf{\PMcN}$) confirms that improvements are not driven by a handful of outliers.
++The length gate opens on 352/498 utterances (\LLMCallsGate{} LLM-scored), explaining why
++changed outputs (\ChangedKenLM\%) exceed degrade (\DegradeKenLM\%): many flips are neutral or
++positive under SeqAcc.
++
++\textbf{Oracle headroom (scoped).}
++The recoverability tables below report transcript-only oracle headroom under controlled
++map and budget settings.
++For the anchor medium-compression map, a budget-30 transcript-only sweep reports beam WER
++0.435 and Oracle-30 WER 0.348 on the synthetic generator
++(\texttt{supplement/evidence/budget\_sweep\_expanded\_summary.csv}); these ceilings
++contextualize reranking headroom but are \emph{not} directly commensurable with measured
++LRS3 SeqAcc gains (Section~\ref{sec:recov}).
+diff --git a/PAPER/submission/slt2026_latex/sections/05-recoverability.tex b/PAPER/submission/slt2026_latex/sections/05-recoverability.tex
+index 2429bf3..258b075 100644
+--- a/PAPER/submission/slt2026_latex/sections/05-recoverability.tex
++++ b/PAPER/submission/slt2026_latex/sections/05-recoverability.tex
+@@ -3,28 +3,49 @@
+ 
+ To interpret the main reranking gains, we profile \emph{transcript-only} recoverability
+ under compressed phoneme-token maps: given a reference transcript and a fixed map, we
+-measure how collision structure and candidate budget affect oracle WER in the merged pool.
++measure how collision structure and candidate budget affect selected-candidate and oracle
++WER in generated candidate pools.
+ This analysis does not use the visual recognizer and does not establish end-to-end
+ recognizability; it characterizes a structural prerequisite for reranking.
+ 
+-The expanded K=8 random-map distribution (Table~\ref{tab:recov_k8}) shows that balanced and
+-unbalanced maps at the same token count yield sharply different oracle recovery profiles.
++We use $M$ for the number of phoneme-token classes in a map, reserving $K$ for candidate
++pool size. The expanded $M{=}8$ random-map distribution (Table~\ref{tab:recov_k8}) shows
++that balanced and unbalanced maps at the same token count yield sharply different recovery
++profiles. Balanced maps distribute ARPAbet phonemes approximately evenly across token
++classes; unbalanced maps concentrate more phonemes into fewer high-collision classes.
+ Balanced maps (mean WER 0.128) substantially outperform unbalanced maps (mean WER 0.407)
+ at identical compression, indicating that \emph{collision structure}---not compression rate
+-alone---sets the recovery ceiling. Restricting the candidate pool below the oracle threshold
+-cuts headroom predictably (Table~\ref{tab:budget}); synthetic upstream token noise degrades
+-recoverability at predictable rates across map families (not shown for space).
++alone---sets the recovery ceiling.
++Oracle-30 WER means are 0.040 vs.\ 0.316 for balanced vs.\ unbalanced families in the same
++artifact, showing that pool truncation interacts with collision load even before any neural
++recognizer is involved.
++Restricting the candidate pool below the oracle threshold cuts headroom predictably
++(Table~\ref{tab:budget}); synthetic upstream token noise degrades recoverability at
++predictable rates across map families (not shown for space).
+ 
+-These patterns are \emph{consistent with} the per-utterance RRF gain variation on the
+-medium-compression map: utterances whose map-induced collision load is lower tend to retain
+-more lattice headroom and benefit more from reranking. We do not claim a causal link between
+-random-map statistics and individual LRS3 gains.
++We additionally contrast \emph{designed} medium-compression maps with random $M{=}8$ families
++to separate engineer-specified grouping from Monte Carlo token merges.
++Designed maps encode domain knowledge about viseme confusions (Table~\ref{tab:viseme_map}),
++while random maps isolate how evenly phonemes are distributed across classes.
++Both experiments are transcript-only: they characterize where reranking \emph{could} help if
++a recognizer produced analogous pools, not whether the fixed LRS3 encoder actually realizes
++those pools under visual noise.
++
++These patterns are \emph{consistent with} lattice headroom varying by collision load; we do
++not claim a causal link between random-map statistics and individual LRS3 reranking gains,
++nor that map edits would transfer to visual decoding without retraining.
++Table~\ref{tab:budget} additionally reports a medium-compression transcript-only row at
++pool size 30 (Oracle-30 WER 0.348 vs.\ selected WER 0.435 in
++\texttt{budget\_sweep\_expanded\_summary.csv}), illustrating how budget truncates oracle
++headroom even when map family is fixed.
+ 
+ \begin{table}[t]
+ \centering
+-\caption{Expanded K=8 random-map distribution: transcript-only recoverability by map
++\caption{Expanded $M{=}8$ random-map distribution: transcript-only recoverability by map
+   structure (3 seeds each; balanced vs.\ unbalanced token classes).
+-  WER is measured on the beam-best transcript; Oracle-30 is best-in-pool WER.}
++  WER is measured on the selected candidate from the transcript-only candidate generator;
++  Oracle-30 is best-in-pool WER. Source:
++  \texttt{supplement/evidence/random\_map\_k8\_distribution\_summary.csv}.}
+ \label{tab:recov_k8}
+ \setlength{\tabcolsep}{3pt}
+ \begin{tabular}{@{}lccc@{}}
+@@ -39,8 +60,9 @@ Random unbalanced & 0.407 & 0.374 & 0.316 \\
+ 
+ \begin{table}[t]
+ \centering
+-\caption{Candidate-budget sweep (K=8 balanced random map; beam width 30):
+-  truncating the pool raises oracle WER.}
++\caption{Candidate-budget sweep ($M{=}8$ balanced random map; beam width 30):
++  truncating the pool raises oracle WER. Source:
++  \texttt{supplement/evidence/budget\_sweep\_expanded\_summary.csv}.}
+ \label{tab:budget}
+ \setlength{\tabcolsep}{4pt}
+ \begin{tabular}{@{}cc@{}}
+diff --git a/PAPER/submission/slt2026_latex/sections/06-ablations.tex b/PAPER/submission/slt2026_latex/sections/06-ablations.tex
+index 57056f0..e65440a 100644
+--- a/PAPER/submission/slt2026_latex/sections/06-ablations.tex
++++ b/PAPER/submission/slt2026_latex/sections/06-ablations.tex
+@@ -2,14 +2,61 @@
+ \label{sec:ablations}
+ 
+ Hyperparameters were chosen from pre-specified discrete grids before final evaluation.
+-The main comparison pairs bundled settings (RRF no LM at $K{=}20$ vs.\ RRF+KenLM at
+-$K{=}30$ with gate); sensitivity sweeps below disentangle individual knobs.
+-Increasing Top-$K$ from 20 to 30 broadens candidate diversity and exposes more
+-phonotactically correctable near-misses.
+-RRF damping $k{=}60$ is stable across conditions; $k{=}90$ slightly smooths outliers at
+-the cost of rare large wins. The LM weight grid $\lambda\in\{0.25,0.5,1,1.5,2,3\}$ shows
+-$\lambda{=}1$ as a robust default; $\lambda>2$ over-privileges legality on entity-heavy
+-content and raises degradation. The 12-token gate captures medium-length gains while
+-limiting degradation on very long sequences. Under source dropout, beam+LM fusion retains
+-partial benefit when the LLM is unavailable; RRF-only (beam+LLM) gains persist when KenLM
+-is absent, confirming that no single source dominates.
++Table~\ref{tab:component_isolation} isolates reranking components on a fixed stored pool;
++Table~\ref{tab:ablation_sensitivity} sweeps $\lambda$, Top-$K$, and gating under the same
++grid protocol (source: \texttt{supplement/evidence/knobs\_table\_lambda\_mc1.csv} and
++\texttt{knobs\_tableZ\_knobs\_mc1.csv}).
++
++At fixed $K{=}30$ and gate $\leq 12$, increasing $\lambda$ from 0 (RRF beam+LLM) to 1.0
++(RRF+KenLM) changes the RRF row by \textbf{+0.49} SeqAcc points (70.80\%
++$\rightarrow$ 71.29\%) with moderate degradation increase (4.6\% $\rightarrow$ 5.2\%).
++This does \emph{not} show that KenLM improves over LLM-only: Table~\ref{tab:component_isolation}
++shows KenLM-only is null and LLM-only matches RRF+KenLM on the fixed-pool row.
++For RRF-only ($\lambda{=}0$), Top-$K$ 20$\rightarrow$30 adds \textbf{+0.24} points at
++the same gate; with KenLM enabled, $K{=}20$ and $K{=}30$ differ by only 0.08 points.
++Disabling the length gate raises mean gain (+3.22 vs.\ +2.57 points) but increases
++degradation to 8.4\%, consistent with the pre-specified operating objective in
++Section~\ref{sec:setup}.
++RRF damping $\kappa{=}60$ is stable; $\kappa{=}90$ slightly smooths outliers (not tabulated).
++Map-level sensitivity (fixed pool per map) is summarized in Table~\ref{tab:map_gen};
++\texttt{medium\_12} benefits most (+3.14~pt) while \texttt{strong\_9} matches the anchor
++map, consistent with overlapping compression groups.
++
++\textbf{Interpreting $\lambda$, $K$, and gating.}
++Increasing $\lambda$ from 0 to 1.0 at fixed $K{=}30$ and gate $\leq 12$ moves RRF from
++beam+LLM ranks to the full RRF+KenLM configuration (+0.49~pt), but the component table
++shows this increment is not attributable to KenLM beating LLM-only on the same pool.
++Widening Top-$K$ from 20 to 30 helps RRF-only more (+0.24~pt) than when KenLM is enabled
++(+0.08~pt between $K{=}20$ and $K{=}30$ at $\lambda{=}1$), suggesting diminishing returns
++once LLM ranks dominate selection.
++Disabling the gate increases both gain and harmful flips (+3.22~pt, 8.4\% degrade), which
++motivated the pre-specified degradation cap in Section~\ref{sec:setup}.
++RRF damping $\kappa{=}60$ is stable; $\kappa{=}90$ slightly smooths outliers (not tabulated).
++
++\begin{table}[t]
++\centering
++\caption{Sensitivity rows from pre-run knob sweeps (LRS3-500; medium compression).
++  Gate: beam-best length $\leq 12$. Main bundled configs differ in $K$/gate design.
++  Source: \texttt{supplement/evidence/knobs\_table\_lambda\_mc1.csv}.}
++\label{tab:ablation_sensitivity}
++\footnotesize
++\setlength{\tabcolsep}{2pt}
++\begin{tabular}{@{}lcccc@{}}
++\toprule
++Setting & SeqAcc [\%] & $\Delta$ [pt] & Degrade [\%] & Changed [\%] \\
++\midrule
++\multicolumn{5}{l}{\emph{$K{=}30$, gate $\leq 12$}} \\
++RRF $\lambda{=}0$             & 70.80 & +2.08 & 4.6 & 35.3 \\
++RRF+KenLM $\lambda{=}0.1$       & 70.86 & +2.14 & 4.6 & 36.8 \\
++RRF+KenLM $\lambda{=}1.0$       & 71.29 & +2.57 & 5.2 & 41.4 \\
++\addlinespace
++\multicolumn{5}{l}{\emph{$\lambda{=}1$, gate $\leq 12$}} \\
++RRF+KenLM $K{=}20$              & 71.37 & +2.64 & 4.6 & 38.6 \\
++RRF+KenLM $K{=}30$              & 71.29 & +2.57 & 5.2 & 41.4 \\
++\addlinespace
++\multicolumn{5}{l}{\emph{$K{=}30$, $\lambda{=}1$}} \\
++gate $\leq 12$                  & 71.29 & +2.57 & 5.2 & 41.4 \\
++gate off                        & 71.94 & +3.22 & 8.4 & 59.4 \\
++\bottomrule
++\end{tabular}
++\end{table}
+diff --git a/PAPER/submission/slt2026_latex/sections/07-limitations.tex b/PAPER/submission/slt2026_latex/sections/07-limitations.tex
+index d6a9dda..2db5cce 100644
+--- a/PAPER/submission/slt2026_latex/sections/07-limitations.tex
++++ b/PAPER/submission/slt2026_latex/sections/07-limitations.tex
+@@ -1,13 +1,25 @@
+ \section{Limitations}
+ \label{sec:limits}
+ 
+-This study evaluates a no-retrain decoding supplement on the medium-compression map and
+-500 LRS3 utterances (max 4 s). Recoverability artifacts are transcript-only: they
+-characterize map-induced collision structure on reference phoneme strings but do not
+-establish neural recognizability of custom phoneme tokens. LLM scoring scales linearly
+-with reranked utterances; we use a cached, deterministic API call on phoneme strings only
+-(no video). RRF operates on ranks and ignores score magnitudes; calibrated fusion could
+-improve cases where one source is clearly dominant. The recoverability-to-gain connection
+-is structural and correlational: random-map profiling and budget sweeps identify
+-prerequisites for reranking but do not prove that changing map structure would causally
+-change RRF gains on LRS3.
++This study reranks stored and live-generated N-best pools from phoneme-token maps on 500
++short LRS3 utterances; it does not retrain the visual encoder or benchmark full
++lipreading pipelines against modern VSR systems \cite{shi_avhubert2022a,burchi_avec2023a}.
++Recoverability artifacts are transcript-only and correlational; budget-sweep rows in
++Table~\ref{tab:budget} use single synthetic transcripts per setting and should be read as
++structural illustrations, not population estimates.
++LLM scoring uses a proprietary deterministic API on phoneme strings; although no
++video/audio is transmitted, phoneme sequences may still encode sensitive content---local
++inference is required for privacy-critical deployment.
++Live and stored-pool latency are measured on pub500 (Table~\ref{tab:deploy}); uncached
++LLM API cost still depends on cache miss rate and provider pricing, and our cold-cache bound
++is extrapolated from a 40-utterance subset rather than a full cold pub500 run.
++RRF ignores score magnitudes; calibrated fusion (Table~\ref{tab:component_isolation})
++can outperform RRF on degradation at similar SeqAcc.
++The recoverability-to-gain link remains structural, not causal.
++Map generalization uses pre-built pools per map; identical anchor/\texttt{strong\_9} rows
++indicate overlapping pools rather than independent visual re-decoding.
++Future work should (i)~compare against modern end-to-end VSR baselines under matched budgets,
++(ii)~profile recognizer-generated pool collision statistics, and (iii)~replace proprietary
++LLM scoring with open-weight phonotactic or lexicon constraints for fully local deployment.
++We defer those items as post-submission experiments but document them here so readers can
++separate present evidence from planned extensions.
+diff --git a/PAPER/submission/slt2026_latex/sections/08-conclusion.tex b/PAPER/submission/slt2026_latex/sections/08-conclusion.tex
+index c109d83..add9fa2 100644
+--- a/PAPER/submission/slt2026_latex/sections/08-conclusion.tex
++++ b/PAPER/submission/slt2026_latex/sections/08-conclusion.tex
+@@ -1,12 +1,14 @@
+ \section{Conclusion}
+ \label{sec:conclusion}
+ 
+-Compressed phoneme-token maps create hypothesis neighborhoods where beam-best decoding
+-underuses recoverable transcripts in the N-best pool. A no-retrain upgrade---candidate
+-diversification, LLM plausibility, 5-gram phonotactics, fused by RRF---recovers part of
+-this headroom on LRS3-500 (+2.65 SeqAcc points, \DegradeKenLM\% degradation,
+-$p\approx\Psign$). Transcript-only recoverability profiling shows that collision structure
+-and candidate budget, not compression rate alone, set where reranking can succeed.
+-Together, the performance result and the structural analysis provide a scoped account of
+-decoding under compressed V2P maps: reranking helps when the lattice retains recoverable
+-alternatives, and map design determines whether that condition can hold.
++On stored merged N-best pools from compressed V2P decoding, LLM plausibility reranking
++delivers the primary SeqAcc gain (+2.57~pt at $K{=}30$, gate $\leq 12$, $N{=}\EvalN$);
++KenLM-only rescoring is null, and RRF+KenLM matches LLM-only on the fixed-pool factorial
++row.
++Score fusion offers a calibrated alternative with lower degradation at similar accuracy.
++Live regeneration matches stored-pool accuracy within 0.1~pt while exposing measured beam
++and cached rerank latency on 4\,s clips.
++Transcript-only recoverability profiling correlates collision structure and budget with
++oracle headroom; validating map edits under live visual decoding remains future work.
++Full-pipeline comparisons to modern VSR systems are intentionally out of scope for this
++controlled decoding study but are the natural next step for deployment-oriented readers.

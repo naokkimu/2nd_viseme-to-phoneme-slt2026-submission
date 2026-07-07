@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "map_id": "modality_lip_viseme",
+    "family": "modality_inspired",
+    "modality": "lip_reading_viseme",
+    "assumptions": [
+      "Groups emphasize broad visible lip/face articulation.",
+      "Voicing and many internal tongue distinctions are not assumed visible."
+    ],
+    "n_tokens": 12,
+    "generation": "deterministic hypothesis map; transcript-only recoverability profile, not neural separability evidence",
+    "claim_guardrail": "Do not claim modality-optimal tokenization without empirical recognizer evidence."
+  },
+  "consonants": {
+    "lip_stop": [
+      "B",
+      "M",
+      "P"
+    ],
+    "labiodental": [
+      "F",
+      "V"
+    ],
+    "rounded_glide": [
+      "W"
+    ],
+    "dental_visible": [
+      "DH",
+      "TH"
+    ],
+    "alveolar": [
+      "D",
+      "L",
+      "N",
+      "R",
+      "S",
+      "T",
+      "Z"
+    ],
+    "postalveolar": [
+      "CH",
+      "JH",
+      "SH",
+      "ZH"
+    ],
+    "velar_glottal": [
+      "G",
+      "HH",
+      "K",
+      "NG"
+    ],
+    "palatal": [
+      "Y"
+    ]
+  },
+  "vowels": {
+    "vowel_open": [
+      "AA",
+      "AE",
+      "AO"
+    ],
+    "vowel_mid": [
+      "AH",
+      "EH",
+      "ER",
+      "EY",
+      "OW"
+    ],
+    "vowel_high": [
+      "IH",
+      "IY",
+      "UH",
+      "UW"
+    ],
+    "vowel_diphthong": [
+      "AW",
+      "AY",
+      "OY"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+iteration: 10
+timestamp_utc: "2026-06-30T12:59:15Z"
+purpose: "Final auditable-review-loop rerun after deployment/live/map evidence reflection"
+manuscript:
+  main: PAPER/submission/slt2026_latex/main.tex
+  hashes:
+    main_tex: "sha256:aa20e1d7780483b7749c6c866fbd84b8308db7bc0d0dafde8a9d181481c146a9"
+    sections_03_experiments: "sha256:c75bdca0aea30e96fcce0ba19ff52d65c93092d2643a27a87e44f29edbfd8618"
+    sections_04_results: "sha256:da4f6c5457625d82f2055d8b722a1854d4a0a4cb2ffb18ba966f332dc38f582d"
+    macros: "sha256:f1cc3da3ab5aef7bdc7ab4b31a5d3a87609fb82df1a3c47679efdabde17a37a5"
+evidence:
+  - PAPER/submission/slt2026_latex/supplement/evidence/deployment_summary.json
+  - PAPER/submission/slt2026_latex/supplement/evidence/live_pipeline_summary.json
+  - PAPER/submission/slt2026_latex/supplement/evidence/map_generalization.csv
+  - PAPER/submission/slt2026_latex/supplement/evidence/compare_medium_compression1.csv
+reviewers:
+  - slt_methodology_skeptic
+  - slt_systems_pragmatist
+  - slt_fit_advocate
+  - composite_writing_gate
+loop_control:
+  required: true
+  sentinel_prefix: AGENT_LOOP_WAKE_AUDITABLE_REVIEW
+  heartbeat_status: armed_and_observed

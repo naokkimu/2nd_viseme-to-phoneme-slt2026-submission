@@ -1,0 +1,2421 @@
+{
+  "10.1006/csla.2000.0138": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            20
+          ]
+        ],
+        "date-time": "2026-06-20T16:54:20Z",
+        "timestamp": 1781974460879,
+        "version": "3.54.5"
+      },
+      "reference-count": 30,
+      "publisher": "Elsevier BV",
+      "issue": "2",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2000-04-01T00:00:00Z",
+            "timestamp": 954547200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2000-04-01T00:00:00Z",
+            "timestamp": 954547200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                5,
+                25
+              ]
+            ],
+            "date-time": "2003-05-25T00:00:00Z",
+            "timestamp": 1053820800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1149,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2000,
+            4
+          ]
+        ]
+      },
+      "DOI": "10.1006/csla.2000.0138",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2002,
+            9,
+            16
+          ]
+        ],
+        "date-time": "2002-09-16T11:45:11Z",
+        "timestamp": 1032176711000
+      },
+      "page": "115-135",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 72,
+      "title": "Minimum Bayes-risk automatic speech recognition",
+      "prefix": "10.1016",
+      "volume": "14",
+      "author": [
+        {
+          "given": "Vaibhava",
+          "family": "Goel",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "William J",
+          "family": "Byrne",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1006/csla.2000.0138_RF1",
+          "doi-asserted-by": "crossref",
+          "first-page": "179",
+          "DOI": "10.1109/TPAMI.1983.4767370",
+          "article-title": "A maximum likelihood approach to continuous speech recognition",
+          "volume": "PAMI-5(2)",
+          "author": "Bahl",
+          "year": "1983",
+          "journal-title": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF2",
+          "series-title": "Mathematical Statistics: Basic Ideas and Selected Topics",
+          "author": "Bickel",
+          "year": "1977"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF3",
+          "series-title": "Fifth Conference on Applied Natural Language Processing",
+          "article-title": "Nymble: A high-performance learning name-finder",
+          "author": "Bikel",
+          "year": "1997"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF4",
+          "series-title": "9th Hub-5 Conversational Speech Recognition Workshop",
+          "article-title": "Improvements to BYBLOS 1998",
+          "author": "Billa",
+          "year": "1998"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF5",
+          "series-title": "9th Hub-5 Conversational Speech Recognition Workshop (Available at http://www.nist.gov/speech/hub4_98)",
+          "article-title": "Hub-4 named entity task definition, version 4.8",
+          "author": "Chinchor",
+          "year": "1998"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF6",
+          "doi-asserted-by": "crossref",
+          "unstructured": "R. Florian, D. Yarowsky, ACL99, 1999, 167, 174",
+          "DOI": "10.3115/1034678.1034711"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF7",
+          "unstructured": "J. J. Godfrey, E. C. Holliman, J. McDaniel, IEEE Conference on Acoustics, Speech and Signal Processing, San Francisco, CA, 1992, 517, 520"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF8",
+          "unstructured": "V. Goel"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF9",
+          "series-title": "IEEE Conference on Acoustics, Speech and Signal Processing",
+          "article-title": "LVCSR rescoring with modified loss functions: a decision theoretic perspective",
+          "author": "Goel",
+          "year": "1998"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF10",
+          "series-title": "IEEE Conference on Acoustics, Speech and Signal Processing",
+          "article-title": "A tree search strategy for large vocabulary continuous speech recognition",
+          "author": "Gopalakrishnan",
+          "year": "1995"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF11",
+          "series-title": "IEEE Transactions on Systems Science and Cybernetics",
+          "article-title": "A formal basis for the heuristic determination of minimum cost paths",
+          "author": "Hart",
+          "year": "1968"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF12",
+          "first-page": "28",
+          "article-title": "Correction to ‘A Formal Basis for the Heuristic Determination of minimum Cost Paths’",
+          "volume": "37",
+          "author": "Hart",
+          "year": "1972",
+          "journal-title": "SIGART Newsletter"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF13",
+          "doi-asserted-by": "crossref",
+          "first-page": "675",
+          "DOI": "10.1147/rd.136.0675",
+          "article-title": "A fast sequential decoding algorithm using a stack",
+          "volume": "13",
+          "author": "Jelinek",
+          "year": "1969",
+          "journal-title": "IBM Journal of Research Development"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF14",
+          "series-title": "Statistical Methods for Speech Recognition",
+          "author": "Jelinek",
+          "year": "1997"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF15",
+          "unstructured": "JHU-LVCSR, Proceedings of the 1997 Large Vocabulary Continuous Speech Recognition Workshop (Available at http://www.clsp.jhu.edu/ws97), 1997"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF16",
+          "doi-asserted-by": "crossref",
+          "first-page": "11",
+          "DOI": "10.1108/eb026526",
+          "article-title": "A statistical interpretation of term specificity and its application in retrieval",
+          "volume": "28",
+          "author": "Jones",
+          "year": "1972",
+          "journal-title": "Journal of Documentation"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF17",
+          "doi-asserted-by": "crossref",
+          "unstructured": "S. Khudanpur, J. Wu, IEEE Conference on Acoustics, Speech and Signal Processing, 1999, 553, 556",
+          "DOI": "10.1109/ICASSP.1999.758185"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF18",
+          "series-title": "Eurospeech-99, Budapest, Hungary",
+          "article-title": "Finding consensus among words: lattice-based word error minimization",
+          "author": "Mangu",
+          "year": "1999"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF19",
+          "series-title": "9th Hub-5 Conversational Speech Recognition Workshop",
+          "article-title": "1998 Hub-5 workshop: information retrieval",
+          "author": "Martin",
+          "year": "1998"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF20",
+          "series-title": "IEEE Transactions on Acoustics, Speech, and Signal Processing",
+          "article-title": "A decision theoretic formulation of the training problem in speech recognition and a comparison of training by unconditional versus conditional maximum likelihood",
+          "author": "Nadas",
+          "year": "1983"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF21",
+          "doi-asserted-by": "crossref",
+          "first-page": "326",
+          "DOI": "10.1109/TASSP.1985.1164513",
+          "article-title": "Optimal solution of a training problem in speech recognition",
+          "volume": "ASSP-33",
+          "author": "Nadas",
+          "year": "1985",
+          "journal-title": "IEEE Transactions on Acoustics, Speech, and Signal Processing"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF22",
+          "unstructured": "NIST"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF23",
+          "series-title": "IEEE Conference on Acoustics, Speech and Signal Processing",
+          "article-title": "An efficient A*stack decoder algorithm for continuous speech recognition with a stochastic language model",
+          "author": "Paul",
+          "year": "1992"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF24",
+          "series-title": "Information Retrieval, 2nd edition",
+          "author": "Rijsbergen",
+          "year": "1979"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF25",
+          "unstructured": "R. C. Rose, D. B. Paul, IEEE Conference on Acoustics, Speech and Signal Processing, 1990, 129, 132"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF26",
+          "series-title": "1997 DARPA Speech Recognition Workshop",
+          "article-title": "Automatic segmentation, classification and clustering of broadcast news audio",
+          "author": "Siegler",
+          "year": "1997"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF27",
+          "series-title": "Eurospeech-97, Rhodes, Greece",
+          "article-title": "Explicit word error minimization in N -best list rescoring",
+          "author": "Stolcke",
+          "year": "1997"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF28",
+          "series-title": "Estimation of Dependences Based on Empirical Data",
+          "author": "Vapnik",
+          "year": "1982"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF29",
+          "doi-asserted-by": "crossref",
+          "first-page": "1870",
+          "DOI": "10.1109/29.103088",
+          "article-title": "Automatic recognition of keywords in unconstrained speech using hidden markov models",
+          "volume": "ASSP-38",
+          "author": "Wilpon",
+          "year": "1990",
+          "journal-title": "IEEE Transactions on Acoustics, Speech, and Signal Processing"
+        },
+        {
+          "key": "10.1006/csla.2000.0138_RF30",
+          "series-title": "HTK 2.1",
+          "author": "Young",
+          "year": "1997"
+        }
+      ],
+      "container-title": "Computer Speech &amp; Language",
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0885230800901384?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0885230800901384?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            10
+          ]
+        ],
+        "date-time": "2025-10-10T20:37:06Z",
+        "timestamp": 1760128626000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0885230800901384"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            4
+          ]
+        ]
+      },
+      "references-count": 30,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              2000,
+              4
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "S0885230800901384"
+      ],
+      "URL": "http://dx.doi.org/10.1006/csla.2000.0138",
+      "relation": {},
+      "ISSN": [
+        "0885-2308"
+      ],
+      "subject": [],
+      "container-title-short": "Computer Speech &amp; Language",
+      "published": {
+        "date-parts": [
+          [
+            2000,
+            4
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Minimum Bayes-risk automatic speech recognition",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Computer Speech & Language",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1006/csla.2000.0138",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "converted-article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "Copyright © 2000 Academic Press. All rights reserved.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ]
+    }
+  },
+  "10.1016/j.specom.2017.07.001": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            10
+          ]
+        ],
+        "date-time": "2026-03-10T04:05:13Z",
+        "timestamp": 1773115513678,
+        "version": "3.50.1"
+      },
+      "reference-count": 89,
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2017-12-01T00:00:00Z",
+            "timestamp": 1512086400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100000266",
+          "name": "EPSRC",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100000266",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.specom.2017.07.001",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2017,
+            7,
+            29
+          ]
+        ],
+        "date-time": "2017-07-29T14:30:17Z",
+        "timestamp": 1501338617000
+      },
+      "page": "40-67",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 44,
+      "special_numbering": "C",
+      "title": "Phoneme-to-viseme mappings: the good, the bad, and the ugly",
+      "prefix": "10.1016",
+      "volume": "95",
+      "author": [
+        {
+          "given": "Helen L",
+          "family": "Bear",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Richard",
+          "family": "Harvey",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0001",
+          "series-title": "Computer Vision",
+          "first-page": "426",
+          "article-title": "Inverse compositional algorithm",
+          "author": "Baker",
+          "year": "2014"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.specom.2017.07.001_sbref0002",
+          "doi-asserted-by": "crossref",
+          "first-page": "67",
+          "DOI": "10.1044/1059-0889.0403.67",
+          "article-title": "Analysis of view angle used in speechreading training of sentences",
+          "volume": "4",
+          "author": "Bauman",
+          "year": "1995",
+          "journal-title": "Am. J. Audiol."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0003",
+          "series-title": "IEEE International Conference on Image Processing",
+          "first-page": "2009",
+          "article-title": "Resolution limits on visual speech recognition",
+          "author": "Bear",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0004",
+          "series-title": "Decoding visemes: improving machine lip-reading. PhD thesis",
+          "author": "Bear",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_sbref0005",
+          "series-title": "Facial Animation and Audio-Visual Speech Processing (FAAVSP) 2015",
+          "first-page": "190",
+          "article-title": "Speaker-independent machine lip-reading with speaker-dependent viseme classifiers",
+          "author": "Bear",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0006",
+          "series-title": "2016 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+          "first-page": "2009",
+          "article-title": "Decoding visemes: improving machine lip-reading",
+          "author": "Bear",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0007",
+          "series-title": "Advances in Visual Computing",
+          "first-page": "230",
+          "article-title": "Which phoneme-to-viseme maps best improve visual-only computer lip-reading?",
+          "author": "Bear",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_sbref0008",
+          "series-title": "SPIE Security + Defence",
+          "article-title": "Some observations on computer lip-reading: moving from the dream to the reality",
+          "author": "Bear",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0092",
+          "series-title": "British Machine Vision Conference (BMVC) Deep Learning for Machine Lip Reading conference",
+          "article-title": "Visual speech recognition: aligning terminologies for better understanding",
+          "author": "Bear",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0009",
+          "first-page": "1089",
+          "article-title": "No unbiased estimator of the variance of k-fold cross-validation",
+          "volume": "5",
+          "author": "Bengio",
+          "year": "2004",
+          "journal-title": "J. Mach. Learn. Res."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0010",
+          "first-page": "99",
+          "article-title": "On a measure of divergence between two statistical population defined by their population distributions",
+          "volume": "35",
+          "author": "Bhattachayya",
+          "year": "1943",
+          "journal-title": "Bull. Calcutta Math. Soc."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.specom.2017.07.001_bib0011",
+          "doi-asserted-by": "crossref",
+          "first-page": "530",
+          "DOI": "10.1044/jshd.4104.530",
+          "article-title": "Visual intelligibility of consonants: A lipreading screening test with implications for aural rehabilitation",
+          "volume": "41",
+          "author": "Binnie",
+          "year": "1976",
+          "journal-title": "J. Speech Hearing Disorders"
+        },
+        {
+          "issue": "1-2",
+          "key": "10.1016/j.specom.2017.07.001_bib0012",
+          "doi-asserted-by": "crossref",
+          "first-page": "97",
+          "DOI": "10.1016/S0167-6393(98)00053-3",
+          "article-title": "Effect of low frame-rate video on intelligibility of speech",
+          "volume": "26",
+          "author": "Blokland",
+          "year": "1998",
+          "journal-title": "Speech Commun."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0013",
+          "series-title": "Advances in Knowledge Discovery and Data Mining",
+          "first-page": "3",
+          "article-title": "Evaluating the replicability of significance tests for comparing learning algorithms",
+          "author": "Bouckaert",
+          "year": "2004"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0014",
+          "series-title": "3DTV Conference",
+          "first-page": "1",
+          "article-title": "Comparison of phoneme and viseme based acoustic units for speech driven realistic lip animation",
+          "author": "Bozkurt",
+          "year": "2007"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0015",
+          "series-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+          "first-page": "3547",
+          "article-title": "Scene labeling with LSTM recurrent neural networks",
+          "author": "Byeon",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0016",
+          "unstructured": "Cambridge University, UK, 1997. BEEP pronounciation dictionary."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0017",
+          "series-title": "ICPRAM (2)",
+          "first-page": "322",
+          "article-title": "Phoneme-to-viseme mapping for visual speech recognition.",
+          "author": "Cappelletta",
+          "year": "2012"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0018",
+          "series-title": "Lip Reading in the Wild ACCV",
+          "first-page": "87",
+          "author": "Chung",
+          "year": "2017"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.specom.2017.07.001_bib0019",
+          "doi-asserted-by": "crossref",
+          "first-page": "681",
+          "DOI": "10.1109/34.927467",
+          "article-title": "Active appearance models",
+          "volume": "23",
+          "author": "Cootes",
+          "year": "2001",
+          "journal-title": "IEEE Trans. Pattern Anal. Mach. Intell."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0021",
+          "series-title": "International Conference on Auditory-Visual Speech Processing",
+          "first-page": "179",
+          "article-title": "The challenge of multispeaker lip-reading",
+          "author": "Cox",
+          "year": "2008"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0022",
+          "series-title": "IEEE International Conference on Multimedia and Expo (ICME)",
+          "first-page": "1589",
+          "article-title": "Look who’s talking: speaker detection using video and audio correlation",
+          "volume": "3",
+          "author": "Cutler",
+          "year": "2000"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0023",
+          "first-page": "1",
+          "article-title": "Statistical comparisons of classifiers over multiple datasets",
+          "volume": "7",
+          "author": "Demsar",
+          "year": "2006",
+          "journal-title": "J. Mach. Learning Res."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0024",
+          "series-title": "Development of multimodal interfaces: active listening and synchrony",
+          "first-page": "294",
+          "article-title": "Effects of smiling on articulation: Lips, larynx and acoustics",
+          "author": "Fagel",
+          "year": "2010"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.specom.2017.07.001_bib0025",
+          "doi-asserted-by": "crossref",
+          "first-page": "159",
+          "DOI": "10.1016/0167-8655(88)90094-3",
+          "article-title": "Automatic optically-based recognition of speech",
+          "volume": "8",
+          "author": "Finn",
+          "year": "1988",
+          "journal-title": "Pattern Recognit. Lett."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.specom.2017.07.001_bib0026",
+          "doi-asserted-by": "crossref",
+          "first-page": "796",
+          "DOI": "10.1044/jshr.1104.796",
+          "article-title": "Confusions among visually perceived consonants",
+          "volume": "11",
+          "author": "Fisher",
+          "year": "1968",
+          "journal-title": "J. Speech, Lang. Hearing Res."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0027",
+          "series-title": "Proceedings of the DARPA Workshop on Speech Recognition",
+          "first-page": "93",
+          "article-title": "The DARPA speech recognition research database: specifications and status",
+          "author": "Fisher",
+          "year": "1986"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.specom.2017.07.001_bib0028",
+          "doi-asserted-by": "crossref",
+          "first-page": "474",
+          "DOI": "10.1044/jshr.1503.474",
+          "article-title": "The confusion of English consonant clusters in lipreading",
+          "volume": "15",
+          "author": "Franks",
+          "year": "1972",
+          "journal-title": "J. Speech, Lang. Hearing Res."
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.specom.2017.07.001_bib0029",
+          "doi-asserted-by": "crossref",
+          "first-page": "33",
+          "DOI": "10.1007/BF02291478",
+          "article-title": "Generalized Procrustes analysis",
+          "volume": "40",
+          "author": "Gower",
+          "year": "1975",
+          "journal-title": "Psychometrika"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0030",
+          "series-title": "Eighth International Conference on Spoken Language Processing",
+          "article-title": "The IBM expressive speech synthesis system",
+          "author": "Hamza",
+          "year": "2004"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.specom.2017.07.001_bib0031",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1109/TAFFC.2014.2386334",
+          "article-title": "Automatic facial expression recognition using features of salient facial patches",
+          "volume": "6",
+          "author": "Happy",
+          "year": "2015",
+          "journal-title": "IEEE Trans. Affective Comput."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0032",
+          "series-title": "INTERSPEECH",
+          "first-page": "1606",
+          "article-title": "Automatic alignment and error correction of human generated transcripts for long speech recordings.",
+          "volume": "2006",
+          "author": "Hazen",
+          "year": "2006"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0033",
+          "series-title": "Proceedings of the 6th International Conference on Multimodal Interfaces",
+          "first-page": "235",
+          "article-title": "A segment-based audio-visual speech recognizer: Data collection, development, and initial experiments",
+          "author": "Hazen",
+          "year": "2004"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0034",
+          "series-title": "AVSP 2003-International Conference on Audio-Visual Speech Processing",
+          "first-page": "163",
+          "article-title": "Effects of image distortions on audio-visual speech recognition",
+          "author": "Heckmann",
+          "year": "2003"
+        },
+        {
+          "issue": "232",
+          "key": "10.1016/j.specom.2017.07.001_bib0035",
+          "first-page": "124",
+          "article-title": "An experimental investigation of lipreading",
+          "volume": "52",
+          "author": "Heider",
+          "year": "1940",
+          "journal-title": "Psychol. Monographs"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0036",
+          "series-title": "AVSP",
+          "first-page": "197",
+          "article-title": "Confusion modelling for automated lip-reading using weighted finite-state transducers.",
+          "author": "Howell",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0037",
+          "series-title": "Proceedings of IEEE International Conference on Multimedia and Expo (ICME)",
+          "first-page": "1563",
+          "article-title": "Tracking of multiple faces for human-computer interfaces and virtual environments",
+          "volume": "3",
+          "author": "Huang",
+          "year": "2000"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0038",
+          "series-title": "Speechreading (lipreading)",
+          "author": "Jeffers",
+          "year": "1971"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0039",
+          "series-title": "Proceedings of the IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)",
+          "article-title": "Similarity structure in perceptual and physical measures for visual consonants across talkers",
+          "volume": "1",
+          "author": "Jiang",
+          "year": "2002"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0040",
+          "series-title": "Computer Vision, 1998. Sixth International Conference on",
+          "first-page": "370",
+          "article-title": "Accurate, real-time, unadorned lip tracking",
+          "author": "Kaucic",
+          "year": "1998"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.specom.2017.07.001_bib0041",
+          "first-page": "149",
+          "article-title": "Facial expression recognition: A survey",
+          "volume": "5",
+          "author": "Khatri",
+          "year": "2014",
+          "journal-title": "Int. J. Comput. Sci. Inf. Technol. (IJCSIT)"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0042",
+          "series-title": "Sixth European Conference on Speech Communication and Technology",
+          "article-title": "Articulatory reduction in emotional speech",
+          "author": "Kienast",
+          "year": "1999"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0043",
+          "series-title": "ISCA Tutorial and Research Workshop (ITRW) on Speech and Emotion",
+          "article-title": "Acoustical analysis of spectral and temporal changes in emotional speech",
+          "author": "Kienast",
+          "year": "2000"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0044",
+          "first-page": "219",
+          "article-title": "Differences in visual intelligibility across talkers.",
+          "volume": "82",
+          "author": "Kricos",
+          "year": "1982",
+          "journal-title": "Volta Rev."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0045",
+          "series-title": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+          "article-title": "Profile view lip reading",
+          "volume": "4",
+          "author": "Kumar",
+          "year": "2007"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0046",
+          "series-title": "International Conference on Auditory-Visual Speech Processing",
+          "first-page": "102",
+          "article-title": "Comparing visual features for lipreading",
+          "author": "Lan",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0047",
+          "series-title": "IEEE International Conference on Multimedia and Expo (ICME)",
+          "first-page": "432",
+          "article-title": "View independent computer lip-reading",
+          "author": "Lan",
+          "year": "2012"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.specom.2017.07.001_bib0048",
+          "first-page": "42",
+          "article-title": "Improving visual features for lip-reading",
+          "volume": "7",
+          "author": "Lan",
+          "year": "2010",
+          "journal-title": "Proc. Int. Conf. Audio-Vis. Speech Proc. (AVSP)"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0050",
+          "unstructured": "Lander, J., 2014. Read my lips: Facial animation techniques. http://www.gamasutra.com/view/feature/131587/read_my_lips_facial_animation_.php. Accessed: 2014-01-28."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0051",
+          "series-title": "PRICAI 2002: Trends in Artificial Intelligence",
+          "first-page": "563",
+          "article-title": "Audio-to-visual conversion using Hidden Markov Models",
+          "author": "Lee",
+          "year": "2002"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0052",
+          "first-page": "252",
+          "article-title": "Visual vowel and diphthong perception across speakers",
+          "volume": "14",
+          "author": "Lesner",
+          "year": "1981",
+          "journal-title": "J. Acad. Rehabilitative Audiol."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0054",
+          "series-title": "Visual Speech Reognition: Lip Segmentation and Mapping",
+          "article-title": "Visual speech recognition across multiple views",
+          "author": "Lucey",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0055",
+          "series-title": "Proceedings of the Fourth International Conference on Spoken Language (ICSLP)",
+          "first-page": "62",
+          "article-title": "Speaker identification by lipreading",
+          "volume": "1",
+          "author": "Luettin",
+          "year": "1996"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.specom.2017.07.001_sbref0054",
+          "doi-asserted-by": "crossref",
+          "first-page": "135",
+          "DOI": "10.1023/B:VISI.0000029666.37597.d3",
+          "article-title": "Active appearance models revisited",
+          "volume": "60",
+          "author": "Matthews",
+          "year": "2004",
+          "journal-title": "Int. J. Comput. Vis."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0057",
+          "series-title": "Proceedings of the IX European Signal Processing Conference (EUSIPCO)",
+          "first-page": "303",
+          "article-title": "Non-linear scale decomposition based features for visual speech recognition",
+          "author": "Matthews",
+          "year": "1998"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.specom.2017.07.001_bib0058",
+          "doi-asserted-by": "crossref",
+          "first-page": "198",
+          "DOI": "10.1109/34.982900",
+          "article-title": "Extraction of visual features for lipreading",
+          "volume": "24",
+          "author": "Matthews",
+          "year": "2002",
+          "journal-title": "Pattern Anal. Mach. Intell. IEEE Trans."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0059",
+          "doi-asserted-by": "crossref",
+          "first-page": "2134",
+          "DOI": "10.1121/1.389537",
+          "article-title": "Physical characteristics of the lips underlying vowel lipreading performance",
+          "volume": "73",
+          "author": "Montgomery",
+          "year": "1983",
+          "journal-title": "The Journal of the Acoustical Society of America"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.specom.2017.07.001_bib0060",
+          "doi-asserted-by": "crossref",
+          "first-page": "541",
+          "DOI": "10.1016/j.cviu.2010.12.001",
+          "article-title": "Local binary patterns for multi-view facial expression recognition",
+          "volume": "115",
+          "author": "Moore",
+          "year": "2011",
+          "journal-title": "Comput. Vis. Image Understanding"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0061",
+          "series-title": "Final Workshop 2000 Report",
+          "article-title": "Audio-visual speech recognition",
+          "volume": "764",
+          "author": "Neti",
+          "year": "2000"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0062",
+          "series-title": "IEEE International Conference on Acoustics Speech and Signal Processing (ICASSP)",
+          "first-page": "5026",
+          "article-title": "Speaker independent visual-only language identification",
+          "author": "Newman",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0053",
+          "series-title": "Proceedings of the International Conference on Audio-Visual Speech Processing",
+          "author": "Newman J., Theobald B-J., Cox S., Limitations of visual speech recognition",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0063",
+          "series-title": "Lip-Reading, principles and practise: A handbook for teaching and self-practise",
+          "author": "Nitchie",
+          "year": "1912"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0064",
+          "series-title": "8th IEEE Int. Conf. on Automatic Face and Gesture Recognition (FG2008)",
+          "first-page": "247",
+          "article-title": "Robust lip-tracking using rigid flocks of selected linear predictors",
+          "author": "Ong",
+          "year": "2008"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.specom.2017.07.001_bib0065",
+          "doi-asserted-by": "crossref",
+          "first-page": "381",
+          "DOI": "10.1044/jshr.2803.381",
+          "article-title": "Visemes observed by hearing-impaired and normal-hearing adult viewers",
+          "volume": "28",
+          "author": "Owens",
+          "year": "1985",
+          "journal-title": "J. Speech Hearing Res."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0066",
+          "series-title": "24th European Signal Processing Conference (EUSIPCO)",
+          "first-page": "1882",
+          "article-title": "Lipreading using spatiotemporal histogram of oriented gradients",
+          "author": "Paleek",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0067",
+          "series-title": "Image Processing (ICIP), 17th IEEE International Conference on",
+          "first-page": "2417",
+          "article-title": "An investigation into features for multi-view lipreading",
+          "author": "Pass",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_sbref0066",
+          "series-title": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+          "article-title": "Cuave: A new audio-visual database for multimodal human-computer interface research",
+          "volume": "2",
+          "author": "Patterson",
+          "year": "2002"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0069",
+          "series-title": "Proceedings. (ICASSP). IEEE International Conference on Acoustics, Speech, and Signal Processing, 2005.",
+          "first-page": "473",
+          "article-title": "Lip reading for robust speech recognition on embedded devices",
+          "volume": "1",
+          "author": "Perez",
+          "year": "2005"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0070",
+          "series-title": "Issues in Visual and Audio-Visual Speech Processing",
+          "first-page": "23",
+          "article-title": "Audio-visual automatic speech recognition: An overview",
+          "volume": "22",
+          "author": "Potamianos",
+          "year": "2004"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0073",
+          "series-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops",
+          "first-page": "806",
+          "article-title": "CNN features off-the-shelf: an astounding baseline for recognition",
+          "author": "Razavian",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0071",
+          "series-title": "Proceedings of the International Conference on Auditory-Visual Speech Processing (AVSP)",
+          "article-title": "A study of influence of word lip reading by change of frame rate",
+          "author": "Saitoh",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0072",
+          "first-page": "14",
+          "article-title": "Comparison of image transform-based features for visual speech recognition in clean and corrupted videos",
+          "volume": "2008",
+          "author": "Seymour",
+          "year": "2008",
+          "journal-title": "J. Image Video Process."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.specom.2017.07.001_bib0074",
+          "doi-asserted-by": "crossref",
+          "first-page": "68",
+          "DOI": "10.1109/MMUL.2016.63",
+          "article-title": "Expressive modulation of neutral visual speech",
+          "volume": "23",
+          "author": "Shaw",
+          "year": "2016",
+          "journal-title": "IEEE MultiMedia"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.specom.2017.07.001_bib0075",
+          "doi-asserted-by": "crossref",
+          "first-page": "559",
+          "DOI": "10.1016/j.patcog.2010.09.011",
+          "article-title": "Real-time lip reading system for isolated korean word recognition",
+          "volume": "44",
+          "author": "Shin",
+          "year": "2011",
+          "journal-title": "Pattern Recognit."
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.specom.2017.07.001_bib0076",
+          "doi-asserted-by": "crossref",
+          "first-page": "79",
+          "DOI": "10.1080/00221309.1978.9920859",
+          "article-title": "The production and judgment of smile magnitude",
+          "volume": "98",
+          "author": "Shor",
+          "year": "1978",
+          "journal-title": "J. General Psychol."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0077",
+          "series-title": "Interspeech",
+          "first-page": "194",
+          "article-title": "LSTM neural networks for language modeling.",
+          "author": "Sundermeyer",
+          "year": "2012"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0078",
+          "series-title": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+          "first-page": "3037",
+          "article-title": "The effect of speaking rate on audio and visual speech",
+          "author": "Taylor",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0079",
+          "series-title": "Proc. FAAVSP, 1st Joint Conference on Facial Analysis, Animation and Audio–Visual Speech Processing",
+          "article-title": "Improving lip-reading performance for robust audiovisual speech recognition using dnns",
+          "author": "Thangthai",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0080",
+          "series-title": "Visual Speech Synthesis Using Shape and Appearance Models",
+          "author": "Theobald",
+          "year": "2003"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.specom.2017.07.001_bib0081",
+          "doi-asserted-by": "crossref",
+          "first-page": "121",
+          "DOI": "10.1002/(SICI)1099-0720(199604)10:2<121::AID-ACP371>3.0.CO;2-V",
+          "article-title": "Visible speech as a function of image quality: Effects of display parameters on lipreading ability",
+          "volume": "10",
+          "author": "Vitkovitch",
+          "year": "1996",
+          "journal-title": "Appl. Cognit. Psychol."
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.specom.2017.07.001_bib0082",
+          "doi-asserted-by": "crossref",
+          "first-page": "130",
+          "DOI": "10.1044/jshr.2001.130",
+          "article-title": "Effects of training on the visual recognition of consonants",
+          "volume": "20",
+          "author": "Walden",
+          "year": "1977",
+          "journal-title": "J. Speech, Lang. Hearing Res."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0083",
+          "series-title": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+          "first-page": "6115",
+          "article-title": "Lipreading with long short-term memory",
+          "author": "Wand",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0084",
+          "series-title": "The Columbia guide to standard American English",
+          "author": "Wilson",
+          "year": "1993"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.specom.2017.07.001_bib0085",
+          "doi-asserted-by": "crossref",
+          "first-page": "212",
+          "DOI": "10.1044/jshr.0303.212",
+          "article-title": "Phoneme perception in lipreading",
+          "volume": "3",
+          "author": "Woodward",
+          "year": "1960",
+          "journal-title": "J. Speech, Lang. Hearing Res."
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.specom.2017.07.001_bib0086",
+          "doi-asserted-by": "crossref",
+          "first-page": "1319",
+          "DOI": "10.1109/TMM.2016.2557721",
+          "article-title": "Sparse kernel reduced-rank regression for bimodal emotion recognition from facial expression and speech",
+          "volume": "18",
+          "author": "Yan",
+          "year": "2016",
+          "journal-title": "IEEE Trans. Multimedia"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0087",
+          "series-title": "International Conference on Computer Vision (ICCV)",
+          "article-title": "HD-CNN: Hierarchical deep convolutional neural network for image classification",
+          "volume": "2",
+          "author": "Yan",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_sbref0086",
+          "series-title": "The HTK Book (for HTK Version 3.4)",
+          "author": "Young",
+          "year": "2006"
+        },
+        {
+          "issue": "2014",
+          "key": "10.1016/j.specom.2017.07.001_bib0090",
+          "first-page": "526",
+          "article-title": "Multimodal emotion recognition integrating affective speech with facial expression",
+          "volume": "10",
+          "author": "Zhang",
+          "year": "2014",
+          "journal-title": "WSEAS Trans. Signal Process."
+        },
+        {
+          "key": "10.1016/j.specom.2017.07.001_bib0091",
+          "series-title": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+          "first-page": "1783",
+          "article-title": "On the use of variable frame rate analysis in speech recognition",
+          "volume": "3",
+          "author": "Zhu",
+          "year": "2000"
+        }
+      ],
+      "container-title": "Speech Communication",
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0167639317300286?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0167639317300286?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2018,
+            8,
+            29
+          ]
+        ],
+        "date-time": "2018-08-29T17:57:17Z",
+        "timestamp": 1535565437000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0167639317300286"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      },
+      "references-count": 89,
+      "alternative-id": [
+        "S0167639317300286"
+      ],
+      "URL": "http://dx.doi.org/10.1016/j.specom.2017.07.001",
+      "relation": {},
+      "ISSN": [
+        "0167-6393"
+      ],
+      "subject": [],
+      "container-title-short": "Speech Communication",
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Phoneme-to-viseme mappings: the good, the bad, and the ugly",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Speech Communication",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.specom.2017.07.001",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "© 2017 Published by Elsevier B.V.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ]
+    }
+  },
+  "10.1109/cvpr.2017.367": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            6
+          ]
+        ],
+        "date-time": "2026-06-06T20:02:39Z",
+        "timestamp": 1780776159240,
+        "version": "3.54.1"
+      },
+      "reference-count": 0,
+      "publisher": "IEEE",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2017-07-01T00:00:00Z",
+            "timestamp": 1498867200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2017-07-01T00:00:00Z",
+            "timestamp": 1498867200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            7
+          ]
+        ]
+      },
+      "DOI": "10.1109/cvpr.2017.367",
+      "type": "proceedings-article",
+      "created": {
+        "date-parts": [
+          [
+            2017,
+            11,
+            9
+          ]
+        ],
+        "date-time": "2017-11-09T21:50:33Z",
+        "timestamp": 1510264233000
+      },
+      "page": "3444-3453",
+      "source": "Crossref",
+      "is-referenced-by-count": 587,
+      "title": "Lip Reading Sentences in the Wild",
+      "prefix": "10.1109",
+      "author": [
+        {
+          "given": "Joon Son",
+          "family": "Chung",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrew",
+          "family": "Senior",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Oriol",
+          "family": "Vinyals",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrew",
+          "family": "Zisserman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "263",
+      "event": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "container-title": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "original-title": [],
+      "link": [
+        {
+          "URL": "http://xplorestaging.ieee.org/ielx7/8097368/8099483/08099850.pdf?arnumber=8099850",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            2,
+            26
+          ]
+        ],
+        "date-time": "2024-02-26T19:50:37Z",
+        "timestamp": 1708977037000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://ieeexplore.ieee.org/document/8099850/"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            7
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "http://dx.doi.org/10.1109/cvpr.2017.367",
+      "relation": {},
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "10.1145/1143844.1143891": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            27
+          ]
+        ],
+        "date-time": "2026-06-27T07:31:31Z",
+        "timestamp": 1782545491583,
+        "version": "3.54.5"
+      },
+      "publisher-location": "New York, New York, USA",
+      "reference-count": 0,
+      "publisher": "ACM Press",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2006-01-01T00:00:00Z",
+            "timestamp": 1136073600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2006
+          ]
+        ]
+      },
+      "DOI": "10.1145/1143844.1143891",
+      "type": "proceedings-article",
+      "created": {
+        "date-parts": [
+          [
+            2006,
+            7,
+            24
+          ]
+        ],
+        "date-time": "2006-07-24T16:53:01Z",
+        "timestamp": 1153759981000
+      },
+      "page": "369-376",
+      "source": "Crossref",
+      "is-referenced-by-count": 4013,
+      "title": "Connectionist temporal classification",
+      "prefix": "10.1145",
+      "author": [
+        {
+          "given": "Alex",
+          "family": "Graves",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Santiago",
+          "family": "Fernández",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Faustino",
+          "family": "Gomez",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jürgen",
+          "family": "Schmidhuber",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "320",
+      "event": "the 23rd international conference",
+      "container-title": "Proceedings of the 23rd international conference on Machine learning  - ICML '06",
+      "original-title": [],
+      "link": [
+        {
+          "URL": "https://dl.acm.org/doi/10.1145/1143844.1143891",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://dl.acm.org/ft_gateway.cfm?id=1143891&amp;ftid=364548&amp;dwn=1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            18
+          ]
+        ],
+        "date-time": "2025-06-18T15:14:19Z",
+        "timestamp": 1750259659000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "http://portal.acm.org/citation.cfm?doid=1143844.1143891"
+        }
+      },
+      "subtitle": [
+        "labelling unsegmented sequence data with recurrent neural networks"
+      ],
+      "proceedings-subject": "Machine learning",
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2006
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "http://dx.doi.org/10.1145/1143844.1143891",
+      "relation": {},
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2006
+          ]
+        ]
+      }
+    }
+  },
+  "10.1145/1571941.1572114": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            27
+          ]
+        ],
+        "date-time": "2026-06-27T00:05:32Z",
+        "timestamp": 1782518732498,
+        "version": "3.54.5"
+      },
+      "publisher-location": "New York, NY, USA",
+      "reference-count": 6,
+      "publisher": "ACM",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                7,
+                19
+              ]
+            ],
+            "date-time": "2009-07-19T00:00:00Z",
+            "timestamp": 1247961600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "dl.acm.org"
+        ],
+        "crossmark-restriction": true
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2009,
+            7,
+            19
+          ]
+        ]
+      },
+      "DOI": "10.1145/1571941.1572114",
+      "type": "proceedings-article",
+      "created": {
+        "date-parts": [
+          [
+            2009,
+            7,
+            28
+          ]
+        ],
+        "date-time": "2009-07-28T12:45:28Z",
+        "timestamp": 1248785128000
+      },
+      "page": "758-759",
+      "update-policy": "https://doi.org/10.1145/crossmark-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 442,
+      "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+      "prefix": "10.1145",
+      "author": [
+        {
+          "given": "Gordon V.",
+          "family": "Cormack",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "University of Waterloo, Waterloo, ON, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Charles L A",
+          "family": "Clarke",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Waterloo, Waterloo, ON, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stefan",
+          "family": "Buettcher",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Google, Mountain View, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "320",
+      "published-online": {
+        "date-parts": [
+          [
+            2009,
+            7,
+            19
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "e_1_3_2_1_1_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/1273496.1273513"
+        },
+        {
+          "key": "e_1_3_2_1_2_1",
+          "first-page": "4",
+          "author": "Freund Y.",
+          "year": "2003",
+          "unstructured": "Freund , Y. , Iyer , R. , Schapire , R. E. , and Singer , Y. An efficient boosting algorithm for combining preferences. JMLR 4 ( 2003 ). Freund, Y., Iyer, R., Schapire, R. E., and Singer, Y. An efficient boosting algorithm for combining preferences. JMLR 4 (2003).",
+          "journal-title": "JMLR"
+        },
+        {
+          "key": "e_1_3_2_1_3_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/775047.775067"
+        },
+        {
+          "key": "e_1_3_2_1_4_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/584792.584881"
+        },
+        {
+          "key": "e_1_3_2_1_5_1",
+          "volume-title": "TREC -- Experiment and Evaluation in IR",
+          "author": "Voorhees E. M.",
+          "year": "2005",
+          "unstructured": "Voorhees , E. M. , and Harman , D. K. , Eds . TREC -- Experiment and Evaluation in IR . MIT Press , 2005 . Voorhees, E. M., and Harman, D. K., Eds. TREC -- Experiment and Evaluation in IR. MIT Press, 2005."
+        },
+        {
+          "key": "e_1_3_2_1_6_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/1277741.1277809"
+        }
+      ],
+      "event": "SIGIR '09: The 32nd International ACM SIGIR conference on research and development in Information Retrieval",
+      "container-title": "Proceedings of the 32nd international ACM SIGIR conference on Research and development in information retrieval",
+      "original-title": [],
+      "link": [
+        {
+          "URL": "https://dl.acm.org/doi/10.1145/1571941.1572114",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://dl.acm.org/doi/pdf/10.1145/1571941.1572114",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            18
+          ]
+        ],
+        "date-time": "2025-06-18T12:23:33Z",
+        "timestamp": 1750249413000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://dl.acm.org/doi/10.1145/1571941.1572114"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            7,
+            19
+          ]
+        ]
+      },
+      "references-count": 6,
+      "alternative-id": [
+        "10.1145/1571941.1572114",
+        "10.1145/1571941"
+      ],
+      "URL": "http://dx.doi.org/10.1145/1571941.1572114",
+      "relation": {},
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2009,
+            7,
+            19
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "2009-07-19",
+          "order": 2,
+          "name": "published",
+          "label": "Published",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        }
+      ]
+    }
+  },
+  "10.48550/arxiv.1611.01599": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "type": "article",
+      "id": "https://doi.org/10.48550/arxiv.1611.01599",
+      "categories": [
+        "Machine Learning (cs.LG)",
+        "Computation and Language (cs.CL)",
+        "Computer Vision and Pattern Recognition (cs.CV)",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences"
+      ],
+      "author": [
+        {
+          "family": "Assael",
+          "given": "Yannis M."
+        },
+        {
+          "family": "Shillingford",
+          "given": "Brendan"
+        },
+        {
+          "family": "Whiteson",
+          "given": "Shimon"
+        },
+        {
+          "family": "de Freitas",
+          "given": "Nando"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2016
+          ]
+        ]
+      },
+      "abstract": "Lipreading is the task of decoding text from the movement of a speaker's mouth. Traditional approaches separated the problem into two stages: designing or learning visual features, and prediction. More recent deep lipreading approaches are end-to-end trainable (Wand et al., 2016; Chung &amp; Zisserman, 2016a). However, existing work on models trained end-to-end perform only word classification, rather than sentence-level sequence prediction. Studies have shown that human lipreading performance increases for longer words (Easton &amp; Basala, 1982), indicating the importance of features capturing temporal context in an ambiguous communication channel. Motivated by this observation, we present LipNet, a model that maps a variable-length sequence of video frames to text, making use of spatiotemporal convolutions, a recurrent network, and the connectionist temporal classification loss, trained entirely end-to-end. To the best of our knowledge, LipNet is the first end-to-end sentence-level lipreading model that simultaneously learns spatiotemporal visual features and a sequence model. On the GRID corpus, LipNet achieves 95.2% accuracy in sentence-level, overlapped speaker split task, outperforming experienced human lipreaders and the previous 86.4% word-level state-of-the-art accuracy (Gergen et al., 2016).",
+      "DOI": "10.48550/ARXIV.1611.01599",
+      "publisher": "arXiv",
+      "title": "LipNet: End-to-End Sentence-level Lipreading",
+      "URL": "https://arxiv.org/abs/1611.01599",
+      "copyright": "arXiv.org perpetual, non-exclusive license",
+      "version": "2"
+    }
+  },
+  "10.48550/arxiv.1807.05162": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "type": "article",
+      "id": "https://doi.org/10.48550/arxiv.1807.05162",
+      "categories": [
+        "Computer Vision and Pattern Recognition (cs.CV)",
+        "Machine Learning (cs.LG)",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences"
+      ],
+      "author": [
+        {
+          "family": "Shillingford",
+          "given": "Brendan"
+        },
+        {
+          "family": "Assael",
+          "given": "Yannis"
+        },
+        {
+          "family": "Hoffman",
+          "given": "Matthew W."
+        },
+        {
+          "family": "Paine",
+          "given": "Thomas"
+        },
+        {
+          "family": "Hughes",
+          "given": "Cían"
+        },
+        {
+          "family": "Prabhu",
+          "given": "Utsav"
+        },
+        {
+          "family": "Liao",
+          "given": "Hank"
+        },
+        {
+          "family": "Sak",
+          "given": "Hasim"
+        },
+        {
+          "family": "Rao",
+          "given": "Kanishka"
+        },
+        {
+          "family": "Bennett",
+          "given": "Lorrayne"
+        },
+        {
+          "family": "Mulville",
+          "given": "Marie"
+        },
+        {
+          "family": "Coppin",
+          "given": "Ben"
+        },
+        {
+          "family": "Laurie",
+          "given": "Ben"
+        },
+        {
+          "family": "Senior",
+          "given": "Andrew"
+        },
+        {
+          "family": "de Freitas",
+          "given": "Nando"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "abstract": "This work presents a scalable solution to open-vocabulary visual speech recognition. To achieve this, we constructed the largest existing visual speech recognition dataset, consisting of pairs of text and video clips of faces speaking (3,886 hours of video). In tandem, we designed and trained an integrated lipreading system, consisting of a video processing pipeline that maps raw video to stable videos of lips and sequences of phonemes, a scalable deep neural network that maps the lip videos to sequences of phoneme distributions, and a production-level speech decoder that outputs sequences of words. The proposed system achieves a word error rate (WER) of 40.9% as measured on a held-out set. In comparison, professional lipreaders achieve either 86.4% or 92.9% WER on the same dataset when having access to additional types of contextual information. Our approach significantly improves on other lipreading approaches, including variants of LipNet and of Watch, Attend, and Spell (WAS), which are only capable of 89.8% and 76.8% WER respectively.",
+      "DOI": "10.48550/ARXIV.1807.05162",
+      "publisher": "arXiv",
+      "title": "Large-Scale Visual Speech Recognition",
+      "URL": "https://arxiv.org/abs/1807.05162",
+      "copyright": "arXiv.org perpetual, non-exclusive license",
+      "version": "3"
+    }
+  },
+  "10.48550/arxiv.1809.00496": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "type": "article",
+      "id": "https://doi.org/10.48550/arxiv.1809.00496",
+      "categories": [
+        "Computer Vision and Pattern Recognition (cs.CV)",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences"
+      ],
+      "author": [
+        {
+          "family": "Afouras",
+          "given": "Triantafyllos"
+        },
+        {
+          "family": "Chung",
+          "given": "Joon Son"
+        },
+        {
+          "family": "Zisserman",
+          "given": "Andrew"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "abstract": "This paper introduces a new multi-modal dataset for visual and audio-visual speech recognition. It includes face tracks from over 400 hours of TED and TEDx videos, along with the corresponding subtitles and word alignment boundaries. The new dataset is substantially larger in scale compared to other public datasets that are available for general research.",
+      "DOI": "10.48550/ARXIV.1809.00496",
+      "publisher": "arXiv",
+      "title": "LRS3-TED: a large-scale dataset for visual speech recognition",
+      "URL": "https://arxiv.org/abs/1809.00496",
+      "copyright": "arXiv.org perpetual, non-exclusive license",
+      "version": "2"
+    }
+  },
+  "10.48550/arxiv.1809.02108": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "type": "article-journal",
+      "id": "https://doi.org/10.48550/arxiv.1809.02108",
+      "categories": [
+        "Computer Vision and Pattern Recognition (cs.CV)",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences"
+      ],
+      "author": [
+        {
+          "family": "Afouras",
+          "given": "Triantafyllos"
+        },
+        {
+          "family": "Chung",
+          "given": "Joon Son"
+        },
+        {
+          "family": "Senior",
+          "given": "Andrew"
+        },
+        {
+          "family": "Vinyals",
+          "given": "Oriol"
+        },
+        {
+          "family": "Zisserman",
+          "given": "Andrew"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "abstract": "The goal of this work is to recognise phrases and sentences being spoken by a talking face, with or without the audio. Unlike previous works that have focussed on recognising a limited number of words or phrases, we tackle lip reading as an open-world problem - unconstrained natural language sentences, and in the wild videos. Our key contributions are: (1) we compare two models for lip reading, one using a CTC loss, and the other using a sequence-to-sequence loss. Both models are built on top of the transformer self-attention architecture; (2) we investigate to what extent lip reading is complementary to audio speech recognition, especially when the audio signal is noisy; (3) we introduce and publicly release a new dataset for audio-visual speech recognition, LRS2-BBC, consisting of thousands of natural sentences from British television. The models that we train surpass the performance of all previous work on a lip reading benchmark dataset by a significant margin.",
+      "container-title": "arXiv",
+      "DOI": "10.48550/ARXIV.1809.02108",
+      "publisher": "arXiv",
+      "title": "Deep Audio-Visual Speech Recognition",
+      "URL": "https://arxiv.org/abs/1809.02108",
+      "copyright": "arXiv.org perpetual, non-exclusive license",
+      "version": "2"
+    }
+  },
+  "10.48550/arxiv.2102.06657": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "type": "article",
+      "id": "https://doi.org/10.48550/arxiv.2102.06657",
+      "categories": [
+        "Computer Vision and Pattern Recognition (cs.CV)",
+        "Audio and Speech Processing (eess.AS)",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences",
+        "FOS: Electrical engineering, electronic engineering, information engineering",
+        "FOS: Electrical engineering, electronic engineering, information engineering"
+      ],
+      "author": [
+        {
+          "family": "Ma",
+          "given": "Pingchuan"
+        },
+        {
+          "family": "Petridis",
+          "given": "Stavros"
+        },
+        {
+          "family": "Pantic",
+          "given": "Maja"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "abstract": "In this work, we present a hybrid CTC/Attention model based on a ResNet-18 and Convolution-augmented transformer (Conformer), that can be trained in an end-to-end manner. In particular, the audio and visual encoders learn to extract features directly from raw pixels and audio waveforms, respectively, which are then fed to conformers and then fusion takes place via a Multi-Layer Perceptron (MLP). The model learns to recognise characters using a combination of CTC and an attention mechanism. We show that end-to-end training, instead of using pre-computed visual features which is common in the literature, the use of a conformer, instead of a recurrent network, and the use of a transformer-based language model, significantly improve the performance of our model. We present results on the largest publicly available datasets for sentence-level speech recognition, Lip Reading Sentences 2 (LRS2) and Lip Reading Sentences 3 (LRS3), respectively. The results show that our proposed models raise the state-of-the-art performance by a large margin in audio-only, visual-only, and audio-visual experiments.",
+      "DOI": "10.48550/ARXIV.2102.06657",
+      "publisher": "arXiv",
+      "title": "End-to-end Audio-visual Speech Recognition with Conformers",
+      "URL": "https://arxiv.org/abs/2102.06657",
+      "copyright": "arXiv.org perpetual, non-exclusive license",
+      "version": "1"
+    }
+  },
+  "10.48550/arxiv.2201.02184": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "type": "article",
+      "id": "https://doi.org/10.48550/arxiv.2201.02184",
+      "categories": [
+        "Audio and Speech Processing (eess.AS)",
+        "Computer Vision and Pattern Recognition (cs.CV)",
+        "Sound (cs.SD)",
+        "FOS: Electrical engineering, electronic engineering, information engineering",
+        "FOS: Electrical engineering, electronic engineering, information engineering",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences"
+      ],
+      "author": [
+        {
+          "family": "Shi",
+          "given": "Bowen"
+        },
+        {
+          "family": "Hsu",
+          "given": "Wei-Ning"
+        },
+        {
+          "family": "Lakhotia",
+          "given": "Kushal"
+        },
+        {
+          "family": "Mohamed",
+          "given": "Abdelrahman"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "abstract": "Video recordings of speech contain correlated audio and visual information, providing a strong signal for speech representation learning from the speaker's lip movements and the produced sound. We introduce Audio-Visual Hidden Unit BERT (AV-HuBERT), a self-supervised representation learning framework for audio-visual speech, which masks multi-stream video input and predicts automatically discovered and iteratively refined multimodal hidden units. AV-HuBERT learns powerful audio-visual speech representation benefiting both lip-reading and automatic speech recognition. On the largest public lip-reading benchmark LRS3 (433 hours), AV-HuBERT achieves 32.5% WER with only 30 hours of labeled data, outperforming the former state-of-the-art approach (33.6%) trained with a thousand times more transcribed video data (31K hours). The lip-reading WER is further reduced to 26.9% when using all 433 hours of labeled data from LRS3 and combined with self-training. Using our audio-visual representation on the same benchmark for audio-only speech recognition leads to a 40% relative WER reduction over the state-of-the-art performance (1.3% vs 2.3%). Our code and models are available at https://github.com/facebookresearch/av_hubert",
+      "DOI": "10.48550/ARXIV.2201.02184",
+      "publisher": "arXiv",
+      "title": "Learning Audio-Visual Speech Representation by Masked Multimodal Cluster Prediction",
+      "URL": "https://arxiv.org/abs/2201.02184",
+      "copyright": "arXiv.org perpetual, non-exclusive license",
+      "version": "2"
+    }
+  },
+  "10.48550/arxiv.2409.00217": {
+    "verified": true,
+    "error": null,
+    "csl": {
+      "type": "article",
+      "id": "https://doi.org/10.48550/arxiv.2409.00217",
+      "categories": [
+        "Computation and Language (cs.CL)",
+        "Sound (cs.SD)",
+        "Audio and Speech Processing (eess.AS)",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences",
+        "FOS: Electrical engineering, electronic engineering, information engineering",
+        "FOS: Electrical engineering, electronic engineering, information engineering"
+      ],
+      "author": [
+        {
+          "family": "Tur",
+          "given": "Ada Defne"
+        },
+        {
+          "family": "Moumen",
+          "given": "Adel"
+        },
+        {
+          "family": "Ravanelli",
+          "given": "Mirco"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "abstract": "Large Language Models (LLMs) have shown their ability to improve the performance of speech recognizers by effectively rescoring the n-best hypotheses generated during the beam search process. However, the best way to exploit recent generative instruction-tuned LLMs for hypothesis rescoring is still unclear. This paper proposes a novel method that uses instruction-tuned LLMs to dynamically expand the n-best speech recognition hypotheses with new hypotheses generated through appropriately-prompted LLMs. Specifically, we introduce a new zero-shot method for ASR n-best rescoring, which combines confidence scores, LLM sequence scoring, and prompt-based hypothesis generation. We compare Llama-3-Instruct, GPT-3.5 Turbo, and GPT-4 Turbo as prompt-based generators with Llama-3 as sequence scorer LLM. We evaluated our approach using different speech recognizers and observed significant relative improvement in the word error rate (WER) ranging from 5% to 25%.",
+      "DOI": "10.48550/ARXIV.2409.00217",
+      "publisher": "arXiv",
+      "title": "ProGRes: Prompted Generative Rescoring on ASR n-Best",
+      "URL": "https://arxiv.org/abs/2409.00217",
+      "copyright": "Creative Commons Attribution 4.0 International",
+      "version": "2"
+    }
+  }
+}

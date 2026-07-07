@@ -1,0 +1,22 @@
+{
+  "tag": "top30_lam0.25_lenle10_rrfk60_phn5",
+  "meta": {
+    "topk": 30,
+    "lambda": 0.25,
+    "max_len": 10,
+    "rrf_k": 60,
+    "lm": "phn5"
+  },
+  "stats": {
+    "count": 5,
+    "mean": 5.5555555555555545,
+    "median": 0.0,
+    "p75": 13.888888888888886,
+    "improved": 2,
+    "degraded": 0,
+    "changed": 2,
+    "degrade_rate": 0.0,
+    "change_rate": 40.0
+  },
+  "json": "src/experiments/reranking_tests/rerank_top30_lam0.25_lenle10_rrfk60_phn5.json"
+}

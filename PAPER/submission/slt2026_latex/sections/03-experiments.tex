@@ -1,0 +1,147 @@
+\section{Experimental Setup}
+\label{sec:setup}
+
+We evaluate reranking on \emph{stored} merged N-best pools from a fixed CTC-based V2P
+recognizer under medium-compression phoneme-token maps; this is a controlled decoding
+study, not an end-to-end visual-speech benchmark.
+We use 500 public LRS3 clips (max 4 s) \cite{Afouras2018LRS3TEDALargeScale}
+with map class count $M{=}9$ over 39 ARPAbet phonemes (Table~\ref{tab:viseme_map}); $N{=}\EvalN$
+after joining stored pools (2 clips skipped).
+No LRS3 transcripts enter KenLM training.
+
+\subsection{Recognizer, Data, and Stored Pools}
+The visual encoder and CTC decoder are held fixed; we consume merged N-best JSON produced
+by a width-30 prefix beam with tri-$\alpha$ beam diversity (Section~\ref{sec:method}).
+Each clip contributes one stored pool file keyed by clip ID; two of 500 listed clips
+lack joinable pools and are excluded ($N{=}\EvalN$).
+Pools average $\approx$30 distinct candidates after deduplication; the gate opens when
+beam-best length $\leq 12$ tokens (352/498 clips), concentrating LLM cost on shorter,
+locally ambiguous hypotheses.
+We evaluate under medium compression ($M{=}9$; Table~\ref{tab:viseme_map}) and repeat
+fixed-pool reranking on alternate maps using pre-built ablation pools
+(Section~\ref{sec:results}).
+
+Two \emph{bundled} headline setups were pre-selected from discrete grids:
+\textbf{RRF (no LM)}: Top-$K{=}20$, $\kappa{=}60$, no gate; beam+LLM ranks only.
+\textbf{RRF+KenLM}: Top-$K{=}30$, gate $\leq 12$, $\kappa{=}60$, $\lambda{=}1.0$.
+They trade off pool width, gating, and KenLM inclusion; Table~\ref{tab:component_isolation}
+and Section~\ref{sec:ablations} report factorial rows at fixed $K{=}30$, gate $\leq 12$
+on the same stored pool.
+
+\textbf{Operating objective.}
+Before observing final metrics, we prioritized setups with flip rate (Degrade)
+$\leq 6\%$ while maximizing SeqAcc on the medium-compression map; the 12-token gate
+implements this trade-off (gate-off reaches +3.22~pt but 8.4\% degrade at $K{=}30$,
+$\lambda{=}1$; Table~\ref{tab:ablation_sensitivity}).
+
+\textbf{Metrics.}
+SeqAcc (primary) $= 1 - \frac{1}{N}\sum_i\mathrm{Edit}(y_i,\hat{y}_i)/\max(|y_i|,|\hat{y}_i|)$.
+\emph{WER} denotes phoneme-token error rate on ARPAbet-tokenized strings (not English
+word WER). Oracle WER is best-in-pool token error. \emph{Degrade}: fraction with $\Delta$SeqAcc $<0$; \emph{Changed}: fraction differing from beam-best.
+\emph{ExactAcc}: binary sentence correctness (normalized edit distance $=0$).
+\textbf{Statistics}: paired bootstrap CI (2000 resamples), sign test, Cliff's $\delta$,
+McNemar on ExactAcc flips.
+We report flip rate and changed fractions alongside SeqAcc because reranking can improve
+mean accuracy while harming a minority of clips; the pre-specified gate targets this
+trade-off explicitly.
+Exact-match McNemar counts (\McNemarB{} improved, \McNemarC{} degraded; $p=\mathbf{\PMcN}$)
+ complement SeqAcc-level sign tests for readers who prefer binary sentence correctness.
+
+\textbf{Deployment and live-path accounting.}
+Table~\ref{tab:deploy} summarizes measured rerank-stage cost on stored pools and a full
+live decode+rerank pass on pub500 (stored-pool and live cached regimes in
+Table~\ref{tab:deploy}).
+Stored-pool KenLM+RRF reranking is sub-millisecond per clip; cached LLM reranking
+adds $\sim$0.5\,ms/utt on hits.
+A controlled uncached subset reports median LLM API latency
+$\sim$\DeployUncachedAPIms\,ms/call ($\sim$\DeployUncachedTokPerCall{} tokens/call).
+Live beam generation (no stored pool) medians at \LiveBeamMs\,ms/utt (p95
+\LiveBeamPninetyfiveMs\,ms); end-to-end cached RRF+KenLM at \LiveTotalMs\,ms/utt (p95
+\LiveTotalPninetyfiveMs\,ms), matching stored-pool SeqAcc within 0.1~pt
+(Section~\ref{sec:results}).
+We therefore report three operating regimes separately: stored-pool reranking, live cached
+reranking (warm LLM cache populated from prior stored-pool scoring of the same candidate
+strings; 4/352 gated cache misses on pub500), and cold-cache/API reranking. Cold-cache cost scales with the number of gated
+cache misses; for pub500 this is at most \LLMCallsGate{} calls, while the measured
+uncached subset used 28 API calls over 40 clips.
+Multiplying the measured uncached median (\DeployUncachedAPIms\,ms/call) by the gated-call
+upper bound yields a conservative LLM-only wall-clock of $\approx$9.7 minutes for a fully
+cold pub500 pass (excluding beam generation).
+The live cached run incurred only four cache misses over \EvalN{} clips.
+Warm-cache runtime therefore remains near the \LiveTotalMs\,ms median in Table~\ref{tab:deploy}.
+
+\textbf{Reproducibility.}
+All headline numbers trace to versioned JSON/CSV artifacts in the supplementary material
+(deployment, live pipeline, component table, map sweep, knob grids, recovery summaries).
+Stored-pool runs consume pre-merged N-best JSON; live runs regenerate beams with the same
+width-30 CTC search and tri-$\alpha$ beam diversity (Section~\ref{sec:method}).
+LLM scoring uses temperature~0, response caching, and phoneme-only inputs; each table row
+is tied to a logged run manifest with SHA256 hashes.
+
+\subsection{Protocol Summary}
+We fix five elements for readers reproducing the controlled comparison.
+Recognizer weights and map files stay fixed across rows.
+Each clip uses identical stored pools in Table~\ref{tab:component_isolation}.
+Top-$K$ and gate settings follow each table caption.
+We use deterministic LLM settings with caching unless a row is labeled uncached.
+Stored-pool, live cached, and cold-cache latencies are reported separately.
+Bundled configs (RRF no-LM vs.\ RRF+KenLM) differ in $K$ and gating by design; factorial
+rows isolate components at $K{=}30$, gate $\leq 12$.
+Map cross-map tests swap pool files and map JSON but keep reranker code paths identical.
+Recovery tables use synthetic transcript generators with no visual features.
+Run manifests and checksums are listed in the supplementary material.
+
+\begin{table}[t]
+\centering
+\caption{Deployment accounting (pub500; medium compression; $N{=}\EvalN$).}
+\label{tab:deploy}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Stage & Median latency & Notes \\
+\midrule
+Pool merge/load  & \DeployMergeMs\,ms/once & JSON read \\
+KenLM (stored)   & \DeployKenLMms\,ms/utt & rank stage \\
+RRF (stored)     & \DeployRRFms\,ms/utt & rank stage \\
+Stored rerank    & \DeployRerankms\,ms/utt & KenLM+RRF only \\
+Cached LLM rank  & \DeployCachedRankms\,ms/utt & cache hits \\
+Uncached LLM API & \DeployUncachedAPIms\,ms/call & 40-utt subset \\
+Live beam        & \LiveBeamMs\,ms/utt & p95 \LiveBeamPninetyfiveMs\,ms \\
+Live RRF+KenLM   & \LiveTotalMs\,ms/utt & cached; p95 \LiveTotalPninetyfiveMs\,ms \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Medium-compression phoneme-token map: phoneme groups.}
+\label{tab:viseme_map}
+\setlength{\tabcolsep}{2.5pt}
+\begin{minipage}{0.49\columnwidth}
+\centering
+\begin{tabular}{@{}r l@{}}
+\toprule
+\multicolumn{2}{c}{\textbf{Consonants}}\\[2pt]
+\midrule
+1 & F, V, TH, DH \\
+2 & S, Z, SH, ZH \\
+3 & HH, CH, JH \\
+4 & N, NG \\
+5 & L, R, W, Y \\
+6 & B, D, G, K, M, P, T \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}{0.49\columnwidth}
+\centering
+\begin{tabular}{@{}r l@{}}
+\toprule
+\multicolumn{2}{c}{\textbf{Vowels}}\\[2pt]
+\midrule
+1 & AE, AA \\
+2 & EY, AY, OY, AW, OW \\
+3 & AH, AO, EH, ER, IH, IY, UH, UW \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table}

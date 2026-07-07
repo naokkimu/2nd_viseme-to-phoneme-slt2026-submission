@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "map_id": "lexicon_optimized_weird_k8",
+    "family": "lexicon_optimized_weird",
+    "target_k": 8,
+    "n_tokens": 8,
+    "objective": "frequency-weighted lexical collision plus signature entropy on smoke train subset",
+    "objective_value": 0.0,
+    "split": "train_only_smoke",
+    "split_protocol": {
+      "description": "Use data/train.txt fixed prefix examples 0..train_n-1 for optimization, next heldout_n examples for held-out evaluation, and P18 Harvard/IEEE smoke JSON for external transcript evaluation.",
+      "source_file": "data/train.txt",
+      "source_sha256": "022fcefb5129d3b6abdc454e62895e0a953a3b1b9254987ba75d51a0278693d4",
+      "external_file": "data/domain_generalization/harvard_sentences_smoke.json",
+      "external_sha256": "9dc859c7345fb36664ac57b94c21b3e3d0c3b43580adfd4cb1918aef6138e660",
+      "train_examples": 3,
+      "heldout_examples": 3,
+      "external_examples": 3,
+      "target_ks": [
+        12,
+        8
+      ],
+      "beam_width": 30,
+      "optimization_uses_splits": [
+        "train"
+      ],
+      "evaluation_only_splits": [
+        "heldout",
+        "external_harvard"
+      ]
+    },
+    "heldout_guardrail": "This map was optimized only on the train split; held-out and external metrics are evaluation-only."
+  },
+  "consonants": {
+    "weird_01": [
+      "AA",
+      "AE",
+      "AH",
+      "AO",
+      "AW",
+      "CH",
+      "D",
+      "DH",
+      "EH",
+      "ER",
+      "EY",
+      "F",
+      "G",
+      "HH",
+      "IH",
+      "IY",
+      "JH",
+      "K",
+      "L",
+      "N",
+      "NG",
+      "OW",
+      "OY",
+      "P",
+      "S",
+      "SH",
+      "UW"
+    ],
+    "weird_02": [
+      "AY",
+      "B",
+      "M",
+      "R"
+    ],
+    "weird_03": [
+      "T",
+      "TH",
+      "UH"
+    ],
+    "weird_04": [
+      "V"
+    ],
+    "weird_05": [
+      "W"
+    ],
+    "weird_06": [
+      "Y"
+    ],
+    "weird_07": [
+      "Z"
+    ],
+    "weird_08": [
+      "ZH"
+    ]
+  },
+  "vowels": {}
+}

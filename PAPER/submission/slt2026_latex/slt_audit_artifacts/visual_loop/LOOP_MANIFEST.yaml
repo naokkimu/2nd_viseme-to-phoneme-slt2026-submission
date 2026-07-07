@@ -1,0 +1,13 @@
+version: "1.0"
+mode: dynamic
+purpose: visual_format_improvement
+manuscript: PAPER/submission/slt2026_latex/main.tex
+sentinel_prefix: AGENT_LOOP_WAKE_VISUAL_FORMAT
+iteration: 3
+status: complete
+loop_pass: true
+margin_overflows: 0
+issues_remaining: 4
+issues_accepted: ["FONT_SIZE", "LENGTH_p7", "TEX_ANONYMITY", "TEX_REFERENCES"]
+stopped_at_utc: "2026-07-01T13:00:00Z"
+stop_reason: "Only Minor/P2 advisories remain; margin overflows cleared"

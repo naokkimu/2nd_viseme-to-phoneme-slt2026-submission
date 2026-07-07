@@ -1,0 +1,799 @@
+{
+  "command": "tools/optimize_adversarial_maps.py --test-file data/train.txt --max-examples 3 --target-ks 9,8 --beam-width 100 --out-dir src/mappings/adversarial --trace-out experiments/adversarial_maps/smoke/merge_trace.json --results-out experiments/adversarial_maps/smoke/results.json --summary-csv experiments/adversarial_maps/smoke/summary.csv --comparison-csv experiments/adversarial_maps/smoke/matched_comparisons.csv --failures-out experiments/adversarial_maps/smoke/failure_examples.json",
+  "target_ks": [
+    9,
+    8
+  ],
+  "n_examples": 3,
+  "n_lexicon_words": 36,
+  "generated_maps": [
+    "src/mappings/adversarial/lexical_adversarial_k8.json",
+    "src/mappings/adversarial/lexical_adversarial_k9.json"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "from_k": 39,
+      "to_k": 38,
+      "merged_a": [
+        "AH"
+      ],
+      "merged_b": [
+        "AY"
+      ],
+      "objective_before": 0.0,
+      "objective_after": 9.854752972273342,
+      "delta": 9.854752972273342
+    },
+    {
+      "step": 2,
+      "from_k": 38,
+      "to_k": 37,
+      "merged_a": [
+        "N"
+      ],
+      "merged_b": [
+        "T"
+      ],
+      "objective_before": 9.854752972273342,
+      "objective_after": 13.854752972273342,
+      "delta": 4.0
+    },
+    {
+      "step": 3,
+      "from_k": 37,
+      "to_k": 36,
+      "merged_a": [
+        "F"
+      ],
+      "merged_b": [
+        "Y"
+      ],
+      "objective_before": 13.854752972273342,
+      "objective_after": 17.854752972273342,
+      "delta": 4.0
+    },
+    {
+      "step": 4,
+      "from_k": 36,
+      "to_k": 35,
+      "merged_a": [
+        "ZH"
+      ],
+      "merged_b": [
+        "N",
+        "T"
+      ],
+      "objective_before": 17.854752972273342,
+      "objective_after": 17.854752972273342,
+      "delta": 0.0
+    },
+    {
+      "step": 5,
+      "from_k": 35,
+      "to_k": 34,
+      "merged_a": [
+        "Z"
+      ],
+      "merged_b": [
+        "N",
+        "T",
+        "ZH"
+      ],
+      "objective_before": 17.854752972273342,
+      "objective_after": 17.854752972273342,
+      "delta": 0.0
+    },
+    {
+      "step": 6,
+      "from_k": 34,
+      "to_k": 33,
+      "merged_a": [
+        "W"
+      ],
+      "merged_b": [
+        "N",
+        "T",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 17.854752972273342,
+      "objective_after": 17.854752972273342,
+      "delta": 0.0
+    },
+    {
+      "step": 7,
+      "from_k": 33,
+      "to_k": 32,
+      "merged_a": [
+        "V"
+      ],
+      "merged_b": [
+        "N",
+        "T",
+        "W",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 17.854752972273342,
+      "objective_after": 17.854752972273342,
+      "delta": 0.0
+    },
+    {
+      "step": 8,
+      "from_k": 32,
+      "to_k": 31,
+      "merged_a": [
+        "IH"
+      ],
+      "merged_b": [
+        "AH",
+        "AY"
+      ],
+      "objective_before": 17.854752972273342,
+      "objective_after": 24.609640474436812,
+      "delta": 6.75488750216347
+    },
+    {
+      "step": 9,
+      "from_k": 31,
+      "to_k": 30,
+      "merged_a": [
+        "UW"
+      ],
+      "merged_b": [
+        "N",
+        "T",
+        "V",
+        "W",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 24.609640474436812,
+      "objective_after": 24.609640474436812,
+      "delta": 0.0
+    },
+    {
+      "step": 10,
+      "from_k": 30,
+      "to_k": 29,
+      "merged_a": [
+        "AH",
+        "AY",
+        "IH"
+      ],
+      "merged_b": [
+        "N",
+        "T",
+        "UW",
+        "V",
+        "W",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 24.609640474436812,
+      "objective_after": 38.464393446710154,
+      "delta": 13.854752972273342
+    },
+    {
+      "step": 11,
+      "from_k": 29,
+      "to_k": 28,
+      "merged_a": [
+        "UH"
+      ],
+      "merged_b": [
+        "F",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 12,
+      "from_k": 28,
+      "to_k": 27,
+      "merged_a": [
+        "TH"
+      ],
+      "merged_b": [
+        "F",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 13,
+      "from_k": 27,
+      "to_k": 26,
+      "merged_a": [
+        "SH"
+      ],
+      "merged_b": [
+        "F",
+        "TH",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 14,
+      "from_k": 26,
+      "to_k": 25,
+      "merged_a": [
+        "S"
+      ],
+      "merged_b": [
+        "F",
+        "SH",
+        "TH",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 15,
+      "from_k": 25,
+      "to_k": 24,
+      "merged_a": [
+        "R"
+      ],
+      "merged_b": [
+        "F",
+        "S",
+        "SH",
+        "TH",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 16,
+      "from_k": 24,
+      "to_k": 23,
+      "merged_a": [
+        "P"
+      ],
+      "merged_b": [
+        "F",
+        "R",
+        "S",
+        "SH",
+        "TH",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 17,
+      "from_k": 23,
+      "to_k": 22,
+      "merged_a": [
+        "OY"
+      ],
+      "merged_b": [
+        "F",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "TH",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 18,
+      "from_k": 22,
+      "to_k": 21,
+      "merged_a": [
+        "OW"
+      ],
+      "merged_b": [
+        "F",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "TH",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 38.464393446710154,
+      "delta": 0.0
+    },
+    {
+      "step": 19,
+      "from_k": 21,
+      "to_k": 20,
+      "merged_a": [
+        "AH",
+        "AY",
+        "IH",
+        "N",
+        "T",
+        "UW",
+        "V",
+        "W",
+        "Z",
+        "ZH"
+      ],
+      "merged_b": [
+        "F",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "TH",
+        "UH",
+        "Y"
+      ],
+      "objective_before": 38.464393446710154,
+      "objective_after": 42.464393446710154,
+      "delta": 4.0
+    },
+    {
+      "step": 20,
+      "from_k": 20,
+      "to_k": 19,
+      "merged_a": [
+        "AA"
+      ],
+      "merged_b": [
+        "AH",
+        "AY",
+        "F",
+        "IH",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 42.464393446710154,
+      "objective_after": 55.36452797660028,
+      "delta": 12.900134529890124
+    },
+    {
+      "step": 21,
+      "from_k": 19,
+      "to_k": 18,
+      "merged_a": [
+        "AO"
+      ],
+      "merged_b": [
+        "EH"
+      ],
+      "objective_before": 55.36452797660028,
+      "objective_after": 65.36452797660027,
+      "delta": 9.999999999999993
+    },
+    {
+      "step": 22,
+      "from_k": 18,
+      "to_k": 17,
+      "merged_a": [
+        "K"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AY",
+        "F",
+        "IH",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 65.36452797660027,
+      "objective_after": 69.36452797660027,
+      "delta": 4.0
+    },
+    {
+      "step": 23,
+      "from_k": 17,
+      "to_k": 16,
+      "merged_a": [
+        "D"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AY",
+        "F",
+        "IH",
+        "K",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 69.36452797660027,
+      "objective_after": 76.11941547876376,
+      "delta": 6.754887502163484
+    },
+    {
+      "step": 24,
+      "from_k": 16,
+      "to_k": 15,
+      "merged_a": [
+        "AO",
+        "EH"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AY",
+        "D",
+        "F",
+        "IH",
+        "K",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 76.11941547876376,
+      "objective_after": 86.72905595320056,
+      "delta": 10.609640474436802
+    },
+    {
+      "step": 25,
+      "from_k": 15,
+      "to_k": 14,
+      "merged_a": [
+        "DH"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AO",
+        "AY",
+        "D",
+        "EH",
+        "F",
+        "IH",
+        "K",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 86.72905595320056,
+      "objective_after": 110.77089993316697,
+      "delta": 24.041843979966416
+    },
+    {
+      "step": 26,
+      "from_k": 14,
+      "to_k": 13,
+      "merged_a": [
+        "L"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AO",
+        "AY",
+        "D",
+        "DH",
+        "EH",
+        "F",
+        "IH",
+        "K",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 110.77089993316697,
+      "objective_after": 128.11941547876376,
+      "delta": 17.348515545596783
+    },
+    {
+      "step": 27,
+      "from_k": 13,
+      "to_k": 12,
+      "merged_a": [
+        "M"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AO",
+        "AY",
+        "D",
+        "DH",
+        "EH",
+        "F",
+        "IH",
+        "K",
+        "L",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 128.11941547876376,
+      "objective_after": 132.11941547876376,
+      "delta": 4.0
+    },
+    {
+      "step": 28,
+      "from_k": 12,
+      "to_k": 11,
+      "merged_a": [
+        "B"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AO",
+        "AY",
+        "D",
+        "DH",
+        "EH",
+        "F",
+        "IH",
+        "K",
+        "L",
+        "M",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 132.11941547876376,
+      "objective_after": 142.8743029809272,
+      "delta": 10.754887502163456
+    },
+    {
+      "step": 29,
+      "from_k": 11,
+      "to_k": 10,
+      "merged_a": [
+        "IY"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AO",
+        "AY",
+        "B",
+        "D",
+        "DH",
+        "EH",
+        "F",
+        "IH",
+        "K",
+        "L",
+        "M",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 142.8743029809272,
+      "objective_after": 171.26112492884005,
+      "delta": 28.386821947912836
+    },
+    {
+      "step": 30,
+      "from_k": 10,
+      "to_k": 9,
+      "merged_a": [
+        "NG"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AO",
+        "AY",
+        "B",
+        "D",
+        "DH",
+        "EH",
+        "F",
+        "IH",
+        "IY",
+        "K",
+        "L",
+        "M",
+        "N",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 171.26112492884005,
+      "objective_after": 184.77089993316696,
+      "delta": 13.509775004326912
+    },
+    {
+      "step": 31,
+      "from_k": 9,
+      "to_k": 8,
+      "merged_a": [
+        "EY"
+      ],
+      "merged_b": [
+        "AA",
+        "AH",
+        "AO",
+        "AY",
+        "B",
+        "D",
+        "DH",
+        "EH",
+        "F",
+        "IH",
+        "IY",
+        "K",
+        "L",
+        "M",
+        "N",
+        "NG",
+        "OW",
+        "OY",
+        "P",
+        "R",
+        "S",
+        "SH",
+        "T",
+        "TH",
+        "UH",
+        "UW",
+        "V",
+        "W",
+        "Y",
+        "Z",
+        "ZH"
+      ],
+      "objective_before": 184.77089993316696,
+      "objective_after": 194.0160124310035,
+      "delta": 9.245112497836544
+    }
+  ]
+}

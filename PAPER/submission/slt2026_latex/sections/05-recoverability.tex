@@ -1,0 +1,69 @@
+\section{Recoverability Analysis}
+\label{sec:recov}
+
+To interpret the main reranking gains, we profile \emph{transcript-only} recovery under
+compressed phoneme-token maps (scope in Section~\ref{sec:limits}).
+Given a reference transcript and a fixed map, we measure how token-merge structure and
+candidate budget affect selected-candidate and oracle WER in generated candidate pools.
+
+We use $M$ for the number of phoneme-token classes in a map, reserving $K$ for candidate
+pool size. The expanded $M{=}8$ random-map distribution (Table~\ref{tab:recov_k8}) shows
+that balanced and unbalanced maps at the same token count yield sharply different recovery
+profiles. Balanced maps distribute ARPAbet phonemes about evenly across token classes;
+unbalanced maps concentrate more phonemes into fewer high-collision classes.
+Balanced maps (mean WER 0.128) substantially outperform unbalanced maps (mean WER 0.407)
+at identical compression.
+\emph{Collision structure}, not compression rate alone, sets the recovery ceiling.
+Oracle-30 WER means are 0.040 vs.\ 0.316 for balanced vs.\ unbalanced families in the same
+artifact, showing that pool truncation interacts with collision load even without visual
+decoding.
+Restricting the candidate pool below the oracle threshold cuts headroom predictably
+(Table~\ref{tab:budget}); synthetic upstream token noise degrades recovery at
+predictable rates across map families (not shown for space).
+
+We additionally contrast \emph{designed} medium-compression maps with random $M{=}8$ families
+to separate engineer-specified grouping from Monte Carlo token merges.
+Designed maps encode domain knowledge about viseme confusions (Table~\ref{tab:viseme_map}),
+while random maps isolate how evenly phonemes are distributed across classes.
+Both experiments are transcript-only: they characterize where reranking \emph{could} help if
+a recognizer produced analogous pools, not whether the fixed LRS3 encoder actually realizes
+those pools under visual noise.
+
+These patterns are \emph{consistent with} lattice headroom varying by collision load; we do
+not claim a causal link between random-map statistics and individual LRS3 reranking gains,
+nor that map edits would transfer to visual decoding without retraining.
+For the designed medium-compression map, a budget-30 transcript-only sweep reports beam WER
+0.435 and Oracle-30 WER 0.348 (single synthetic transcript per row); we cite this in prose
+rather than Table~\ref{tab:budget}, which shows random balanced $M{=}8$ pools only.
+
+\begin{table}[!t]
+\centering
+\caption{Expanded $M{=}8$ random-map distribution (3 seeds; balanced vs.\ unbalanced).}
+\label{tab:recov_k8}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Map family & WER mean & WER min & Oracle-30 WER \\
+\midrule
+Random balanced   & 0.128 & 0.121 & 0.040 \\
+Random unbalanced & 0.407 & 0.374 & 0.316 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Candidate-budget sweep ($M{=}8$ balanced random map; beam width 30).}
+\label{tab:budget}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cc@{}}
+\toprule
+Pool size & Oracle WER \\
+\midrule
+10 & 0.087 \\
+30 & 0.043 \\
+\bottomrule
+\end{tabular}
+\end{table}

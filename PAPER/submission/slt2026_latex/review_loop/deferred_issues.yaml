@@ -1,0 +1,32 @@
+updated_iteration: 12
+issues:
+  - id: D-MODERN-VSR-1
+    source_issue: I010-MODERN-VSR-BASELINE
+    severity: Major
+    title: Modern end-to-end VSR baseline comparison
+    reason: "Requires new benchmark/model comparison beyond the controlled decoding evidence loop"
+    suggested_next_action: "VSR context table added (review_vsr_context.csv); full matched benchmark deferred"
+    blocking_submission: false
+    status: partially_addressed
+  - id: D-SPEAKER-HOLDOUT-1
+    source_issue: I012-METH-SPEAKER-CV
+    severity: Major
+    title: Speaker-held-out evaluation
+    reason: "pub500 pool uids are auto/* without speaker metadata; clip-ID 5-fold is not speaker-held-out"
+    suggested_next_action: "Relink clips to LRS3 speaker IDs and rerun speaker-partition metrics"
+    blocking_submission: false
+    status: open
+  - id: D-FORMAT-1
+    title: Format/compression loop after evidence-strengthening pass
+    reason: "Page 4 margin advisory persists; repetition high for 6-page target"
+    suggested_next_action: "Run dedicated format/compression pass after science gates pass"
+    blocking_submission: false
+    status: open
+  - id: D-HELDOUT-GRID-1
+    source_issue: I012-METH-GRID-SELECTION
+    severity: Major
+    title: Hyperparameter grid evaluated on same pool as headline
+    reason: "Headline configs selected under degradation cap on pub500; no separate held-out split"
+    suggested_next_action: "Cite experiments/ledger.jsonl pre-selection timestamp; or defer as pilot-study framing"
+    blocking_submission: false
+    status: open

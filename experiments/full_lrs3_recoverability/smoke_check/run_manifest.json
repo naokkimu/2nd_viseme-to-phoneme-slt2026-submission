@@ -1,0 +1,55 @@
+{
+  "command": "tools/run_full_lrs3_recoverability.py --test-file data/public_lrs3_500.json --max-examples 2 --k-values 4 --seeds 1001..1001 --beam-width 30 --out-dir experiments/full_lrs3_recoverability/smoke_check",
+  "run_scale": "full",
+  "corpus_id": "public_lrs3_500",
+  "data_manifest": {
+    "path": "data/public_lrs3_500.json",
+    "sha256": "9a0c8e1fed50e86ef9fe48437b85cf8fd33696f32864ba342c0bf82b2cab1e5c",
+    "raw_count": 500,
+    "n_examples": 2,
+    "max_examples": 2,
+    "uid_missing_filled": 2,
+    "source_missing_filled": 2,
+    "uid_policy": "preserve_if_present_else_json_index",
+    "source_policy": "preserve_if_present_else_input_stem"
+  },
+  "k_values": [
+    4
+  ],
+  "seeds": [
+    1001
+  ],
+  "beam_width": 30,
+  "candidate_budgets": [
+    30,
+    100
+  ],
+  "designed_maps": [
+    "src/mappings/identity.json",
+    "src/mappings/minimal_compression.json",
+    "src/mappings/medium_compression1.json",
+    "src/mappings/medium_compression2.json",
+    "src/mappings/medium_12.json",
+    "src/mappings/light_15.json",
+    "src/mappings/strong_9.json",
+    "src/mappings/best_mapping.json",
+    "src/mappings/max_compression.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k8.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k10.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k12.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k15.json",
+    "src/mappings/optimized_weird/lexicon_optimized_weird_k20.json",
+    "src/mappings/adversarial/lexical_adversarial_k8.json",
+    "src/mappings/adversarial/lexical_adversarial_k9.json"
+  ],
+  "generated_random_maps": [
+    "src/mappings/random_distribution_full/k4/random_balanced_k4_seed1001.json",
+    "src/mappings/random_distribution_full/k4/random_unbalanced_k4_seed1001.json"
+  ],
+  "blockers": [],
+  "notes": [
+    "Transcript-only recoverability; no neural recognizability claim.",
+    "No paid LLM/API calls are made.",
+    "Oracle@30 and Oracle@100 are derived from a deterministic beam-width 100 candidate list."
+  ]
+}

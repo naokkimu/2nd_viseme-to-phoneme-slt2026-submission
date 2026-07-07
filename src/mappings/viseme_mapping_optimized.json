@@ -1,0 +1,23 @@
+{
+    "consonants": {
+        "labial_stop": ["P", "B"],
+        "nasal": ["M", "N", "NG"],
+        "dental": ["T", "D"],
+        "velar": ["K", "G"],
+        "fricative_s": ["S", "Z"],
+        "fricative_sh": ["SH", "ZH"],
+        "fricative_f": ["F", "V"],
+        "fricative_th": ["TH", "DH"],
+        "affricate": ["CH", "JH"],
+        "sonorant": ["L", "R", "W", "Y", "HH"]
+    },
+    "vowels": {
+        "high_front": ["IY", "IH"],
+        "high_back": ["UH", "UW"],
+        "mid_front": ["EH", "EY"],
+        "mid_central": ["AH", "ER"],
+        "mid_back": ["AO", "OW"],
+        "low": ["AE", "AA"],
+        "diphthong": ["AY", "OY", "AW"]
+    }
+} 

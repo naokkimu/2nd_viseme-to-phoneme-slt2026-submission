@@ -1,0 +1,144 @@
+generated: true
+source: questions.yaml
+profile: slt2026
+tables:
+  tab.main_lrs3:
+    source_question: Q.result.main
+    slot: core.result
+    claims:
+    - C.main_result
+    source_artifact: A_reports_pub_summary_csv
+    label: tab:main_lrs3
+    caption: 'Main results on LRS3-500 under medium viseme compression. CI: paired
+      bootstrap (2000 resamples; percentile).
+
+      '
+    evidence:
+    - A_reports_pub_summary_csv
+    profile: slt2026
+    section: Results
+    render_order: 2
+    rhetorical_role: null
+    result_role: primary_evidence
+  tab.expanded_k8_random_distribution:
+    source_question: Q.result.analysis
+    slot: core.result
+    claims: &id001
+    - C.analysis
+    source_artifact: A_experiments_random_map_distribution_expanded_k8_distribution_summary_csv
+    label: tab:expanded_k8_random_distribution
+    caption: 'Expanded K=8 random-map distribution: transcript-only recoverability
+      by map structure (balanced vs unbalanced token classes).
+
+      '
+    evidence:
+    - A_experiments_random_map_distribution_expanded_k8_distribution_summary_csv
+    profile: slt2026
+    section: Results
+    render_order: 2
+    rhetorical_role: null
+    result_role: mechanism_analysis
+  tab.budget_summary:
+    source_question: Q.result.analysis
+    slot: core.result
+    claims: *id001
+    source_artifact: A_experiments_budget_sweep_expanded_budget_summary_csv
+    label: tab:budget_summary
+    caption: 'Expanded candidate-budget sweep: how restricting pool size reduces oracle
+      recovery.
+
+      '
+    evidence:
+    - A_experiments_budget_sweep_expanded_budget_summary_csv
+    profile: slt2026
+    section: Results
+    render_order: 3
+    rhetorical_role: null
+    result_role: mechanism_analysis
+  tab.knobs_ablation:
+    source_question: Q.result.ablation
+    slot: core.result
+    claims: []
+    source_artifact: A_reports_pub_knobs_tableZ_knobs_mc1_csv
+    label: tab:knobs_ablation
+    caption: Hyperparameter sensitivity sweep (medium-compression1 setting).
+    evidence:
+    - A_reports_pub_knobs_tableZ_knobs_mc1_csv
+    profile: slt2026
+    section: Results
+    render_order: 2
+    rhetorical_role: null
+    result_role: robustness_check
+  tab.stage_ablation:
+    source_question: Q.extension.ablation
+    slot: extension.analysis
+    claims: &id002
+    - C.extension_ablation
+    source_artifact: A_experiments_stage_ablation_smoke_stage_summary_csv
+    label: tab:stage_ablation
+    caption: Stage-wise ambiguity and recovery ablation (smoke-scoped).
+    evidence:
+    - A_experiments_stage_ablation_smoke_stage_summary_csv
+    profile: slt2026
+    section: Analysis
+    render_order: 2
+    rhetorical_role: null
+    result_role: task_validity
+  tab.route_ablation:
+    source_question: Q.extension.ablation
+    slot: extension.analysis
+    claims: *id002
+    source_artifact: A_experiments_route_ablation_smoke_route_summary_csv
+    label: tab:route_ablation
+    caption: Route ablation separating phoneme bottleneck and lattice recovery paths
+      (smoke-scoped).
+    evidence:
+    - A_experiments_route_ablation_smoke_route_summary_csv
+    profile: slt2026
+    section: Analysis
+    render_order: 3
+    rhetorical_role: null
+    result_role: task_validity
+  tab.noise_summary:
+    source_question: Q.extension.robustness
+    slot: extension.analysis
+    claims: []
+    source_artifact: A_experiments_noise_robustness_expanded_noise_summary_csv
+    label: tab:noise_summary
+    caption: Expanded synthetic token-noise robustness summary for recoverability.
+    evidence:
+    - A_experiments_noise_robustness_expanded_noise_summary_csv
+    profile: slt2026
+    section: Analysis
+    render_order: 2
+    rhetorical_role: null
+    result_role: constraint_or_recovery
+  tab.collision_summary:
+    source_question: Q.extension.error
+    slot: extension.analysis
+    claims: &id003 []
+    source_artifact: A_experiments_collision_analysis_smoke_collision_summary_csv
+    label: tab:collision_summary
+    caption: Collision-group summary for high-frequency and minimal-pair-like ambiguity
+      (smoke-scoped).
+    evidence:
+    - A_experiments_collision_analysis_smoke_collision_summary_csv
+    profile: slt2026
+    section: Analysis
+    render_order: 2
+    rhetorical_role: null
+    result_role: failure_condition
+  tab.failure_summary:
+    source_question: Q.extension.error
+    slot: extension.analysis
+    claims: *id003
+    source_artifact: A_experiments_failure_taxonomy_smoke_failure_summary_csv
+    label: tab:failure_summary
+    caption: Diagnostic failure-taxonomy summary (smoke-scoped).
+    evidence:
+    - A_experiments_failure_taxonomy_smoke_failure_summary_csv
+    profile: slt2026
+    section: Analysis
+    render_order: 3
+    rhetorical_role: null
+    result_role: failure_condition

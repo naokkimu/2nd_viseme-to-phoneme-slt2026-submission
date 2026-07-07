@@ -1,0 +1,87 @@
+{
+  "rank_performance": {
+    "per": {
+      "1": 8.212396069538926,
+      "2": 7.146636432350718,
+      "3": 11.192365835222978,
+      "4": 8.554421768707481,
+      "5": 9.257369614512472
+    },
+    "cer": {
+      "1": 8.987574367726184,
+      "2": 7.684492995804593,
+      "3": 10.010967906326293,
+      "4": 8.992871364573704,
+      "5": 10.324146697006329
+    },
+    "wer": {
+      "1": 27.825963718820862,
+      "2": 26.45408163265306,
+      "3": 30.657596371882086,
+      "4": 30.399659863945576,
+      "5": 29.05328798185941
+    }
+  },
+  "diversity_stats": {
+    "viseme_mapping_high_compression_beam30": {
+      "mean_similarity": 0.9203658155219382,
+      "std_similarity": 0.04094994941827195,
+      "unique_ratio": 0.5
+    },
+    "viseme_mapping_high_compression_beam15": {
+      "mean_similarity": 0.9191843172816165,
+      "std_similarity": 0.04145674467280405,
+      "unique_ratio": 0.5
+    },
+    "viseme_mapping_high_compression_beam200": {
+      "mean_similarity": 0.9206563186090373,
+      "std_similarity": 0.037641282116668076,
+      "unique_ratio": 1.0
+    },
+    "1_beam30": {
+      "mean_similarity": 0.9193656749414867,
+      "std_similarity": 0.038537059477955875,
+      "unique_ratio": 1.0
+    },
+    "1_beam15": {
+      "mean_similarity": 0.9193656749414867,
+      "std_similarity": 0.038537059477955875,
+      "unique_ratio": 1.0
+    },
+    "1_beam200": {
+      "mean_similarity": 0.9193656749414867,
+      "std_similarity": 0.038537059477955875,
+      "unique_ratio": 1.0
+    },
+    "3_beam30": {
+      "mean_similarity": 0.9250813630330181,
+      "std_similarity": 0.03757135074558871,
+      "unique_ratio": 1.0
+    },
+    "3_beam15": {
+      "mean_similarity": 0.9250813630330181,
+      "std_similarity": 0.03757135074558871,
+      "unique_ratio": 1.0
+    },
+    "3_beam200": {
+      "mean_similarity": 0.9250813630330181,
+      "std_similarity": 0.03757135074558871,
+      "unique_ratio": 1.0
+    },
+    "2_beam30": {
+      "mean_similarity": 0.9182259208561474,
+      "std_similarity": 0.038251550019826885,
+      "unique_ratio": 1.0
+    },
+    "2_beam15": {
+      "mean_similarity": 0.9182259208561474,
+      "std_similarity": 0.038251550019826885,
+      "unique_ratio": 1.0
+    },
+    "2_beam200": {
+      "mean_similarity": 0.9182259208561474,
+      "std_similarity": 0.038251550019826885,
+      "unique_ratio": 1.0
+    }
+  }
+}

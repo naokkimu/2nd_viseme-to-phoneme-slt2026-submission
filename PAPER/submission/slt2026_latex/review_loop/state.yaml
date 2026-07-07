@@ -1,0 +1,16 @@
+iteration: 12
+status: complete
+loop_pass: false
+user_exit_criterion: "all 5 reviewers score >= 5.0/6; 6 content pages filled"
+latest_scores: [3.0, 4.0, 4.0, 4.0, 4.2]
+writing_gate: pass
+compile_gate: pass
+format_audit_gate: pass
+evidence_gate: pass
+reviewer_satisfaction_gate: fail
+page_count_pdf: 7
+content_pages_visual: 6
+experiments_run:
+  - review-experiments-iter012
+  - command: "python tools/run_review_experiments.py"
+  - evidence_root: /Users/naokkimu/viseme_review_experiments

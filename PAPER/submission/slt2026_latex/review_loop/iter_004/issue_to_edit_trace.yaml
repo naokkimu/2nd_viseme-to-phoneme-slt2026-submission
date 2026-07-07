@@ -1,0 +1,51 @@
+iteration: 4
+edits:
+  - issue_id: V-M1
+    action: add_existing_evidence
+    status: fixed
+    target_file: sections/06-ablations.tex
+    edit_class: risky
+    edit_summary: "Added Table tab:ablation_sensitivity from knob CSVs"
+    evidence:
+      ledger_path: PAPER/source/questions.yaml
+      item_id: Q.result.ablation
+      artifact_path: reports_pub/knobs/table_lambda_mc1.csv
+      command: "Read CSV rows K=30 gate<=12 and lambda grid"
+      hash: "sha256:b8b61a7e00aee866f8bb6ba1252b1d282da2580a6df26e2a3158129ffc0ac83e"
+  - issue_id: V-M2
+    action: add_existing_evidence
+    status: fixed
+    target_file: sections/06-ablations.tex
+    edit_class: risky
+    edit_summary: "Lambda=0 vs 1.0 at fixed K=30 gate<=12 isolates KenLM increment (+0.49 pt)"
+    evidence:
+      ledger_path: PAPER/source/questions.yaml
+      item_id: Q.result.ablation
+      artifact_path: reports_pub/knobs/table_lambda_mc1.csv
+      hash: "sha256:b8b61a7e00aee866f8bb6ba1252b1d282da2580a6df26e2a3158129ffc0ac83e"
+  - issue_id: C-M1
+    action: add_existing_evidence
+    status: fixed
+    target_file: sections/06-ablations.tex
+    edit_class: risky
+    edit_summary: "Top-K and gate rows from tableZ_knobs_mc1.csv"
+    evidence:
+      artifact_path: reports_pub/knobs/tableZ_knobs_mc1.csv
+      hash: "sha256:e27c496324193827b20d183a9a382c5dcaae9afdc7594f838861aac66a5cbfb8"
+  - issue_id: C-M2
+    action: edit_text
+    status: fixed
+    target_file: sections/06-ablations.tex
+    edit_class: medium
+    edit_summary: "Replaced untraceable source-dropout claim with lambda-sweep wording"
+  - issue_id: V-S1
+    action: defer
+    status: deferred
+    target_file: sections/07-limitations.tex
+    edit_class: safe
+    edit_summary: "Added pipeline latency limitation sentence"
+    deferred_issue_id: D-LAT1
+  - issue_id: D-B1
+    action: defer_experiment
+    status: deferred
+    deferred_issue_id: D-B1

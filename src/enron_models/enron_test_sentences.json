@@ -1,0 +1,4004 @@
+{
+  "test_cases": [
+    {
+      "id": "enron_0",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "steve i have a 0 1 rounding problem where should it be fixed i filled this in from your 2 16 01 file"
+    },
+    {
+      "id": "enron_1",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "rating drops below investment grade according to company filings"
+    },
+    {
+      "id": "enron_2",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "those instances where limits are granted to a business unit for a basket of"
+    },
+    {
+      "id": "enron_3",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http pubs bna com ip bna den nsf id a0a4y6f4v2_"
+    },
+    {
+      "id": "enron_4",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "375 rene periard gatineau p quebec"
+    },
+    {
+      "id": "enron_5",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "variances detected in load schedule"
+    },
+    {
+      "id": "enron_6",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "challenging is begging a better word each of you to pledge a certain"
+    },
+    {
+      "id": "enron_7",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to paul blaha atcopower com millsnw bp com akiss powersrc com gtooth coral energy com gkmacintyre duke energy com ddma dynegy com derekl encoreenergy com wes green engageenergy com mmah enmax com zufferli john dave_axford nexeninc com kris_yadav pcp ca dallan petro canada ca kate graeme powerex com christopher_mcdowall transalta com ken_yewell transalta com gwen_wenstron transcanada com kwillis enmax com dstuart utilicorp com dtro dynegy com imbeaur encorenergy com hemstock robert cofferei agroum com doucri city medicine hat ab ca david_thorn pcp ca"
+    },
+    {
+      "id": "enron_8",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "money managers are taking the grim profit tidings in stride"
+    },
+    {
+      "id": "enron_9",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "notional revenue from physical flows to date 18 394 732 074"
+    },
+    {
+      "id": "enron_10",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "assistant tirana albania 6 98 9 98"
+    },
+    {
+      "id": "enron_11",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to phil demoes corp enron enron"
+    },
+    {
+      "id": "enron_12",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sun 11 18 2001 at 12 00 00 am london thru sun 11 18 2001 at 12 00 00 pm london"
+    },
+    {
+      "id": "enron_13",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "of conservation as well as the need to create new sources of energy"
+    },
+    {
+      "id": "enron_14",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "transfer across its approval of eaf under the electricity declaration"
+    },
+    {
+      "id": "enron_15",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject utilities electric deregulation as power prices rise businesses"
+    },
+    {
+      "id": "enron_16",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "window to industry financial and risk management tools available from"
+    },
+    {
+      "id": "enron_17",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "independent energy producers association"
+    },
+    {
+      "id": "enron_18",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "matt to report on anything else of which he is aware"
+    },
+    {
+      "id": "enron_19",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "tuesday june 19 at 10 a m houston time to discuss these cost saving"
+    },
+    {
+      "id": "enron_20",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to michael horning enron communications enron communications"
+    },
+    {
+      "id": "enron_21",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "we understand that the commission will be obtaining trading data for"
+    },
+    {
+      "id": "enron_22",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "br br br br"
+    },
+    {
+      "id": "enron_23",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "pal parks loan paybacks not available"
+    },
+    {
+      "id": "enron_24",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "should you need to modify your account information go to"
+    },
+    {
+      "id": "enron_25",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "simply log on to www ashford com make your selection and enter your gift"
+    },
+    {
+      "id": "enron_26",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "hartsoe corp enron enron mary hain hou ect ect pallen enron com"
+    },
+    {
+      "id": "enron_27",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "next day payments for fx currently we are severely hampered because our"
+    },
+    {
+      "id": "enron_28",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "can you confirm that this is a complete list"
+    },
+    {
+      "id": "enron_29",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "german law it would probably be very difficult to prove that he has acted"
+    },
+    {
+      "id": "enron_30",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "am sure the tape or whatever was not made in one sitting"
+    },
+    {
+      "id": "enron_31",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "outage test dev maintenance for multiple servers"
+    },
+    {
+      "id": "enron_32",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "here is a new file for 12 15"
+    },
+    {
+      "id": "enron_33",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from jeff dasovich on 06 19 2001 05 49 pm cdt"
+    },
+    {
+      "id": "enron_34",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "came from aggressive buying from a believed to be large northwestern"
+    },
+    {
+      "id": "enron_35",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "in demand ppv's kingpin player was already talking to affiliates about"
+    },
+    {
+      "id": "enron_36",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "fax 213 624 0643"
+    },
+    {
+      "id": "enron_37",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sent monday january 22 2001 11 12 am"
+    },
+    {
+      "id": "enron_38",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "natural gas futures prices"
+    },
+    {
+      "id": "enron_39",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "fax 301 280 6601"
+    },
+    {
+      "id": "enron_40",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "delete all occurances of this email from your mail box immediately"
+    },
+    {
+      "id": "enron_41",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "for five year contracts or 69 for 10 year contracts the legislature also"
+    },
+    {
+      "id": "enron_42",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "units of ena ebs and enron investment partners additionally the enron"
+    },
+    {
+      "id": "enron_43",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "144 25 179 66 by gmgw01 oraclecorp com 8 8 8 sun 8 8 8 with esmtp id"
+    },
+    {
+      "id": "enron_44",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject re time stamp on stock quotes"
+    },
+    {
+      "id": "enron_45",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "massey said that agency's investigation of overcharges for january also"
+    },
+    {
+      "id": "enron_46",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "gasper hou ect ect john h harrison hou ect ect michael philips hou ect ect"
+    },
+    {
+      "id": "enron_47",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "payment agreement with st mary's production llc which provides for the"
+    },
+    {
+      "id": "enron_48",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "he said annual contracts for physical baseload power for 2002 were trading daily up to 30 companies participated in the french market"
+    },
+    {
+      "id": "enron_49",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "7 elimination of affiliate setoff pages 8 9"
+    },
+    {
+      "id": "enron_50",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the gtc's must also be filed there are other questions being"
+    },
+    {
+      "id": "enron_51",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "should be dated the execution date of the turbine contract which i believe"
+    },
+    {
+      "id": "enron_52",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the board's special committee hired william r mclucas former head of enforcement at the sec to do the investigation and write a report for the committee the report is expected to be released before lay who resigned last week and board member powers who is also dean of the university of texas law school testify before congress on monday"
+    },
+    {
+      "id": "enron_53",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "02 24 2000 11 25 am"
+    },
+    {
+      "id": "enron_54",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to vince j kaminski hou ect ect"
+    },
+    {
+      "id": "enron_55",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "press release enron corp outlook now negative by s p"
+    },
+    {
+      "id": "enron_56",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "and image was thinly veiled he opened his speech with a reference to media's"
+    },
+    {
+      "id": "enron_57",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc lisa lees hou ect ect"
+    },
+    {
+      "id": "enron_58",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc leslie hansen hou ect ect michelle cash hou ect ect"
+    },
+    {
+      "id": "enron_59",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "it's any good i pull a zima from the"
+    },
+    {
+      "id": "enron_60",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "anything more than science experiments said jeff miller of boston's beacon"
+    },
+    {
+      "id": "enron_61",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "dr999244 msxsepc shell com 'roxanna gonzalez' rgonzalez lgc com"
+    },
+    {
+      "id": "enron_62",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "offer solutions and resources that may be available from across the entire"
+    },
+    {
+      "id": "enron_63",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "pg e's request for perpetual authority to issue 2 billion in long term debt"
+    },
+    {
+      "id": "enron_64",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "fkirby austinc edu gvaughn austinc edu hoent000 mail uni mainz de"
+    },
+    {
+      "id": "enron_65",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "aacvbccakgcaagsa iewaayqd 4ataacvaccakgcaagga 9wewaacwd 2gtaacbadqhybma"
+    },
+    {
+      "id": "enron_66",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "a new credit sheet name number of contact w texican"
+    },
+    {
+      "id": "enron_67",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "parsing file o portland westdesk california scheduling iso final"
+    },
+    {
+      "id": "enron_68",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "you in on the process we've followed since our discovery of certain possible"
+    },
+    {
+      "id": "enron_69",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http www tomjames com asp biopage asp empidn 05568"
+    },
+    {
+      "id": "enron_70",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "contact with some folks at equiva which he believes is an internal"
+    },
+    {
+      "id": "enron_71",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "09 27 2000 12 36 pm"
+    },
+    {
+      "id": "enron_72",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject re university of california california state university"
+    },
+    {
+      "id": "enron_73",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sent friday july 27 2001 5 19 pm"
+    },
+    {
+      "id": "enron_74",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "programmers that there might be some language problems with these"
+    },
+    {
+      "id": "enron_75",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "energy efficient home improvements study completed by owens corning ees"
+    },
+    {
+      "id": "enron_76",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "if mitra mujica accepts the offer from the aa program i would like you to"
+    },
+    {
+      "id": "enron_77",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "i'm writing to urge you to do the right thing and give the millions of dollars you earned from selling enron stock before the company declared bankruptcy to funds such as enron employee transition fund and reach that benefit the company's employees who lost their retirement savings you must treat the faithful employees of your company at least as well as you've treated yourself"
+    },
+    {
+      "id": "enron_78",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "start date 4 19 01 hourahead hour 16 no ancillary schedules awarded no"
+    },
+    {
+      "id": "enron_79",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "different issue on our hands o'neill said on nbc an auction of enron's"
+    },
+    {
+      "id": "enron_80",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "information about enron's travel club and activities"
+    },
+    {
+      "id": "enron_81",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "environments impacted change management system outage"
+    },
+    {
+      "id": "enron_82",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "year's workshop please read on for more information about the workshop and"
+    },
+    {
+      "id": "enron_83",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "have it deleted as soon as possible but it may still show up for the next"
+    },
+    {
+      "id": "enron_84",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "c 1 922 342 and"
+    },
+    {
+      "id": "enron_85",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "u s energy dept to let california power order expire"
+    },
+    {
+      "id": "enron_86",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "team of recruiters o p"
+    },
+    {
+      "id": "enron_87",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "in fact partnoy said enron reported earning more money from trading derivatives in 2000 than long term capital management made in its history"
+    },
+    {
+      "id": "enron_88",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "on 04 03 01 you need to buy transmission from saguaro to mead 230 from"
+    },
+    {
+      "id": "enron_89",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "davis acknowledges need for rate hike"
+    },
+    {
+      "id": "enron_90",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "requiring legislative action i understand that legislative language will"
+    },
+    {
+      "id": "enron_91",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "schedules but propose tuesday at 10 00am for a one hour initial meeting"
+    },
+    {
+      "id": "enron_92",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "1 help you learn something new"
+    },
+    {
+      "id": "enron_93",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to scott gahn hou ees ees eric melvin hou ees ees maureen"
+    },
+    {
+      "id": "enron_94",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "favre brett http football222 fantasy sportsline com mp elink script mp players league bige01 owner 14696 2 random 2950 key 1028 week 09 qb 19 0"
+    },
+    {
+      "id": "enron_95",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thank you for your co operation please contact our"
+    },
+    {
+      "id": "enron_96",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "chancewood hotmail com cof cwcofield yahoo com fulford"
+    },
+    {
+      "id": "enron_97",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "phone is working and your voice mail box needs to be set up i would like to"
+    },
+    {
+      "id": "enron_98",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ny iso new england iso ny psc ny tos and new england tos along with other entities primarily those who are afraid to cross new york psc all support equal representation on the new board one proposal would have 3 board members from each iso with a non voting ceo the other proposal would have 3 board members from each iso with 4 additional board members to be elected by stakeholders"
+    },
+    {
+      "id": "enron_99",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to gary a hanks hou ect ect earl tisdale hou ect ect daren j"
+    },
+    {
+      "id": "enron_100",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "growmark nl6740 1 pending sent to credit c p to prepay"
+    },
+    {
+      "id": "enron_101",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "if you receive this message in error please delete it and"
+    },
+    {
+      "id": "enron_102",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "there a way to get this filing to senator dunn's office or a more friendly"
+    },
+    {
+      "id": "enron_103",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to ravi thuraisingham enron communications enron communications"
+    },
+    {
+      "id": "enron_104",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "topic review of tex mex deal for board approval"
+    },
+    {
+      "id": "enron_105",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "713 646 3490 fax"
+    },
+    {
+      "id": "enron_106",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "account with just 500 click below for ameritrade"
+    },
+    {
+      "id": "enron_107",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "former shell oil refinery now operated by equilon enterprises"
+    },
+    {
+      "id": "enron_108",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "logo are not the same company as pacific gas and"
+    },
+    {
+      "id": "enron_109",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "things companies understand is leverage"
+    },
+    {
+      "id": "enron_110",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "we have 3 rides this weekend all on saturday two of which you've already"
+    },
+    {
+      "id": "enron_111",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "there will be follow up with the businesses that we have targeted we also"
+    },
+    {
+      "id": "enron_112",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "shown the type of leadership that erodes greatness one saw the purpose"
+    },
+    {
+      "id": "enron_113",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "new york dow jones prescheduled power prices in the western u s fell somewhat despite higher spot natural gas prices in the region traders said attributing lower power prices to new market positions in the new month"
+    },
+    {
+      "id": "enron_114",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "development i llc marked to reflect revisions from the draft circulated by"
+    },
+    {
+      "id": "enron_115",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "storage tariffs robert explained that he had been working flat out to"
+    },
+    {
+      "id": "enron_116",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "project include metabolix inc the university of tennessee"
+    },
+    {
+      "id": "enron_117",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "decided there were plenty of other carriers out there that"
+    },
+    {
+      "id": "enron_118",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to andrea v reed hou ect ect"
+    },
+    {
+      "id": "enron_119",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "please see the following articles due to the large influx of pressclips"
+    },
+    {
+      "id": "enron_120",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "costly short term market while negotiators try to work out long term"
+    },
+    {
+      "id": "enron_121",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "trades in the relevant commodities in fact we used that language to"
+    },
+    {
+      "id": "enron_122",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "well being to put it in terms californians can understand suppose you build"
+    },
+    {
+      "id": "enron_123",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "please call me if any client should request to enter into any new arrangement"
+    },
+    {
+      "id": "enron_124",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "paraguay parana river mill asks for subsidized energy"
+    },
+    {
+      "id": "enron_125",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "mtd 4 255 745 809"
+    },
+    {
+      "id": "enron_126",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "employers such as sun microsystems inc and advanced micro devices"
+    },
+    {
+      "id": "enron_127",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc steven harris et s enron enron kevin hyatt et s enron enron tk"
+    },
+    {
+      "id": "enron_128",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "hunter shively basis and gas daily"
+    },
+    {
+      "id": "enron_129",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thank you for your continued participation in the development of electronic"
+    },
+    {
+      "id": "enron_130",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "non refundable and non transferrable"
+    },
+    {
+      "id": "enron_131",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "we are getting close to closing"
+    },
+    {
+      "id": "enron_132",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "2 evaluate the language of sb 27x and determine whether there will be an"
+    },
+    {
+      "id": "enron_133",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "according to the weather and the markets than we would have when we had a"
+    },
+    {
+      "id": "enron_134",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "i have asked mary to try and identify the of mws that may be impacted by these actions"
+    },
+    {
+      "id": "enron_135",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "or visit the website at"
+    },
+    {
+      "id": "enron_136",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "long term contracts with power suppliers those lower prices have yet to"
+    },
+    {
+      "id": "enron_137",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "trade waha which took a considerable amount of time away from producing"
+    },
+    {
+      "id": "enron_138",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to daren j farmer enron com"
+    },
+    {
+      "id": "enron_139",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "douglass arterhadden com tue 10 oct 2000 10 36 21 0400"
+    },
+    {
+      "id": "enron_140",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject campaign proposal supporting federal legislation restructuring the"
+    },
+    {
+      "id": "enron_141",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "business and technology expert joins l90 as focus continues on the future"
+    },
+    {
+      "id": "enron_142",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to mark v walker ewc enron enron"
+    },
+    {
+      "id": "enron_143",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thing is getting a little ridiculous"
+    },
+    {
+      "id": "enron_144",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "states now we want more than half of our revenue to come from outside the"
+    },
+    {
+      "id": "enron_145",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "what affects curve shift"
+    },
+    {
+      "id": "enron_146",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "it's funny you mentioned wilson because i just got an email from him this"
+    },
+    {
+      "id": "enron_147",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "we send you the attached report on the status of our efforts we ask you not"
+    },
+    {
+      "id": "enron_148",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "its expectations are based on reasonable assumptions it can give no"
+    },
+    {
+      "id": "enron_149",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "date tue 28 mar 2000 17 36 15 0500"
+    },
+    {
+      "id": "enron_150",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "it is my great privilege to announce one of enform technology's greatest 'deliveries' since our small company began over three years ago as you may have heard on june1st at 6 46pm a small handful of enformers completed one of the most ambitious technology integration projects in the history of modern b2b e commerce initiatives truequote com a web based energy trading exchange successfully interfaced it's product and trading transaction engine to the largest e commerce site in the world enron corporation's enrononline com enrononline trades approximately 3billion in energy related products and services every day making it by far the largest e commerce platform in the world"
+    },
+    {
+      "id": "enron_151",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the information contained herein is based on sources that we believe to be"
+    },
+    {
+      "id": "enron_152",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ms postrel is the author of the future and its enemies the growing conflict over creativity enterprise and progress free press 1998"
+    },
+    {
+      "id": "enron_153",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cec exemption from siting requirements for increased output by existing power"
+    },
+    {
+      "id": "enron_154",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "can you help me find the following information for peter simpson i have"
+    },
+    {
+      "id": "enron_155",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "exacerbated by the state owning the wires and building the plants"
+    },
+    {
+      "id": "enron_156",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "all japanese power companies are looking abroad because the"
+    },
+    {
+      "id": "enron_157",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "go back to the senate for concurrence i have attached the latest"
+    },
+    {
+      "id": "enron_158",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "1996 settlement under which pg e paid 54 million to preserve the right"
+    },
+    {
+      "id": "enron_159",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "o consider re asserting state authority over the operation maintenance and"
+    },
+    {
+      "id": "enron_160",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "there is precedent obviously for government owned and operated utilities"
+    },
+    {
+      "id": "enron_161",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "economic incentive programs and emissions trading programs peter holds a"
+    },
+    {
+      "id": "enron_162",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "one of my partners david schrader was opposite joe dunn for four years in"
+    },
+    {
+      "id": "enron_163",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "prosessco serviceco i think we have identified what types of services we"
+    },
+    {
+      "id": "enron_164",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http www investorama com newsletter"
+    },
+    {
+      "id": "enron_165",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thacker majestic cnr12 0"
+    },
+    {
+      "id": "enron_166",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "topic i will await their call to schedule"
+    },
+    {
+      "id": "enron_167",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "kathy from epe asked if we could start to put all the preschedules with the exception of the sps studd in the original preschedule are and not in the direct bill area"
+    },
+    {
+      "id": "enron_168",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "out those hospitals specifically because they have backup generators"
+    },
+    {
+      "id": "enron_169",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "john chris i spoke to steve walker with team enron this morning about your request he'll be contacting you to help fill out the request form and get it submitted when the request is completed it should be forwarded to jacqueline jackson in my group for submission to csc with respect to your time for completion requirements we'll need to work with csc on prioritization if there are any issues"
+    },
+    {
+      "id": "enron_170",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "austin blvd hancock building austin texas the meeting will open with"
+    },
+    {
+      "id": "enron_171",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "lorraine becker so that she can forward to power merchants thanks"
+    },
+    {
+      "id": "enron_172",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "this gas for the term of the deal through oct 2000 i told marde we would"
+    },
+    {
+      "id": "enron_173",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "analysis when we learned that turn was doing it for their testimony"
+    },
+    {
+      "id": "enron_174",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "networking team in houston i have co ordinated the outages with the real"
+    },
+    {
+      "id": "enron_175",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "contract month provided however that an efs which establishes a futures"
+    },
+    {
+      "id": "enron_176",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "in every buy or sell on that particular exchange the general consensus"
+    },
+    {
+      "id": "enron_177",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "result is that instead of eroding the power of those authorities"
+    },
+    {
+      "id": "enron_178",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "jeanie and i met with scott neal vp gas trading east desk yesterday and he"
+    },
+    {
+      "id": "enron_179",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "etiwanda 4 320 gas 22 dec 01 planned"
+    },
+    {
+      "id": "enron_180",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "fleischer's announcement wednesday of the meeting with davis and its emphasis on energy caught many by surprise because the white house had given no hint until then that the president would address the issue during his upcoming trip to california however davis called the white house on tuesday night proposing a meeting with the president specifically to discuss energy he followed up with two letters on wednesday expressing the need for quicker action on the energy front californians can't afford to wait four or five years for a permanent solution we need relief today in the longer of two letters davis wrote you and i don't agree on everything but here's something we do have in common we both inherited an energy mess and the people that elected us expect us to clean it up davis also offered in the letters to introduce bush to business owners and everyday citizens who have been personally affected by this energy crisis fleischer said wednesday that bush would meet with business leaders and energy consumers asked who initiated the meeting with davis fleischer suggested the president's schedule had been drawn up independently of davis' suggestions this is a case of they both want to meet with each other and we're very pleased to be able to make it work out he said as for the meeting with the business leaders fleischer said the president has several events on his schedule that already include business leaders and energy consumers and so it very well may happen that we're each suggesting similar things which would be a healthy sign bush's itinerary also includes a stop on tuesday at the camp pendleton marine corps base designed to showcase his order directing the military to cut their energy use by 10 percent at california facilities fleischer said that the president wanted to talk about how the federal government is going to be a strong partner to the state of california in the cause of energy conservation to help ease the burden in california as they go through the summer months when demand is high and blackouts are most at risk the white house released an outline of the president's california itinerary on tuesday afternoon it indicated that the visit would not give prominent attention to the state's energy woes fleischer declined to say whether the president would expand on his energy plan in any way while in california davis and other california democrats have been sharply critical of the bush administration for failing to take decisive action to help alleviate the electricity shortage's toll on the state and its citizens they are backing legislation due to come to a key vote on thursday before the house energy and commerce committee that would cap electricity rates in the state the administration and most of the state's republican lawmakers oppose the measure last week bush showcased an administration task force report on the nation's energy challenges that stressed long range solutions focused mainly on increasing the supply of fossil fuels and an expanded role for nuclear power the report also suggested incentives to encourage energy conservation and greater fuel efficiency bush's trip will begin on monday when he flies from a memorial day event in arizona to los angeles where he will spend the night he will return to washington on wednesday night after a visit to the fresno area bush assumed office despite losing the nation's most populous state by a decisive margin and then launched into the most ambitious travel schedule of any modern president it included stops in 27 states not california lewis reported from washington and sweeney from sacramento"
+    },
+    {
+      "id": "enron_181",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "'wbyrne forenergy com ' 'jmeith minasianlaw com' stevens maria e"
+    },
+    {
+      "id": "enron_182",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "19 05 gmt 21 december 2000 dj calif puc oks pg e issuance of 2b in"
+    },
+    {
+      "id": "enron_183",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the most powerful trading method ever"
+    },
+    {
+      "id": "enron_184",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject re volunteer list"
+    },
+    {
+      "id": "enron_185",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "enron power marketing inc 0 25"
+    },
+    {
+      "id": "enron_186",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "interconnection activities are scheduled to occur the evening of june 9th 2001 starting from 7 00 p m ct and completing around 11 00 p m ct application testing activities will begin at 11 00 p m ct once all network testing has completed"
+    },
+    {
+      "id": "enron_187",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "notice to all interested parties"
+    },
+    {
+      "id": "enron_188",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ci analysis get real liam fahey"
+    },
+    {
+      "id": "enron_189",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc maureen mcvicker na enron enron"
+    },
+    {
+      "id": "enron_190",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from sacramento to washington lawmakers are taking a new look at ways to"
+    },
+    {
+      "id": "enron_191",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "walker hou ect ect david p dupre hou ect ect pamela sonnier hou ect ect"
+    },
+    {
+      "id": "enron_192",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "warrants to buyer that all gas will have been produced a within the state"
+    },
+    {
+      "id": "enron_193",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to kate symes pdx ect ect"
+    },
+    {
+      "id": "enron_194",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "messaging no scheduled outages"
+    },
+    {
+      "id": "enron_195",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "never been able to string many good performances together in"
+    },
+    {
+      "id": "enron_196",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "they review businesses that are managed by eel we can certainly add that as"
+    },
+    {
+      "id": "enron_197",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to renee alfaro enron_development enron_development brian d"
+    },
+    {
+      "id": "enron_198",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "shipper's primary corridor rights through any mainline constraint"
+    },
+    {
+      "id": "enron_199",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "amount power system stabilizers are included in the scope to complete"
+    },
+    {
+      "id": "enron_200",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "suspicious packages i did get a cd from country artists"
+    },
+    {
+      "id": "enron_201",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "communicated in advance to all department heads issue to be identified"
+    },
+    {
+      "id": "enron_202",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "07 10 2001 08 05 pm"
+    },
+    {
+      "id": "enron_203",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "believe taking the compressor down is at all limited under the agreement"
+    },
+    {
+      "id": "enron_204",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject re abb rev 10 document link lisa bills"
+    },
+    {
+      "id": "enron_205",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "please return this e mail to me with your response by 12 00 p m friday"
+    },
+    {
+      "id": "enron_206",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "families children for the holiday season if you would like to sponsor a"
+    },
+    {
+      "id": "enron_207",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from tana jones on 09 18 2000 04 37 pm"
+    },
+    {
+      "id": "enron_208",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from tana jones on 09 27 2000 01 09 pm"
+    },
+    {
+      "id": "enron_209",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "presume this would be grounds for nullifying the contract or renegotiating"
+    },
+    {
+      "id": "enron_210",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "is guaranteed b enjoy great merchandise while improving your credit"
+    },
+    {
+      "id": "enron_211",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "recently prepared for kim w"
+    },
+    {
+      "id": "enron_212",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "carol st clair ect"
+    },
+    {
+      "id": "enron_213",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "gray davis acknowledged to a statewide television audience thursday night the"
+    },
+    {
+      "id": "enron_214",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "allow it much flexibility with regard to lowering its rates overall con"
+    },
+    {
+      "id": "enron_215",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from houston tx departs 6 30 a m"
+    },
+    {
+      "id": "enron_216",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sent friday september 14 2001 12 00 pm"
+    },
+    {
+      "id": "enron_217",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "contact elizabeth bowen 202 862 5880"
+    },
+    {
+      "id": "enron_218",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "out edison the aide said we're looking to take the burden off of"
+    },
+    {
+      "id": "enron_219",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "hour 21 bad data from iso"
+    },
+    {
+      "id": "enron_220",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "certificate this drawing will take place on april 25 the winner will be"
+    },
+    {
+      "id": "enron_221",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "lay supplied the bush administration with a list of candidates for jobs"
+    },
+    {
+      "id": "enron_222",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "in addition register com is pleased to offer many valuable"
+    },
+    {
+      "id": "enron_223",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "forecast will be available free tomorrow this 90 page report which"
+    },
+    {
+      "id": "enron_224",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "this website other than materials it directly provides materials"
+    },
+    {
+      "id": "enron_225",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "4 security agreement by the llc in favor of ppl"
+    },
+    {
+      "id": "enron_226",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "3 10 off at discoverystore com"
+    },
+    {
+      "id": "enron_227",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ihernandez georgewbush com herschel johnson hitcity ev1 net herag"
+    },
+    {
+      "id": "enron_228",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to conduct contract services on behalf of others or would we have to perform"
+    },
+    {
+      "id": "enron_229",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "shoemaker kent geae kent shoemaker ae ge com on 09 08 2000 04 25 33 pm"
+    },
+    {
+      "id": "enron_230",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "713 646 3393 fax"
+    },
+    {
+      "id": "enron_231",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "might not be able to find enough energy to prevent imminent blackouts olkjer"
+    },
+    {
+      "id": "enron_232",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "el paso global networks plans to spend up to 2 billion in the next few"
+    },
+    {
+      "id": "enron_233",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "restructuring developments in the energy industry with scientech's"
+    },
+    {
+      "id": "enron_234",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject hello from soon to be houston"
+    },
+    {
+      "id": "enron_235",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "after we have finalized the term sheet"
+    },
+    {
+      "id": "enron_236",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "me the freedom to combine our strengths toward building a company that"
+    },
+    {
+      "id": "enron_237",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "companies have said california's claims are wildly exaggerated"
+    },
+    {
+      "id": "enron_238",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "03 15 2001 04 03 pm"
+    },
+    {
+      "id": "enron_239",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the world jonathan whitehead has joined the lng group and has"
+    },
+    {
+      "id": "enron_240",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "comments please open the following attachment and review prior to"
+    },
+    {
+      "id": "enron_241",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thank you for your support"
+    },
+    {
+      "id": "enron_242",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "resolve what the dates are"
+    },
+    {
+      "id": "enron_243",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "generating space having our operating systems installed in 23 of the"
+    },
+    {
+      "id": "enron_244",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject long but worth it"
+    },
+    {
+      "id": "enron_245",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "4 alamo rent a car offers"
+    },
+    {
+      "id": "enron_246",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "schwartzenburg enron_development enron_development ann elizabeth"
+    },
+    {
+      "id": "enron_247",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "tom delay's request we did fulfill the 10 000 request that came to us"
+    },
+    {
+      "id": "enron_248",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "long island islip ny"
+    },
+    {
+      "id": "enron_249",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "as agreed on the 5 31 conference call enron will prepare an annex discussion"
+    },
+    {
+      "id": "enron_250",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "houston tx 77251 1188"
+    },
+    {
+      "id": "enron_251",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "duplicate deals this started yesterday and we contacted the appropriate"
+    },
+    {
+      "id": "enron_252",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc richard shapiro na enron enron harry kingerski na enron enron steven j"
+    },
+    {
+      "id": "enron_253",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "changes currently this can only be due to calendar effects"
+    },
+    {
+      "id": "enron_254",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "project at around 400 million however the figure could not be confirmed"
+    },
+    {
+      "id": "enron_255",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the analyst prc reps are directors sr directors"
+    },
+    {
+      "id": "enron_256",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "enron is rapidly expanding its wholesale presence in other markets such as"
+    },
+    {
+      "id": "enron_257",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject turbine contract revisions"
+    },
+    {
+      "id": "enron_258",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "of intelligence press inc"
+    },
+    {
+      "id": "enron_259",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to matt smith enron com"
+    },
+    {
+      "id": "enron_260",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "west 44 50 3 50 42 00 46 00"
+    },
+    {
+      "id": "enron_261",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "before we leave for italy i can be reached on my cell phone 713 408 6256"
+    },
+    {
+      "id": "enron_262",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "physical financial jason we won't agree to that now and if we ever"
+    },
+    {
+      "id": "enron_263",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject part time benefits"
+    },
+    {
+      "id": "enron_264",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "4 changes to contracted for power an additional 156 mw which is"
+    },
+    {
+      "id": "enron_265",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "marcelo me to identify if any cultural issues are left from recent business"
+    },
+    {
+      "id": "enron_266",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "i know my older sister loves me because she gives me"
+    },
+    {
+      "id": "enron_267",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "telecommunication industry dwdm optical components optoelectronics and"
+    },
+    {
+      "id": "enron_268",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "providers and power marketers"
+    },
+    {
+      "id": "enron_269",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sent friday october 26 2001 8 57 am"
+    },
+    {
+      "id": "enron_270",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to stacy e dickson hou ect ect"
+    },
+    {
+      "id": "enron_271",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "for registration please login and enroll through the investinme website http www corptraining com index cfm company enron if you have any questions please contact us at 713 853 3057"
+    },
+    {
+      "id": "enron_272",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "was lucky to negotiate the unions down from their demand to match a"
+    },
+    {
+      "id": "enron_273",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc andrea settanni asettanni bracepatt com jeffrey watkiss"
+    },
+    {
+      "id": "enron_274",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject re vacation sweet vacation"
+    },
+    {
+      "id": "enron_275",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "murphy hou ect ect kyle schultz hou ect ect kim s theriot hou ect ect"
+    },
+    {
+      "id": "enron_276",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "number of variables such as climate time of year and type of fuel used"
+    },
+    {
+      "id": "enron_277",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "approximately 100 attorneys based in l a their client list and litigation"
+    },
+    {
+      "id": "enron_278",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "as vp of business development although the site hasn't launched yet the"
+    },
+    {
+      "id": "enron_279",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "enron buys duke march np 15 at 50mw at 265"
+    },
+    {
+      "id": "enron_280",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to kay mann corp enron enron chris booth na enron enron jkeffer kslaw com"
+    },
+    {
+      "id": "enron_281",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "gas daily plus 15 make sure legal approves"
+    },
+    {
+      "id": "enron_282",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "copyright 2000 dow jones company inc all rights reserved"
+    },
+    {
+      "id": "enron_283",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc monahan bill bill monahan swpc siemens com saugstad kathryn"
+    },
+    {
+      "id": "enron_284",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "suffered a spike in delinquencies the shares are off their"
+    },
+    {
+      "id": "enron_285",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ardmore data center facility operations no scheduled outages"
+    },
+    {
+      "id": "enron_286",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "edi server no scheduled outages"
+    },
+    {
+      "id": "enron_287",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "as we previously reported we have completed a preliminary investigation of"
+    },
+    {
+      "id": "enron_288",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "dollars probably more than a billion dollars in aggregate sum"
+    },
+    {
+      "id": "enron_289",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "environment rose to 14 3 million in 2000 from 3 6 million in"
+    },
+    {
+      "id": "enron_290",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "information products if you would like to refer a colleague to receive"
+    },
+    {
+      "id": "enron_291",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "received from sp27 notesnet bgsu edu sp27 notesnet bgsu edu 129 1 7 27"
+    },
+    {
+      "id": "enron_292",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "o improve ferc enforcement over price gouging practices"
+    },
+    {
+      "id": "enron_293",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "buy com price 55 95 list price 69 95"
+    },
+    {
+      "id": "enron_294",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "this email message is for the sole use of the intended recipient s and may contain confidential and privileged information any unauthorized review use disclosure or distribution is prohibited if you are not the intended recipient please contact the sender by reply email and destroy all copies of the original message"
+    },
+    {
+      "id": "enron_295",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "company that has developed new solar technology being used in power plants in"
+    },
+    {
+      "id": "enron_296",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "settlement would prefer the day ahead index versus the hourly index"
+    },
+    {
+      "id": "enron_297",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "06 06 2000 06 07 am"
+    },
+    {
+      "id": "enron_298",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "in response to a federal court's objections president bush will try again to force drugstores to give discounts on medicines sold to elderly people administration officials say"
+    },
+    {
+      "id": "enron_299",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "we have recently needed some screens pcs etc for new starters obviously this is a bit of a peculiar time to buy something when we are on the point of moving my understanding from don black who is hiring these people is that we have to use ibuyit to request equipment for these people rather than just get it to give us a temporary old screens from egm until we move what is happening behind the scenes on this issue do you go an buy new ones or is someone substituting ones that are now redundent"
+    },
+    {
+      "id": "enron_300",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "discourage them from doing so the message here is it's time to start"
+    },
+    {
+      "id": "enron_301",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "if i wasn't going in december i've had trouble adjusting to the real"
+    },
+    {
+      "id": "enron_302",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "us exporters of grain had stopped shipping grains over the last few weeks"
+    },
+    {
+      "id": "enron_303",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "forwarded by michelle cash hou ect on 12 04 2000 09 30"
+    },
+    {
+      "id": "enron_304",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "please amend the oneok file asap"
+    },
+    {
+      "id": "enron_305",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to use this latest version of the add in"
+    },
+    {
+      "id": "enron_306",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "burleson et s enron enron reyna cabrera et s enron enron allen"
+    },
+    {
+      "id": "enron_307",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sent by so com"
+    },
+    {
+      "id": "enron_308",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "mcnichols hou ect ect leslie smith hou ect ect judy hernandez hou ect ect"
+    },
+    {
+      "id": "enron_309",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "title european energy market liberalization gathering pace"
+    },
+    {
+      "id": "enron_310",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "since taking the helm almost six years ago hoge has led turn to some"
+    },
+    {
+      "id": "enron_311",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "consumers are ripped off by state government davis has signed 43 billion in"
+    },
+    {
+      "id": "enron_312",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "i know he's too much of a gentleman to say it but that was a missed"
+    },
+    {
+      "id": "enron_313",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "nothing the governor has said tonight will do anything to stop the"
+    },
+    {
+      "id": "enron_314",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "yvette g connevey corp enron enron elizabeth soto hou ect ect"
+    },
+    {
+      "id": "enron_315",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "they stood on january 1 if the operations are identical on the first and"
+    },
+    {
+      "id": "enron_316",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to kay mann corp enron enron"
+    },
+    {
+      "id": "enron_317",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "information risk management 713 853 5536"
+    },
+    {
+      "id": "enron_318",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "mailto matthew lenhart enron com"
+    },
+    {
+      "id": "enron_319",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "producers they won't be fully available to california"
+    },
+    {
+      "id": "enron_320",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sf chron thurs 4 5 developments in california's energy crisis"
+    },
+    {
+      "id": "enron_321",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "steve kean asked that i send you the attached document"
+    },
+    {
+      "id": "enron_322",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http www chadbourne com"
+    },
+    {
+      "id": "enron_323",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the best scenario is for all the data to be posted to the mdma daily so we can possibly get csc to make this a high priority"
+    },
+    {
+      "id": "enron_324",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "also 100 winners will receive 10 000 aadvantage miles"
+    },
+    {
+      "id": "enron_325",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "goodin macbride squeri ritchie day"
+    },
+    {
+      "id": "enron_326",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "edison floated the plan earlier this month as a way to tap the borrowing"
+    },
+    {
+      "id": "enron_327",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "issue has been left unsresolved since october 99 volume management cannot"
+    },
+    {
+      "id": "enron_328",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to brooklyn couch hou ect ect jeffrey mcclellan hou ect ect frank"
+    },
+    {
+      "id": "enron_329",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "03 16 2001 07 22 am"
+    },
+    {
+      "id": "enron_330",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "are you sure that the bruise is from me i don't understand how there"
+    },
+    {
+      "id": "enron_331",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from lisab mailto lisab int iwhm com"
+    },
+    {
+      "id": "enron_332",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "opens fully across europe utility com of course benefits because europe"
+    },
+    {
+      "id": "enron_333",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "full name richard shapiro"
+    },
+    {
+      "id": "enron_334",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "please send me an email list of all of our west traders and their work numbers"
+    },
+    {
+      "id": "enron_335",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "yes when ordering goods and services with a non purchase order the purchaser should provide the vendor with the appropriate eid it is your responsibility to communicate to vendors that an eid is now required for non purchase orders"
+    },
+    {
+      "id": "enron_336",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from a booking perspective in this type of situation generally a separate"
+    },
+    {
+      "id": "enron_337",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "gss will move from enron net works to enron corp george wasaff managing"
+    },
+    {
+      "id": "enron_338",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "forwarded by susan d trevino hou ect on 11 21 2000"
+    },
+    {
+      "id": "enron_339",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "issue of competitiveness as the big regulated utilities with high emitting"
+    },
+    {
+      "id": "enron_340",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "this email message is for the sole use of the intended recipient s and may"
+    },
+    {
+      "id": "enron_341",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "electronic version of new oba"
+    },
+    {
+      "id": "enron_342",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "nice for her quick coffee and ready whenever she wants it plus maybe it"
+    },
+    {
+      "id": "enron_343",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "marvin_e_clifton email mobil com ned cloonan aig com wclossey lga att com"
+    },
+    {
+      "id": "enron_344",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thanks for your assistance"
+    },
+    {
+      "id": "enron_345",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "i'm forgot what do you need at tenn o r for tomorrow"
+    },
+    {
+      "id": "enron_346",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "weighting curve for the internal ratings based irb approach its"
+    },
+    {
+      "id": "enron_347",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "olympics much of that for communications upgrades"
+    },
+    {
+      "id": "enron_348",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "5 industry standards written so clearly that even the hardware"
+    },
+    {
+      "id": "enron_349",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http us adserver yahoo com l m 213858 1650662 3186813 1261774 d egroupmail s 1705044493 hm a 763352 rand 947300791"
+    },
+    {
+      "id": "enron_350",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "what do you want for watters straight up in reality"
+    },
+    {
+      "id": "enron_351",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "commission she was worthless too"
+    },
+    {
+      "id": "enron_352",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sent tuesday november 20 2001 3 58 pm"
+    },
+    {
+      "id": "enron_353",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "we have 10 interview rooms available to us and as on 11 3 we currently have"
+    },
+    {
+      "id": "enron_354",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "k bass daphneco64 bigplanet com on 01 25 2001 08 11 50 am"
+    },
+    {
+      "id": "enron_355",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "roberts hou ect ect"
+    },
+    {
+      "id": "enron_356",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject service of process urgent attention required"
+    },
+    {
+      "id": "enron_357",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "paying their share this is in addition to the 9 percent surcharge we've all"
+    },
+    {
+      "id": "enron_358",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "in march 1997 mr lay wrote gov bush to ask that he lobby the texas"
+    },
+    {
+      "id": "enron_359",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "st lucia ken lay"
+    },
+    {
+      "id": "enron_360",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "and vice president csu foundation"
+    },
+    {
+      "id": "enron_361",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "hello kate just a reminder we are working on flow dates for firm"
+    },
+    {
+      "id": "enron_362",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "newspapers inc page e 7"
+    },
+    {
+      "id": "enron_363",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from matthew lenhart enron com mailto matthew lenhart enron com"
+    },
+    {
+      "id": "enron_364",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "super safety dewayne brandon of temple wind up anywhere else but in austin"
+    },
+    {
+      "id": "enron_365",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ardmore data center facility operations no scheduled outages"
+    },
+    {
+      "id": "enron_366",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "forwarded by mark breese hou ect on 04 16 2001 11 24"
+    },
+    {
+      "id": "enron_367",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "john zufferli cal ect ect"
+    },
+    {
+      "id": "enron_368",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "713 853 5620 phone"
+    },
+    {
+      "id": "enron_369",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "internet no scheduled outages"
+    },
+    {
+      "id": "enron_370",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "where prohibited by law all promotions are subject to the"
+    },
+    {
+      "id": "enron_371",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http www carrfut com research energy1 crude01 31 02 pdf"
+    },
+    {
+      "id": "enron_372",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "horn hou ect ect ragan bond corp enron enron dan mccairns bhlp com vince j"
+    },
+    {
+      "id": "enron_373",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the best offers and promotions at expedia com handpicked to bring you"
+    },
+    {
+      "id": "enron_374",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "davis assumes that the price of natural gas will fall but small"
+    },
+    {
+      "id": "enron_375",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "kaminski hou ect ect"
+    },
+    {
+      "id": "enron_376",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "group is being realigned jere will continue to manage global risk markets"
+    },
+    {
+      "id": "enron_377",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "future consulting services agreements prior to execution due to the"
+    },
+    {
+      "id": "enron_378",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "kay as mentioned in my voice mail please revise the signature pages for"
+    },
+    {
+      "id": "enron_379",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the internet for energy markets e russell rusty braziel chairman and"
+    },
+    {
+      "id": "enron_380",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "escalate steps up acquisitions"
+    },
+    {
+      "id": "enron_381",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "samuel schott hou ect ect donna consemiu hou ect ect marilyn"
+    },
+    {
+      "id": "enron_382",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to file from thompson peter j"
+    },
+    {
+      "id": "enron_383",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "please forward any questions or comments to the attached to enron in house"
+    },
+    {
+      "id": "enron_384",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "critics are hoping that california will re negotiate some of the contracts"
+    },
+    {
+      "id": "enron_385",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "caroline tran natural gas portfolio pricing manager sempra energy"
+    },
+    {
+      "id": "enron_386",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "mary clark in public relations"
+    },
+    {
+      "id": "enron_387",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "previous day's position for book a as a result if a book is no longer"
+    },
+    {
+      "id": "enron_388",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "january 16 with return to houston late afternoon on thursday january 18"
+    },
+    {
+      "id": "enron_389",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "you do not have to be an artist no training or knowledge of art is"
+    },
+    {
+      "id": "enron_390",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "well we finally have a final product description for our sonat tier 2 product tami depaolis and jeff hodge have given there ok"
+    },
+    {
+      "id": "enron_391",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "force including the departments of interior and energy and the environmental"
+    },
+    {
+      "id": "enron_392",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the following number is your case id 448895"
+    },
+    {
+      "id": "enron_393",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "54 11 4310 0159 or at gg marval com ar"
+    },
+    {
+      "id": "enron_394",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the long term and will affect the pace of growth toward a 30 tcf market"
+    },
+    {
+      "id": "enron_395",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "for servers and hardware in 2000"
+    },
+    {
+      "id": "enron_396",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "see attached file att209678 jpg"
+    },
+    {
+      "id": "enron_397",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "1490 sacramento st 1c"
+    },
+    {
+      "id": "enron_398",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the purpose of this survey is to gather information regarding enron s current"
+    },
+    {
+      "id": "enron_399",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "can slice you up like a veg o matic"
+    },
+    {
+      "id": "enron_400",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "schott hou ect ect mark taylor hou ect ect brant reves hou ect ect debbie"
+    },
+    {
+      "id": "enron_401",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "treasury and risk management"
+    },
+    {
+      "id": "enron_402",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "03 01 2001 09 25 am"
+    },
+    {
+      "id": "enron_403",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "weighed 8 lbs 8 oz"
+    },
+    {
+      "id": "enron_404",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thanks for the note i wish you well as you continue to build your business outside enron unfortunate circumstances here have caused us to make some tough business decisions that impact contractors such as yourself i appreciate your hard work over the last several years and the contributions that you made in helping to manage various businesses within enron"
+    },
+    {
+      "id": "enron_405",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "tel 44 20 7330 3000"
+    },
+    {
+      "id": "enron_406",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject fwd hey girlfriends"
+    },
+    {
+      "id": "enron_407",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "legislators with whom you have a good relationship"
+    },
+    {
+      "id": "enron_408",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "fax 415 782 7854"
+    },
+    {
+      "id": "enron_409",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "collecting their undercollected amount from a regulatory accounting"
+    },
+    {
+      "id": "enron_410",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "phone 713 853 7658"
+    },
+    {
+      "id": "enron_411",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "profiling suit from law enforcement officials' motion for"
+    },
+    {
+      "id": "enron_412",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "reasonable they could appeal to ferc to lower the market prices to just and"
+    },
+    {
+      "id": "enron_413",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http www nytimes com 2001 10 25 sports football 25jets html todaysheadlines"
+    },
+    {
+      "id": "enron_414",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "more for the run"
+    },
+    {
+      "id": "enron_415",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "this e mail and any attached files may be confidential and subject to attorney client privilege if you received it in error please immediately notify the sender by return e mail or by calling 713 654 7600"
+    },
+    {
+      "id": "enron_416",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "a href http www 24x7recruiting com font face arial size 2"
+    },
+    {
+      "id": "enron_417",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http www 2000greetings com christmas25 htm"
+    },
+    {
+      "id": "enron_418",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "guide solsoft with a focus on strategic alliances"
+    },
+    {
+      "id": "enron_419",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "the term of the transaction shall be from the effective date to the"
+    },
+    {
+      "id": "enron_420",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "notification if this problem persists we apologize for any inconvenience"
+    },
+    {
+      "id": "enron_421",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "organizational issues in the gas re organization how did you"
+    },
+    {
+      "id": "enron_422",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "aol com sm personal finance web center aim aol com redirects aimemail finance html"
+    },
+    {
+      "id": "enron_423",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "delivery physical in st james louisiana"
+    },
+    {
+      "id": "enron_424",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "from jason wolfe enron com mailto jason wolfe enron com"
+    },
+    {
+      "id": "enron_425",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "by jason leopold dow jones newswires 323 658 3874"
+    },
+    {
+      "id": "enron_426",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "erin perrigo manager of policy"
+    },
+    {
+      "id": "enron_427",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "129 phoenix az denver co 16 54"
+    },
+    {
+      "id": "enron_428",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "don't hesitate to contact me if you need anything"
+    },
+    {
+      "id": "enron_429",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "skillingjeffrey_k_enron_corpora account for the enron corporation search"
+    },
+    {
+      "id": "enron_430",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "declare an end to the rate freeze if it is effective before new replacement"
+    },
+    {
+      "id": "enron_431",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "making and causing cash losses in well in excess of the grms budget or that"
+    },
+    {
+      "id": "enron_432",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "dow jones energy service 05 01 01"
+    },
+    {
+      "id": "enron_433",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "order today and save 100 plus our 2 week money back guarantee click here"
+    },
+    {
+      "id": "enron_434",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to george hopley hou ect ect clayton vernon corp enron enron"
+    },
+    {
+      "id": "enron_435",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "stephen pirozzi lon ect ect peter bradley lon ect ect jez"
+    },
+    {
+      "id": "enron_436",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "michael cisneros michelle d mpalmer enron com bresnan neil hong neil"
+    },
+    {
+      "id": "enron_437",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "with the best headphones for your money tune in to emazing's audio tip of"
+    },
+    {
+      "id": "enron_438",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "contact claudia johnson of enron communications 503 833 4435 or email"
+    },
+    {
+      "id": "enron_439",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sd union ap sun 4 15 pg e sent hard nosed proposal to davis"
+    },
+    {
+      "id": "enron_440",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "obligations of enron surviving termination tri state is opposed to striking"
+    },
+    {
+      "id": "enron_441",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "okays and changes i will send it on to the other task force members for"
+    },
+    {
+      "id": "enron_442",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "expected to be built in partnership with enron and bp amoco royal"
+    },
+    {
+      "id": "enron_443",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "3 internal memo from lynn bellinghausen to wynne snoots and marshall eubank"
+    },
+    {
+      "id": "enron_444",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "when a special prosecutor was assigned to the whitewater matter at least there was evidence of a shady land deal and inappropriate pressure being put on people by then gov clinton to make improper loans for example"
+    },
+    {
+      "id": "enron_445",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "liquidity crunch for southern california edison co"
+    },
+    {
+      "id": "enron_446",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "love hou ect ect david baumbach hou ect ect"
+    },
+    {
+      "id": "enron_447",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "meeting my cell number is 832 444 7702 if you have any questions"
+    },
+    {
+      "id": "enron_448",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "be sufficient to encourage the build of sufficient new facilities in"
+    },
+    {
+      "id": "enron_449",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "http www thelaw net subscribe htm"
+    },
+    {
+      "id": "enron_450",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "involved a so called merchant plant that duke energy corp of charlotte"
+    },
+    {
+      "id": "enron_451",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "deals to the new book today but we need them to start booking automatically"
+    },
+    {
+      "id": "enron_452",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "orion earnings rise top forecasts"
+    },
+    {
+      "id": "enron_453",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "please include john on your distribution list"
+    },
+    {
+      "id": "enron_454",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "request from reed smith regarding our position on the potential conflict"
+    },
+    {
+      "id": "enron_455",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to geaccone tracy killen faith lee dana massey rachel smith kirk wood stephen copeland erin selzer howard erwin jill pritt deborah stevens kirk schwertner brian galvan michael s roper kerry myers thomas smith jeff e ueckert allen w tran agatha kaster mei ling"
+    },
+    {
+      "id": "enron_456",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to reply to our email administrator directly send an email to"
+    },
+    {
+      "id": "enron_457",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "g ae wga qbgaaaad 8aaaaa 9aeaaa"
+    },
+    {
+      "id": "enron_458",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "us travelling all the way from houston pg e is planning on having the"
+    },
+    {
+      "id": "enron_459",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "cc sales intcx com icehelpdesk intcx com"
+    },
+    {
+      "id": "enron_460",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to mark taylor enron com"
+    },
+    {
+      "id": "enron_461",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "td tr table end header"
+    },
+    {
+      "id": "enron_462",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "porter enron_development enron_development maria ines"
+    },
+    {
+      "id": "enron_463",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "thanks soundlike we're ok i will need to get access to the global trading directory to post p l sheet i'll submint an e request"
+    },
+    {
+      "id": "enron_464",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "attacks have migrated across the river to new jersey"
+    },
+    {
+      "id": "enron_465",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "if the big 12 lands two teams in the bcs bowls a 9 2 texas probably would"
+    },
+    {
+      "id": "enron_466",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "markets can accelerate the growth of the paper pulp lumber and steel"
+    },
+    {
+      "id": "enron_467",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "raymond r boyce state or us tbradley bracepatt com"
+    },
+    {
+      "id": "enron_468",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to kate symes pdx ect ect"
+    },
+    {
+      "id": "enron_469",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "business unit supervisor analyst needs associate needs"
+    },
+    {
+      "id": "enron_470",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "i'm fairly certain we'll see something in today's commdaily as well then"
+    },
+    {
+      "id": "enron_471",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "vol 12 no 1 japan's energy angst and the caspian great game"
+    },
+    {
+      "id": "enron_472",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "damages is small in comparison to the complexity and scope of the"
+    },
+    {
+      "id": "enron_473",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "not necessary to make the change into a formal amendment to the basic"
+    },
+    {
+      "id": "enron_474",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "electricity and natural gas suppliers scared off by the two companies' poor"
+    },
+    {
+      "id": "enron_475",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "subject revised letter of sept 29"
+    },
+    {
+      "id": "enron_476",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "pool of business potential it has to be stated that the gentlemen who trade"
+    },
+    {
+      "id": "enron_477",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "week on wednesday and thursday october 25 and 26 the workshop on"
+    },
+    {
+      "id": "enron_478",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "rooms at the four seasons at the conference rate if that is not an option"
+    },
+    {
+      "id": "enron_479",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "if there are any questions please contact me 3 6517"
+    },
+    {
+      "id": "enron_480",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "takes him long to go from zero to 60"
+    },
+    {
+      "id": "enron_481",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "roundtrip travel is valid through september 10 2001 portland or to 34"
+    },
+    {
+      "id": "enron_482",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "steve thought you should see this for monday"
+    },
+    {
+      "id": "enron_483",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "out of a can needless to say they do"
+    },
+    {
+      "id": "enron_484",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ad featuring a mock auctioneer selling the nation's resources to the highest"
+    },
+    {
+      "id": "enron_485",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "ties when asked to name who had contributed a lot to the current energy"
+    },
+    {
+      "id": "enron_486",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "motsinger hou ect ect lucy ortiz hou ect ect"
+    },
+    {
+      "id": "enron_487",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "that prevented azurix from using its stock for"
+    },
+    {
+      "id": "enron_488",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "sent monday november 26 2001 10 24 am"
+    },
+    {
+      "id": "enron_489",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "mlenhart mlenhart mail ev1 net on 01 23 2000 06 34 13 pm"
+    },
+    {
+      "id": "enron_490",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "car parking ticket or advise me where to put the car on monday morning"
+    },
+    {
+      "id": "enron_491",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "requestor summary nominations to be viewed and select reduced nominations"
+    },
+    {
+      "id": "enron_492",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "carlos rogers f hou free agent updated 12 08 00"
+    },
+    {
+      "id": "enron_493",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "for this summer thanks to a little known power swapping agreement with a"
+    },
+    {
+      "id": "enron_494",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "derecskey mentioned that you could help me"
+    },
+    {
+      "id": "enron_495",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "attached is my proposed form of guaranty format accepted by societe generale when ene executed guaranty for credit arrangement to fund fimat usa inc 's margin calls to ena fimat will not trade without an ene guaranty"
+    },
+    {
+      "id": "enron_496",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "to change without notice starwood hotels resorts is not"
+    },
+    {
+      "id": "enron_497",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "davis reacting to record rate hikes of up to 46 percent approved by state"
+    },
+    {
+      "id": "enron_498",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "bef release 9 14"
+    },
+    {
+      "id": "enron_499",
+      "context": {
+        "theme": "email_communication",
+        "situation": "business_email"
+      },
+      "target_sentence": "anything like you i know he will be greatly missed by many friends and"
+    }
+  ]
+}

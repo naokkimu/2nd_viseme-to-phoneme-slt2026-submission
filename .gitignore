@@ -1,0 +1,62 @@
+.y_openai_key
+venv*
+enron_data
+enron_mail.tar.gz
+enron_mail_20110402.tar.gz
+enron_mail_20150302.tar.gz
+enron_mail_20150303.tar.gz
+enron_mail_20150304.tar.gz
+enron_mail_20150305.tar.gz
+enron_mail_20150306.tar.gz
+rootdump
+.env
+*.png
+.DS_Store
+.venv
+*log
+temp_cache*
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+!SNAPSHOTS/**/*.pdf
+*.synctex.gz
+*.toc
+*.lot
+*.lof
+*.zip
+!SNAPSHOTS/**/*.zip
+models/*
+site
+*.pyc
+__pycache__/
+
+# LLM response caches (local reproducibility only)
+llm_cache.json
+*llm_cache*
+improved_llm_cache.json
+original_llm_cache.json
+mock_llm_cache.json
+
+# Temp / scratch
+tmp_*.json
+*.__cp_test__
+findings.md
+progress.md
+task_plan.md
+.archived/
+
+# LaTeX build output
+PAPER/submission/slt2026_latex/build/
+PAPER/submission/slt2026_latex/main.pdf
+
+# Public benchmark artifacts (not checked in)
+data/public_lrs3_*.json
+experiments/nbest_pub/
+runs_pub/
+reports_pub/
+
+# Vendored external builds
+PAPER/submission/slt2026_latex/supplement/staging/

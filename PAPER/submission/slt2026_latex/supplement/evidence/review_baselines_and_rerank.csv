@@ -1,0 +1,8 @@
+system,n,seqacc_pct,delta_pt,degrade_pct,changed_pct
+Beam,498,68.72,0.0,0.0,0.0
+weighted_sum_beta0.5,498,68.72,0.0,0.0,0.0
+mbr,498,68.39,-0.33,7.63,18.47
+rover,498,68.39,-0.33,5.02,10.24
+LLM-only,498,71.29,2.57,5.22,41.37
+RRF+KenLM,498,71.29,2.57,5.22,41.37
+Score-fusion,498,71.07,2.35,3.82,35.74

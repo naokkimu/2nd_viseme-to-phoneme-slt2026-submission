@@ -1,0 +1,48 @@
+{
+  "systems": {
+    "beam": [
+      {
+        "original": "http www investorama com newsletter",
+        "hyp": "http www investorama back newsletter"
+      },
+      {
+        "original": "please forward any questions or comments to the attached to enron in house",
+        "hyp": "press forward any questions are patents to the attached to enron in choice"
+      },
+      {
+        "original": "massey said that agency's investigation of overcharges for january also",
+        "hyp": "posse said that agencies investigation of overcharges the january also"
+      },
+      {
+        "original": "all japanese power companies are looking abroad because the",
+        "hyp": "or japanese power companies are written acute because the"
+      },
+      {
+        "original": "02 24 2000 11 25 am",
+        "hyp": "02 24 2000 11 25 at"
+      }
+    ],
+    "rrf_kenlm": [
+      {
+        "original": "http www investorama com newsletter",
+        "hyp": "http www investorama got newsletter"
+      },
+      {
+        "original": "please forward any questions or comments to the attached to enron in house",
+        "hyp": "press forward any questions are patents to the attached to enron in choice"
+      },
+      {
+        "original": "massey said that agency's investigation of overcharges for january also",
+        "hyp": "posse said that agencies investigation of overcharges for january also"
+      },
+      {
+        "original": "all japanese power companies are looking abroad because the",
+        "hyp": "or japanese power companies are looking abroad because the"
+      },
+      {
+        "original": "02 24 2000 11 25 am",
+        "hyp": "02 24 2000 11 25 at"
+      }
+    ]
+  }
+}
